@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أول صفحة ويب | كورس ٣ حصص للمركز</title>
+<meta name="description" content="كورس ٣ حصص لتعليم الأطفال من ١٠ لـ ١٢ سنة أول صفحة ويب: كل طفل بيطلع بصفحة حقيقية على لينك يبعته لأهله.">
+<meta name="theme-color" content="#070b16">
+<style>
+  :root{
+    --bg:#070b16;
+    --ink:#e9eefb;
+    --muted:#98a4c0;
+    --line:rgba(255,255,255,.10);
+    --card:rgba(255,255,255,.045);
+    --blue:#6f9bff;
+    --gold:#ffcf6b;
+    --mint:#6ee7b7;
+    --r:18px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1100px 620px at 82% -8%, rgba(111,155,255,.20), transparent 62%),
+      radial-gradient(900px 520px at 6% 6%, rgba(110,231,183,.10), transparent 60%),
+      radial-gradient(800px 500px at 50% 100%, rgba(255,207,107,.07), transparent 60%),
+      #070b16;
+    color:var(--ink);
+    font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;
+    line-height:1.9;
+    font-size:17px;
+    overflow-x:hidden;
+  }
+  #prog{
+    position:fixed;inset-inline:0;top:0;height:3px;z-index:80;
+    background:linear-gradient(90deg,var(--blue),var(--mint),var(--gold));
+    transform:scaleX(0);transform-origin:100% 50%;
+    transition:transform .12s linear;
+  }
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+  header.hero{padding:78px 0 20px;position:relative}
+  .kicker{
+    display:inline-block;font-size:13px;letter-spacing:.3px;color:#cfe0ff;
+    background:rgba(111,155,255,.14);
+    border:1px solid rgba(111,155,255,.28);
+    border-radius:999px;padding:5px 15px;margin-bottom:20px;
+  }
+  h1{
+    font-size:clamp(34px,7.2vw,58px);
+    line-height:1.24;margin:0 0 16px;font-weight:800;
+    letter-spacing:-.4px;color:#fff;
+  }
+  h1 .accent{color:var(--gold)}
+  .lede{
+    font-size:clamp(16px,2.2vw,19px);color:var(--muted);margin:0;
+    max-width:44em;
+  }
+  .summary{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:12px;margin:34px 0 0;padding:0;
+  }
+  .summary > div{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:16px 18px;
+  }
+  .summary dt{font-size:12.5px;color:var(--muted);margin:0 0 4px}
+  .summary dd{margin:0;font-weight:800;font-size:17px;color:#fff}
+  section{padding:44px 0 10px}
+  h2{
+    font-size:clamp(22px,3.6vw,30px);
+    margin:0 0 8px;font-weight:800;color:#fff;letter-spacing:-.2px;
+  }
+  .sub{color:var(--muted);margin:0 0 24px;font-size:15.5px;max-width:52em}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--r);
+    padding:22px 24px;
+  }
+  ul.clean{list-style:none;margin:0;padding:0}
+  ul.clean li{position:relative;padding-inline-start:26px;margin-bottom:10px}
+  ul.clean li::before{
+    content:"";position:absolute;inset-inline-start:0;top:.72em;
+    width:8px;height:8px;border-radius:2px;
+    background:linear-gradient(135deg,var(--blue),var(--mint));
+  }
+  .gains{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+  .gain{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+    padding:20px;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,background .35s;
+  }
+  .gain:hover{transform:translateY(-4px);border-color:rgba(111,155,255,.4);background:rgba(111,155,255,.07)}
+  .gain .num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:30px;height:30px;border-radius:9px;margin-bottom:10px;
+    background:linear-gradient(135deg,rgba(111,155,255,.9),rgba(110,231,183,.8));
+    color:#06101f;font-size:14px;font-weight:800;
+  }
+  .gain h3{margin:0 0 6px;font-size:17px;color:#fff}
+  .gain p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.8}
+  table{
+    width:100%;border-collapse:separate;border-spacing:0;
+    background:rgba(255,255,255,.035);
+    border:1px solid var(--line);border-radius:var(--r);
+    overflow:hidden;font-size:15.5px;
+  }
+  th,td{padding:14px 16px;text-align:start;vertical-align:top;border-bottom:1px solid var(--line)}
+  thead th{background:rgba(255,255,255,.04);font-size:13px;color:var(--muted);font-weight:600}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr{transition:background .3s}
+  tbody tr:hover{background:rgba(111,155,255,.06)}
+  td.time{white-space:nowrap;font-weight:800;color:var(--gold);width:118px}
+  pre{
+    direction:ltr;unicode-bidi:isolate;text-align:left;
+    background:#080e1c;border:1px solid rgba(111,155,255,.18);
+    border-radius:var(--r);padding:20px;overflow-x:auto;
+    font-family:ui-monospace,Consolas,"Courier New",monospace;
+    font-size:13.5px;line-height:1.75;margin:0;color:#d7e2ff;
+    box-shadow:inset 0 0 60px rgba(111,155,255,.06);
+  }
+  .note{
+    background:rgba(111,155,255,.09);
+    border:1px solid rgba(111,155,255,.22);
+    border-radius:14px;padding:14px 18px;font-size:14.5px;margin-top:14px;color:#cfdcff;
+  }
+  .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .mode h3{margin:0 0 10px;font-size:18px;color:#fff}
+  .mode p{margin:0 0 12px;color:var(--muted);font-size:14.5px}
+  .mode ul.clean li{font-size:14.5px;color:#c9d3ea}
+  .sample-wrap{position:relative}
+  .sample-frame{
+    border:1px solid rgba(255,255,255,.16);border-radius:var(--r);overflow:hidden;
+    background:#fff;cursor:zoom-in;
+    box-shadow:0 26px 60px -20px rgba(0,0,0,.75);
+    transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s;
+  }
+  .sample-frame:hover{transform:translateY(-5px) scale(1.005);box-shadow:0 34px 70px -18px rgba(111,155,255,.45)}
+  .sample-frame:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+  .browser-bar{
+    display:flex;align-items:center;gap:9px;background:#ece5d6;
+    padding:10px 14px;font-size:12.5px;color:#4a4f59;
+    direction:ltr;text-align:left;font-family:ui-monospace,Consolas,monospace;
+  }
+  .browser-bar .dot{width:9px;height:9px;border-radius:50%;background:#c9bfa9;flex:none}
+  .browser-bar .addr{
+    flex:1;background:#fff;border-radius:999px;padding:4px 12px;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  }
+  .kid-page{background:#fdf6e3;padding:34px 26px 40px;text-align:center;color:#22252b;line-height:1.85}
+  .kid-page h4{color:#1c3f94;font-size:30px;margin:0 0 10px;font-weight:800;line-height:1.4}
+  .kid-page p{margin:0 auto 20px;max-width:30em;color:#3b3f47}
+  .kid-photo{
+    width:190px;height:130px;margin:0 auto 22px;border-radius:16px;
+    background:linear-gradient(135deg,#a8c0ff,#ffd6a5);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .kid-page ul{list-style:none;margin:0 auto;padding:0;max-width:260px;text-align:start}
+  .kid-page li{position:relative;padding-inline-start:24px;margin-bottom:8px;color:#3b3f47}
+  .kid-page li::before{content:"";position:absolute;inset-inline-start:0;top:.72em;width:8px;height:8px;background:#1c3f94;border-radius:2px}
+  .zoom-hint{
+    display:inline-flex;align-items:center;gap:8px;margin-top:12px;
+    font-size:13.5px;color:var(--muted);
+  }
+  .zoom-hint svg{flex:none}
+  .privacy{
+    border:1px solid var(--line);border-inline-start:3px solid var(--gold);
+    background:rgba(255,207,107,.05);border-radius:var(--r);padding:22px 24px;
+  }
+  .privacy h2{font-size:21px;margin:0 0 8px}
+  .privacy p{margin:0 0 10px;font-size:14.5px;color:#cfd7ea}
+  .privacy ul.clean li{font-size:14.5px;color:#c9d3ea}
+  footer{
+    margin-top:56px;border-top:1px solid var(--line);
+    padding:26px 0 54px;color:var(--muted);font-size:13.5px;
+  }
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(20px)}
+  .reveal.in{opacity:1;transform:none;transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+  .px-host{position:relative}
+  .px-host canvas{position:absolute;inset-inline-start:0;top:0;pointer-events:none;z-index:2}
+  .px-hide{color:transparent !important}
+  /* ---------- lightbox ---------- */
+  #lb{
+    position:fixed;inset:0;z-index:90;display:none;place-items:center;
+    background:rgba(4,7,14,.94);padding:22px;
+  }
+  #lb.on{display:grid}
+  .lb-stage{
+    position:relative;width:min(92vw,720px);
+    transform-origin:center center;will-change:transform;
+    filter:drop-shadow(0 40px 80px rgba(0,0,0,.8));
+  }
+  .lb-card{border-radius:16px;overflow:hidden;background:#fff}
+  .lb-card .kid-page{padding:46px 34px 54px;zoom:1.35}
+  .lb-card .kid-page h4{font-size:34px}
+  .lb-card .browser-bar{font-size:13px}
+  .lb-hint{
+    position:absolute;bottom:18px;inset-inline:0;text-align:center;
+    color:#9fb0d0;font-size:13.5px;pointer-events:none;
+  }
+  .lb-close{
+    position:absolute;top:16px;inset-inline-end:18px;
+    width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.25);
+    background:rgba(255,255,255,.08);color:#fff;font-size:20px;line-height:1;
+    cursor:pointer;display:grid;place-items:center;
+  }
+  .lb-close:hover{background:rgba(255,255,255,.18)}
+  @media (max-width:560px){
+    body{font-size:16px}
+    header.hero{padding:56px 0 10px}
+    section{padding:34px 0 6px}
+    .card{padding:18px 18px}
+    th,td{padding:11px 12px}
+    td.time{width:auto}
+    .lb-card .kid-page{padding:30px 20px 36px;zoom:1.05}
+    .lb-card .kid-page h4{font-size:28px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none}
+    .reveal.in{transition:none}
+    .sample-frame,.gain{transition:none}
+  }
+</style>
+</head>
+<body>
+<div id="prog"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker reveal">عرض تقديمي للمركز</span>
+    <h1 data-pixel>أول صفحة ويب</h1>
+    <p class="lede reveal">كورس ٣ حصص يطلّع كل طفل بصفحة حقيقية على لينك يقدر يبعته لأهله. من غير أي خبرة سابقة، ومن غير أي برنامج يتنزّل.</p>
+    <dl class="summary">
+      <div class="reveal" style="--d:60ms"><dt>السن</dt><dd data-pixel>١٠ لـ ١٢ سنة</dd></div>
+      <div class="reveal" style="--d:120ms"><dt>الخبرة المطلوبة</dt><dd data-pixel>مفيش</dd></div>
+      <div class="reveal" style="--d:180ms"><dt>المدة</dt><dd data-pixel>٣ حصص × ٩٠ دقيقة</dd></div>
+      <div class="reveal" style="--d:240ms"><dt>المجموعة</dt><dd data-pixel>٤ لـ ٦ أطفال</dd></div>
+      <div class="reveal" style="--d:300ms"><dt>الأجهزة</dt><dd>لابتوب ونت، مفيش تنزيل</dd></div>
+    </dl>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2 class="reveal" data-pixel>اللي الطفل بيطلع بيه</h2>
+    <p class="sub reveal">مش شهادة ولا كلام عن البرمجة. حاجة بيوريها لأهله على الموبايل.</p>
+    <div class="gains">
+      <div class="gain reveal" style="--d:0ms">
+        <span class="num">١</span>
+        <h3>صفحة شخصية على لينك</h3>
+        <p>اسمه، هواياته، صورة، وقائمة. بتفتح على أي موبايل بمجرد ما يبعت اللينك.</p>
+      </div>
+      <div class="gain reveal" style="--d:90ms">
+        <span class="num">٢</span>
+        <h3>يفهم HTML و CSS كفكرة</h3>
+        <p>يعرف يعني إيه عنوان، باراجراف، صورة، لون، وقائمة، وبيعمل كل ده بإيده.</p>
+      </div>
+      <div class="gain reveal" style="--d:180ms">
+        <span class="num">٣</span>
+        <h3>يرفع صفحته بنفسه</h3>
+        <p>يعمل حساب، يرفع ملف، ويشوف صفحته على النت. دي الحاجة اللي بتخلي الطفل مصدّق نفسه.</p>
+      </div>
+      <div class="gain reveal" style="--d:270ms">
+        <span class="num">٤</span>
+        <h3>صفحة فصل كاملة</h3>
+        <p>لينك واحد فيه صفحات كل الولاد، المركز يبعته لأولياء الأمور في آخر الكورس.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="reveal" data-pixel>الحصة الأولى بالدقيقة</h2>
+    <p class="sub reveal">٩٠ دقيقة، والولاد بيكتبوا بإيديهم من الدقيقة ٢٥. المدرس بيوري ويصلّح، مش بيشرح وخلاص.</p>
+    <table class="reveal">
+      <thead>
+        <tr><th>الوقت</th><th>اللي بيحصل</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="time">١٠ دقايق</td><td><strong>كلام سريع:</strong> إيه اللي هنعمله النهاردة، وإيه الشكل اللي هنطلع بيه في الآخر. الهدف قبل الشرح.</td></tr>
+        <tr><td class="time">١٥ دقيقة</td><td><strong>عرض على الشاشة:</strong> المدرس بيفتح المحرر ويوري الفرق بين النص العادي والعنوان، وبين اللون والخط. عرض بس، مفيش كتابة من الولاد.</td></tr>
+        <tr><td class="time">٤٠ دقيقة</td><td><strong>شغل بإيد الولاد:</strong> كل طفل بيعدّل في صفحة جاهزة: اسمه، جملة عنه، صورة، ولون. خطوة واحدة في كل مرة، وكل واحد بيقول «تم» في الشات.</td></tr>
+        <tr><td class="time">١٠ دقايق</td><td><strong>بريك:</strong> الولاد بيقوموا من قدام الشاشة. البريك جزء من الخطة مش رفاهية.</td></tr>
+        <tr><td class="time">١٠ دقايق</td><td><strong>كل واحد يوري شاشته:</strong> الطفل بيقرا صفحته بصوته. ده اللي بيثبّت الحصة في دمه.</td></tr>
+        <tr><td class="time">٥ دقايق</td><td><strong>تجميع وواجب:</strong> كل واحد بيحفظ، والمدرس بيوري أحسن صفحة، والواجب يغيّر لون واحد في صفحته.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="reveal" data-pixel>الكود اللي بيبدأ بيه الطفل</h2>
+    <p class="sub reveal">الطفل مش بيكتب الكود ده من الصفر. بيستلمه جاهز وبيسأله يغيّر الكلام والألوان، وده اللي بيخلي الحصة تمشي في ٩٠ دقيقة.</p>
+    <pre class="reveal">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;<bdi>صفحتي</bdi>&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;<bdi>اسمي ...</bdi>&lt;/h1&gt;
+    &lt;p&gt;<bdi>أنا بحب ...</bdi>&lt;/p&gt;
+    &lt;img src="photo.jpg" alt="my photo"&gt;
+    &lt;ul&gt;
+      &lt;li&gt;<bdi>الرسم</bdi>&lt;/li&gt;
+      &lt;li&gt;<bdi>الكورة</bdi>&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="note reveal">كل ما الطفل بيغيّر كلمة ويضغط تشغيل، بيشوف النتيجة قدامه على طول. أول مرة يشوف اسمه ظاهر في عنوان على صفحة ويب هي اللحظة اللي بتحبب الطفل في الحاجة.</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="reveal" data-pixel>إزاي الكورس بيشتغل</h2>
+    <div class="two">
+      <div class="card mode reveal" style="--d:0ms">
+        <h3>أونلاين</h3>
+        <p>مكالمة فيديو عادية (زوم، جوجل ميت، جيتسي، أو واتساب) مع مشاركة الشاشة.</p>
+        <ul class="clean">
+          <li>المجموعة ٤ لـ ٦ بالكتير، أكتر من كده المدرس مش هيلحق يبص على شاشة حد.</li>
+          <li>كل خطوة: ٣٠ ثانية عرض على الشاشة، دقيقة للولاد يعملوها، وبعدها المدرس بيبص على شاشة كل طفل.</li>
+          <li>الولاد بيعدّلوا كلمة أو لون في كل خطوة، مش بيكتبوا من الصفر على موبايل.</li>
+          <li>المدرس بيعمل الرفع النهائي لكل الولاد من حسابه، عشان مفيش طفل يتعطل في خطوة حساب.</li>
+        </ul>
+      </div>
+      <div class="card mode reveal" style="--d:120ms">
+        <h3>في المركز</h3>
+        <p>نفس الخطة بالظبط، بس على أجهزة المركز.</p>
+        <ul class="clean">
+          <li>جهاز لكل طفل، والمدرس واقف جانبهم بيصلّح بإيده.</li>
+          <li>مفيش أي برنامج بيتنزّل: كل الشغل في المتصفح.</li>
+          <li>النت مطلوب في الحصة التالتة بس، وقت رفع الصفحات.</li>
+          <li>الحصة التالتة بتخلص بلينك صفحة الفصل، والمركز يبعته لأولياء الأمور.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="reveal" data-pixel>شكل اللي الطفل بيطلع بيه</h2>
+    <p class="sub reveal">دي صفحة طفل بعد الحصتين الأولى والتانية. اللينك فوق شغّال على أي موبايل.</p>
+    <div class="sample-wrap reveal">
+      <div class="sample-frame" data-zoom tabindex="0" role="button" aria-label="كبّر صفحة الطفل">
+        <div class="browser-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="addr">https://example.github.io/my-page</span>
+        </div>
+        <div class="kid-page">
+          <h4>أنا يوسف</h4>
+          <p>عندي ١١ سنة، وبحب الكورة والرسم. دي أول صفحة عملتها بنفسي.</p>
+          <div class="kid-photo"><svg viewBox="0 0 64 48" width="76" height="57" aria-hidden="true"><rect x="1.5" y="1.5" width="61" height="45" rx="6" fill="#ffffff" opacity=".75"/><circle cx="19" cy="16" r="5" fill="#e8a33c"/><path d="M4 41l15-15 10 10 8-8 13 13z" fill="#7fa1e8"/></svg></div>
+          <ul>
+            <li>الكورة</li>
+            <li>الرسم</li>
+            <li>أفلام الكرتون</li>
+          </ul>
+        </div>
+      </div>
+      <div class="zoom-hint">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#98a4c0" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/><path d="M11 8v6M8 11h6"/></svg>
+        <span>دوس على الصفحة تكبر وتلف وتقرب، ودوس تاني أو Esc تقفل.</span>
+      </div>
+    </div>
+    <div class="note reveal">اللينك في الشريط مثال لشكل اللينك، وكل طفل بياخد لينك باسمه هو.</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="privacy reveal">
+      <h2>قاعدة الخصوصية</h2>
+      <p>الصفحات بتطلع على النت، فأي حد معاه اللينك يقدر يفتحها. عشان كده:</p>
+      <ul class="clean">
+        <li>الاسم الأول بس، مفيش اسم عيلة.</li>
+        <li>مفيش اسم مدرسة ولا تليفون ولا عنوان.</li>
+        <li>مفيش صور شخصية للطفل، صورة تعبيرية أو رسمة بس.</li>
+      </ul>
+      <p>والقاعدة دي بتتشرح للأهل قبل الحصة الأولى.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>أول صفحة ويب: ٣ حصص للمركز. الصفحة دي عرض تقديمي للكورس، ومش درس ولا فيها بيانات أي طالب.</p>
+  </div>
+</footer>
+
+<div id="lb" aria-hidden="true">
+  <div class="lb-stage">
+    <div class="lb-card"></div>
+  </div>
+  <button class="lb-close" type="button" aria-label="إغلاق">×</button>
+  <div class="lb-hint">دوس في أي مكان أو Esc للإغلاق</div>
+</div>
+
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+
+<script>
+(function(){
+  var d=document, w=window;
+  var reduce = !!(w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var canIO = 'IntersectionObserver' in w;
+
+  /* ---- scroll progress ---- */
+  var prog=d.getElementById('prog');
+  function onScroll(){
+    var h=d.documentElement, max=h.scrollHeight-h.clientHeight;
+    prog.style.transform='scaleX('+(max>0?Math.min(1,h.scrollTop/max):0).toFixed(4)+')';
+  }
+  w.addEventListener('scroll',onScroll,{passive:true});
+  w.addEventListener('resize',onScroll);
+  onScroll();
+
+  /* ---- scroll reveal ---- */
+  var revs=[].slice.call(d.querySelectorAll('.reveal'));
+  if(reduce || !canIO){
+    revs.forEach(function(el){el.classList.add('in');});
+  }else{
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    },{rootMargin:'0px 0px -6% 0px',threshold:0.06});
+    revs.forEach(function(el){io.observe(el);});
+    w.addEventListener('load',function(){
+      setTimeout(function(){
+        revs.forEach(function(el){
+          if(!el.classList.contains('in') && el.getBoundingClientRect().top < w.innerHeight*1.15) el.classList.add('in');
+        });
+      },1600);
+    });
+  }
+
+  /* ---- pixel assemble ---- */
+  function pixelReveal(el){
+    if(el.getAttribute('data-px')==='done') return;
+    el.setAttribute('data-px','done');
+    var txt=(el.textContent||'').replace(/\s+/g,' ').trim();
+    if(!txt) return;
+    var W=el.offsetWidth, H=el.offsetHeight;
+    if(!W||!H) return;
+    var cs=getComputedStyle(el);
+    var dpr=Math.min(w.devicePixelRatio||1,2);
+    var off=d.createElement('canvas');
+    off.width=Math.round(W*dpr); off.height=Math.round(H*dpr);
+    var sx=off.getContext('2d');
+    if(!sx) return;
+    sx.scale(dpr,dpr);
+    var fs=parseFloat(cs.fontSize)||16;
+    var lh=parseFloat(cs.lineHeight)||fs*1.5;
+    sx.font=cs.fontStyle+' '+cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;
+    sx.fillStyle='#ffffff';
+    sx.textBaseline='middle';
+    sx.direction='rtl';
+    sx.textAlign='right';
+    var padR=parseFloat(cs.paddingRight)||0, padL=parseFloat(cs.paddingLeft)||0;
+    var maxW=Math.max(20,W-padR-padL);
+    var words=txt.split(' '), lines=[], cur='';
+    for(var i=0;i<words.length;i++){
+      var t=cur?cur+' '+words[i]:words[i];
+      if(sx.measureText(t).width>maxW && cur){ lines.push(cur); cur=words[i]; } else { cur=t; }
+    }
+    if(cur) lines.push(cur);
+    var startY=(H-lines.length*lh)/2;
+    for(var j=0;j<lines.length;j++){ sx.fillText(lines[j], W-padR, startY+lh*(j+0.5)); }
+
+    var img=sx.getImageData(0,0,off.width,off.height).data;
+    var bs=fs<20?3:(W<520?4:5);
+    var step=Math.max(2,Math.round(bs*dpr));
+    var cells=[];
+    for(var y=0;y<off.height;y+=step){
+      for(var x=0;x<off.width;x+=step){
+        if(img[(y*off.width+x)*4+3]>60) cells.push([x/dpr,y/dpr]);
+      }
+    }
+    if(!cells.length) return;
+    if(cells.length>2800){
+      var k=Math.ceil(cells.length/2800), thin=[];
+      for(var c=0;c<cells.length;c+=k) thin.push(cells[c]);
+      cells=thin;
+    }
+
+    var cv=d.createElement('canvas');
+    cv.width=off.width; cv.height=off.height;
+    cv.style.width=W+'px'; cv.style.height=H+'px';
+    var cx=cv.getContext('2d');
+    if(!cx) return;
+    cx.scale(dpr,dpr);
+    var color=cs.color||'#ffffff';
+    el.classList.add('px-host');
+    el.style.position='relative';
+    el.appendChild(cv);
+    el.classList.add('px-hide');
+
+    var starts=cells.map(function(){
+      return [(Math.random()-0.5)*110,(Math.random()-0.5)*90,Math.random()*170];
+    });
+    var t0=0, DUR=900;
+    function frame(now){
+      if(!t0) t0=now;
+      var t=now-t0, allDone=true;
+      cx.clearRect(0,0,W,H);
+      for(var i=0;i<cells.length;i++){
+        var st=starts[i], p=(t-st[2])/DUR;
+        if(p<0) p=0; if(p>1) p=1; else allDone=false;
+        var e=1-Math.pow(1-p,3);
+        cx.globalAlpha=0.12+0.88*e;
+        cx.fillStyle=color;
+        cx.fillRect(st[0]+(cells[i][0]-st[0])*e, st[1]+(cells[i][1]-st[1])*e, bs-0.6, bs-0.6);
+      }
+      cx.globalAlpha=1;
+      if(!allDone){ w.requestAnimationFrame(frame); }
+      else{
+        cv.style.transition='opacity .28s ease';
+        cv.style.opacity='0';
+        el.classList.remove('px-hide');
+        setTimeout(function(){ if(cv.parentNode) cv.parentNode.removeChild(cv); },320);
+      }
+    }
+    w.requestAnimationFrame(frame);
+  }
+
+  var pxEls=[].slice.call(d.querySelectorAll('[data-pixel]'));
+  if(!reduce && canIO){
+    var pio=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){ pixelReveal(e.target); pio.unobserve(e.target); }
+      });
+    },{rootMargin:'0px 0px -4% 0px',threshold:0.2});
+    pxEls.forEach(function(el){pio.observe(el);});
+  }
+
+  /* ---- zoom lightbox ---- */
+  var lb=d.getElementById('lb'), stage=lb.querySelector('.lb-stage'), card=lb.querySelector('.lb-card');
+  var open=false;
+
+  function openZoom(src){
+    if(open) return;
+    var inner=src.cloneNode(true);
+    inner.removeAttribute('data-zoom');
+    inner.removeAttribute('tabindex');
+    inner.removeAttribute('role');
+    card.innerHTML='';
+    card.appendChild(inner);
+    lb.classList.add('on');
+    lb.setAttribute('aria-hidden','false');
+    d.documentElement.style.overflow='hidden';
+    open=true;
+    if(reduce || !stage.animate) return;
+    var r=src.getBoundingClientRect(), f=stage.getBoundingClientRect();
+    if(!f.width||!f.height) return;
+    var dx=(r.left+r.width/2)-(f.left+f.width/2);
+    var dy=(r.top+r.height/2)-(f.top+f.height/2);
+    var sc=Math.min(r.width/f.width,1);
+    var amp=w.innerWidth<600?0.45:1;
+    stage.animate([
+      {transform:'translate('+dx+'px,'+dy+'px) scale('+sc+') rotate(0deg)',opacity:.4},
+      {transform:'translate('+(dx*0.55+240*amp)+'px,'+(dy*0.55-170*amp)+'px) scale('+(sc*1.45)+') rotate(150deg)',opacity:1,offset:.32},
+      {transform:'translate('+(-270*amp)+'px,'+(200*amp)+'px) scale('+(sc*1.6)+') rotate(290deg)',offset:.56},
+      {transform:'translate('+(215*amp)+'px,'+(-150*amp)+'px) scale('+(sc*1.22)+') rotate(430deg)',offset:.76},
+      {transform:'translate(0px,0px) scale(1) rotate(720deg)',offset:1}
+    ],{duration:1450,easing:'cubic-bezier(.25,.7,.2,1)',fill:'both'});
+  }
+
+  function closeZoom(){
+    if(!open) return;
+    open=false;
+    function hide(){
+      lb.classList.remove('on');
+      lb.setAttribute('aria-hidden','true');
+      d.documentElement.style.overflow='';
+      card.innerHTML='';
+    }
+    if(reduce || !stage.animate){ hide(); return; }
+    var a=stage.animate([{opacity:1},{opacity:0}],{duration:170,easing:'ease-out',fill:'both'});
+    a.onfinish=function(){ stage.getAnimations().forEach(function(x){x.cancel();}); hide(); };
+  }
+
+  d.addEventListener('click',function(e){
+    if(e.target.closest('#lb')){ closeZoom(); return; }
+    var t=e.target.closest('[data-zoom]');
+    if(t){ e.preventDefault(); openZoom(t); }
+  });
+  d.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){ closeZoom(); return; }
+    if((e.key==='Enter'||e.key===' ') && d.activeElement && d.activeElement.hasAttribute && d.activeElement.hasAttribute('data-zoom')){
+      e.preventDefault(); openZoom(d.activeElement);
+    }
+  });
+})();
+</script>
+</body>
+</html>
