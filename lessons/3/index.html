@@ -133,10 +133,20 @@ footer a{color:#cfe0ff}
   .lines .ex{font-size:16px}
 }
 
+
+.playground{margin:28px 0;padding:18px;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:rgba(255,255,255,.045);max-width:100%;overflow:hidden}
+.playground textarea{display:block;width:100%;max-width:100%;min-height:260px;box-sizing:border-box;resize:vertical;padding:12px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:#050812;color:#e9eefb;font:16px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;overflow-x:hidden;user-select:text;-webkit-user-select:text}
+.playground-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.playground button{min-height:44px;padding:9px 14px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:#162441;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+.playground button:first-child{background:#1c3f94}
+.playground .editor-status{min-height:1.5em;color:#a8f0cf;font-size:15px}
+.playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
+@media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
+
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><span>الحصة ٣ من ٩</span><a href="index.html">كل الحصص</a></div></div>
+<div class="top"><div class="wrap"><span>الحصة ٣ من ٩</span></div></div>
 <header class="hero"><div class="wrap">
 <span class="kicker">الحصة ٣ من ٩</span>
 <h1>الصور والقوائم</h1>
@@ -209,13 +219,62 @@ footer a{color:#cfe0ff}
     &lt;li&gt;أفلام الكرتون&lt;/li&gt;
   &lt;/ul&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div>
+&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport"
+        content="width=device-width,
+                 initial-scale=1"&gt;
+  &lt;title&gt;صفحتي&lt;/title&gt;
+  &lt;style&gt;
+    body {
+      background-color: #fdf6e3;
+      color: #22252b;
+      font-size: 18px;
+      text-align: center;
+    }
+    .page {
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 18px;
+    }
+    .box {
+      background-color: #ffffff;
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      color: #1c3f94;
+      font-size: 34px;
+      margin: 0 0 8px;
+    }
+    img {
+      width: 220px;
+      border-radius: 16px;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;أنا يوسف&lt;/h1&gt;
+  &lt;p&gt;عندي ١١ سنة،
+     وبحب الكورة والرسم.&lt;/p&gt;
+  &lt;img src="https://placehold.co/300x200.png"
+       alt="صورة عن الكورة"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;الكورة&lt;/li&gt;
+    &lt;li&gt;الرسم&lt;/li&gt;
+    &lt;li&gt;أفلام الكرتون&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea><div class="playground-buttons"><button type="button" id="run-code">شغّل</button><button type="button" id="copy-code">نسخ الكل</button><button type="button" id="clear-code">مسح الكل</button><button type="button" id="reset-code">رجّع الكود الأصلي</button></div><p class="editor-status" id="editor-status" aria-live="polite"></p><h3>المعاينة</h3><iframe id="student-preview" sandbox="allow-popups" title="معاينة صفحتك بمقاس الموبايل"></iframe></section>
 <h3>كل سطر بيقول إيه</h3>
-<ul class="lines"><li><span class="pc"><code>&lt;img&gt;</code></span><span class="ex">تاج الصورة. ومش بيتقفل، مفيش <code class="inl">&lt;/img&gt;</code>.</span></li><li><span class="pc"><code>src="..."</code></span><span class="ex">مكان الصورة. src يعني المصدر.</span></li><li><span class="pc"><code>alt="..."</code></span><span class="ex">كلام بيظهر لو الصورة مش ظهرت، وبيتقرا للكفيف. اكتب فيه إيه الصورة.</span></li><li><span class="pc"><code>width: 220px</code></span><span class="ex">عرض الصورة. من غيره الصورة بتطلع بمقاسها الأصلي، وممكن تبوّظ الصفحة.</span></li><li><span class="pc"><code>border-radius</code></span><span class="ex">بيدوّر أركان الصورة. جرّب <code class="inl">50%</code> لو عايزها دايرة.</span></li><li><span class="pc"><code>&lt;ul&gt;</code></span><span class="ex">قايمة من غير ترتيب. ul يعني unordered list.</span></li><li><span class="pc"><code>&lt;li&gt;الكورة&lt;/li&gt;</code></span><span class="ex">عنصر واحد في القايمة. li يعني list item.</span></li><li><span class="pc"><code>٣ &lt;li&gt; جوه &lt;ul&gt;</code></span><span class="ex">كل حاجة بتحبها في <code class="inl">&lt;li&gt;</code> لوحدها، وكلهم جوه <code class="inl">&lt;ul&gt;</code> واحدة.</span></li></ul>
-<div class="callout tip"><span class="lbl">لينك الصورة منين؟</span><p>في الكود حاطين صورة مؤقتة من <code class="inl">placehold.co</code> عشان تشوف الشكل. أي صورة على النت ليها لينك ينفع، بس لازم لينك صورة، يعني بينتهي بـ <code class="inl">.jpg</code> أو <code class="inl">.png</code>.</p></div>
+<ul class="lines"><li><span class="pc"><code>&lt;img&gt;</code></span><span class="ex">تاج الصورة. ومش بيتقفل، مفيش <code class="inl">&lt;/img&gt;</code>.</span></li><li><span class="pc"><code>src="..."</code></span><span class="ex">مكان الصورة. src يعني المصدر.</span></li><li><span class="pc"><code>alt="..."</code></span><span class="ex">وصف قصير للصورة. بيظهر لو الصورة ما اتحمّلتش، وقارئ الشاشة يقراه للي بيستخدمه.</span></li><li><span class="pc"><code>width: 220px</code></span><span class="ex">عرض الصورة. من غيره الصورة بتطلع بمقاسها الأصلي، وممكن تبوّظ الصفحة.</span></li><li><span class="pc"><code>border-radius</code></span><span class="ex">بيدوّر أركان الصورة. جرّب <code class="inl">50%</code> لو عايزها دايرة.</span></li><li><span class="pc"><code>&lt;ul&gt;</code></span><span class="ex">قايمة من غير ترتيب. ul يعني unordered list.</span></li><li><span class="pc"><code>&lt;li&gt;الكورة&lt;/li&gt;</code></span><span class="ex">عنصر واحد في القايمة. li يعني list item.</span></li><li><span class="pc"><code>٣ &lt;li&gt; جوه &lt;ul&gt;</code></span><span class="ex">كل حاجة بتحبها في <code class="inl">&lt;li&gt;</code> لوحدها، وكلهم جوه <code class="inl">&lt;ul&gt;</code> واحدة.</span></li></ul><div class="callout tip"><span class="lbl">الصورة والقايمة: المتصفح يعمل إيه؟</span><p>المتصفح يفتح الصورة المكتوبة في src. لو ما لقاهاش، alt يشرح مكانها، وكمان قارئ الشاشة يقدر يقراه.</p><p>width بيحدد عرض الصورة عشان ما تطلعش بره شاشة الموبايل. وكل li بتبقى عنصر لوحده جوه القايمة.</p></div>
+<div class="callout tip"><span class="lbl">رابط الصورة منين؟</span><p>خد رابط ملف صورة نفسه، مش رابط صفحة كاملة. جرّبه لوحده: لو فتحت الصورة، يبقى الرابط شغال.</p></div>
 <h2>امشي معايا خطوة خطوة</h2>
 <p class="small">خطوة واحدة في كل مرة. خلصت خطوة، قول «تم».</p>
-<ol class="steps"><li>افتح صفحتك من الحصة اللي فاتت.</li><li>جوه الـ style، تحت <code class="inl">h1</code>، زوّد <code class="inl">img { width: 220px; border-radius: 16px; }</code>.</li><li>انزل للـ body، وتحت الباراجراف، اكتب <code class="inl">&lt;img src="https://placehold.co/300x200.png" alt="صورة عن الكورة"&gt;</code>.</li><li>دوس تشغيل. المفروض تشوف مستطيل بلون.</li><li>غيّر <code class="inl">alt</code> لكلام يوصف صورتك.</li><li>تحت الصورة اكتب <code class="inl">&lt;ul&gt;&lt;/ul&gt;</code>.</li><li>جوه الـ ul اكتب ٣ سطور <code class="inl">&lt;li&gt;...&lt;/li&gt;</code> بحاجات بتحبها.</li><li>دوس تشغيل، وشوف القايمة نزلت تحت بعضها.</li><li>غيّر <code class="inl">width</code> لـ <code class="inl">160px</code>، وشوف الصورة صغرت.</li><li>قول «تم».</li></ol>
+<ol class="steps"><li>افتح صفحتك من الحصة اللي فاتت.</li><li>جوه الـ style، تحت <code class="inl">h1</code>، زوّد <code class="inl">img { width: 220px; border-radius: 16px; }</code>.</li><li>في المحرر، تحت الفقرة، ضيف سطر الصورة اللي في الكود.</li><li>دوس تشغيل. المفروض تشوف مستطيل بلون.</li><li>غيّر <code class="inl">alt</code> لكلام يوصف صورتك.</li><li>تحت الصورة اكتب <code class="inl">&lt;ul&gt;&lt;/ul&gt;</code>.</li><li>جوه الـ ul اكتب ٣ سطور <code class="inl">&lt;li&gt;...&lt;/li&gt;</code> بحاجات بتحبها.</li><li>دوس تشغيل، وشوف القايمة نزلت تحت بعضها.</li><li>غيّر <code class="inl">width</code> لـ <code class="inl">160px</code>، وشوف الصورة صغرت.</li><li>قول «تم».</li></ol>
 <h2>لو ظهرلك كذا</h2>
 <div class="mist"><p class="what">فيه مربع صغير بعلامة x مكان الصورة</p><p class="why">لينك الصورة غلط، أو ناقص <code class="inl">https://</code>.</p><p class="how"><b>الحل:</b> افتح لينك الصورة لوحده في تاب جديد. لو مفتحش، اللينك هو المشكلة.</p></div>
 <div class="mist"><p class="what">الصورة طلعت كبيرة وخرجت بره الشاشة</p><p class="why">مفيش <code class="inl">width</code>، فالصورة واخدة مقاسها الأصلي.</p><p class="how"><b>الحل:</b> حط <code class="inl">img { width: 220px; }</code> وخلاص.</p></div>
@@ -225,15 +284,9 @@ footer a{color:#cfe0ff}
 <h2>واجبك</h2>
 <div class="callout fix"><span class="lbl">حاجة صغيرة، ٥ دقايق</span><p>زوّد حاجة رابعة بتحبها في القايمة، وغيّر عرض الصورة لـ <code class="inl">170px</code>.</p></div>
 <p class="outro">بقت صفحة فيها صورة وقايمة. الحصة الجاية هنرتّبها في صناديق.</p>
-<nav class="nav">
-<a class="btn" href="../2/index.html">→ الحصة ٢: الألوان والخطوط</a>
-<a class="btn" href="index.html">صفحة الحصص</a>
-<a class="btn primary" href="../4/index.html">الحصة ٤: الترتيب والمسافات ←</a>
-</nav>
+
 </main>
-<footer><div class="wrap">
-دي صفحة شرح للتلميذ في كورس «أول صفحة ويب». <a href="index.html">كل الحصص</a> · <a href="https://alamatak.github.io/first-web-page/">صفحة الكورس</a>
-</div></footer>
+
 <script>
 (function(){
   var btns=document.querySelectorAll('.copy');
@@ -257,5 +310,23 @@ footer a{color:#cfe0ff}
   }
 })();
 </script>
+<script>
+(function(){
+  var editor=document.getElementById('student-code');
+  var preview=document.getElementById('student-preview');
+  var original=editor.value;
+  var status=document.getElementById('editor-status');
+  function showPreview(){preview.srcdoc=editor.value;}
+  document.getElementById('run-code').addEventListener('click',showPreview);
+  document.getElementById('reset-code').addEventListener('click',function(){editor.value=original;showPreview();status.textContent='رجّعنا الكود الأصلي.';});
+  document.getElementById('clear-code').addEventListener('click',function(){editor.value='';preview.srcdoc='';status.textContent='المحرر فاضي. اكتب كودك أو رجّع النسخة الأصلية.';});
+  document.getElementById('copy-code').addEventListener('click',function(){
+    function fallback(){editor.focus();editor.select();try{document.execCommand('copy');status.textContent='اتنسخ الكود كله.';}catch(e){status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.';}}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(editor.value).then(function(){status.textContent='اتنسخ الكود كله.';},fallback);}else{fallback();}
+  });
+  showPreview();
+})();
+</script>
+
 </body>
 </html>
