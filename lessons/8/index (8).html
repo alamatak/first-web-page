@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الشكل على الموبايل | أول صفحة ويب</title>
+<meta name="theme-color" content="#070b16">
+<meta name="description" content="النهاردة صفحتك هتتظبط على الموبايل: الخط مش صغير، مفيش حاجة طالعة بره الشاشة، والزرار سهل يتدوس.">
+<style>
+:root{
+  --bg:#070b16; --ink:#e9eefb; --muted:#9aa6c2;
+  --line:rgba(255,255,255,.10); --card:rgba(255,255,255,.045);
+  --blue:#6f9bff; --gold:#ffcf6b; --mint:#6ee7b7;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:
+    radial-gradient(900px 520px at 84% -6%, rgba(111,155,255,.18), transparent 62%),
+    radial-gradient(760px 460px at 4% 4%, rgba(110,231,183,.09), transparent 60%),
+    #070b16;
+  color:var(--ink);
+  font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;
+  font-size:18px; line-height:1.95;
+  overflow-x:hidden;
+}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:20;background:rgba(7,11,22,.93);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;font-size:14px}
+.top a{color:#cfe0ff;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 13px;background:var(--card);white-space:nowrap}
+.top span{color:var(--muted);font-size:13.5px}
+header.hero{padding:26px 0 4px}
+.kicker{display:inline-block;font-size:13px;color:#cfe0ff;background:rgba(111,155,255,.14);
+  border:1px solid rgba(111,155,255,.28);border-radius:999px;padding:4px 14px}
+h1{font-size:clamp(27px,7.4vw,40px);line-height:1.35;margin:12px 0 10px;font-weight:800;color:#fff;letter-spacing:-.2px}
+h1 .accent{color:var(--gold)}
+.goal{font-size:17px;color:var(--muted);margin:0}
+h2{font-size:clamp(21px,5.4vw,27px);line-height:1.5;margin:34px 0 10px;font-weight:800;color:#fff}
+h3{font-size:18.5px;margin:20px 0 8px;color:#fff}
+p{margin:0 0 14px}
+ul.clean{list-style:none;margin:0 0 14px;padding:0}
+ul.clean li{position:relative;padding-inline-start:24px;margin-bottom:8px}
+ul.clean li::before{content:"";position:absolute;inset-inline-start:0;top:.78em;width:8px;height:8px;
+  border-radius:2px;background:linear-gradient(135deg,var(--blue),var(--mint))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.small{font-size:15.5px;color:var(--muted)}
+b,strong{color:#fff}
+code.inl{background:rgba(111,155,255,.16);color:#dfe8ff;border-radius:7px;padding:1px 7px;
+  font-family:"Noto Naskh Arabic",ui-monospace,Consolas,"Courier New",monospace;font-size:15px;direction:ltr;unicode-bidi:isolate;display:inline-block}
+/* ---- code ---- */
+.codewrap{position:relative;margin:14px 0 8px}
+pre{
+  direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;
+  background:#080e1c;border:1px solid rgba(111,155,255,.20);border-radius:16px;
+  padding:46px 14px 16px;margin:0;color:#d7e2ff;
+  font-family:"Noto Naskh Arabic",ui-monospace,Consolas,"Courier New",monospace;
+  font-size:15px;line-height:1.85;
+}
+pre.small{font-size:14px}
+.copy{position:absolute;top:8px;left:8px;z-index:3;border:1px solid rgba(111,155,255,.35);
+  background:rgba(111,155,255,.18);color:#eaf0ff;border-radius:9px;padding:5px 11px;
+  font-family:inherit;font-size:13px;cursor:pointer}
+.copy:active{background:rgba(111,155,255,.35)}
+/* ---- line by line ---- */
+.lines{margin:6px 0 0;padding:0;list-style:none}
+.lines li{padding:11px 0;border-bottom:1px dashed var(--line)}
+.lines li:last-child{border-bottom:0}
+.lines .pc{display:block;margin-bottom:4px}
+.lines .pc code{background:rgba(111,155,255,.15);color:#e2eaff;border-radius:7px;padding:2px 8px;
+  font-family:"Noto Naskh Arabic",ui-monospace,Consolas,monospace;font-size:14.5px;direction:ltr;unicode-bidi:isolate;display:inline-block}
+.lines .ex{display:block;font-size:16.5px;color:#cfd8ec}
+/* ---- plan ---- */
+.plan{display:grid;gap:9px;margin:12px 0 0}
+.plan .row{display:grid;grid-template-columns:80px 1fr;gap:12px;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:16px}
+.plan .t{color:var(--gold);font-weight:800;font-size:14px;padding-top:2px;white-space:nowrap}
+/* ---- steps ---- */
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0 0}
+.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin-bottom:16px;font-size:17px}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:1px;width:29px;height:29px;
+  border-radius:9px;background:linear-gradient(135deg,rgba(111,155,255,.95),rgba(110,231,183,.85));
+  color:#06101f;font-size:14px;font-weight:800;display:grid;place-items:center}
+/* ---- callouts ---- */
+.callout{border-radius:14px;padding:14px 16px;margin:14px 0;font-size:16.5px}
+.callout p:last-child{margin-bottom:0}
+.tip{background:rgba(111,155,255,.10);border:1px solid rgba(111,155,255,.26)}
+.warn{background:rgba(255,207,107,.08);border:1px solid rgba(255,207,107,.26)}
+.fix{background:rgba(110,231,183,.07);border:1px solid rgba(110,231,183,.24)}
+.callout .lbl{display:block;font-weight:800;font-size:14px;letter-spacing:.2px;margin-bottom:4px;color:#fff}
+/* ---- mistake blocks ---- */
+.mist{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.mist .what{font-weight:800;color:#fff;font-size:16.5px;margin:0 0 4px}
+.mist .why{font-size:15.5px;color:var(--muted);margin:0 0 6px}
+.mist .how{font-size:16px;margin:0;color:#cfead9}
+/* ---- preview mock ---- */
+.browserbar{background:#ece5d6;color:#4a4f59;font-size:12px;padding:9px 13px;direction:ltr;text-align:left;
+  border-radius:14px 14px 0 0;font-family:ui-monospace,Consolas,monospace}
+.mock{background:#fdf6e3;color:#22252b;padding:24px 18px 26px;text-align:center;line-height:1.85;
+  border-radius:0 0 14px 14px;font-size:16px}
+.mock h4{color:#1c3f94;font-size:23px;margin:0 0 8px;font-weight:800;line-height:1.45}
+.mock p{color:#3b3f47;margin:0 auto 14px;font-size:15.5px;max-width:26em}
+.mock ul{list-style:none;margin:0 auto;padding:0;max-width:230px;text-align:start}
+.mock li{position:relative;padding-inline-start:20px;margin-bottom:6px;font-size:15.5px;color:#3b3f47}
+.mock li::before{content:"";position:absolute;inset-inline-start:0;top:.75em;width:7px;height:7px;background:#1c3f94;border-radius:2px}
+.mock .ph{width:150px;height:100px;margin:0 auto 16px;border-radius:12px;
+  background:linear-gradient(135deg,#a8c0ff,#ffd6a5)}
+.mock .box{background:#fff;border:1px solid #e6dcc4;border-radius:12px;padding:14px 12px;margin:0 0 12px}
+/* ---- nav ---- */
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 6px}
+.btn{flex:1 1 150px;text-align:center;text-decoration:none;padding:14px 12px;border-radius:14px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;font-size:16px}
+.btn.primary{background:linear-gradient(135deg,rgba(111,155,255,.95),rgba(110,231,183,.85));color:#06101f;border:0}
+.btn.off{opacity:.45}
+footer{margin-top:30px;border-top:1px solid var(--line);padding:20px 0 46px;color:var(--muted);font-size:14px}
+footer a{color:#cfe0ff}
+/* ---- home list ---- */
+.lessons{display:grid;gap:12px;margin:14px 0 0;padding:0;list-style:none}
+.lessons a{display:block;text-decoration:none;color:inherit;background:var(--card);
+  border:1px solid var(--line);border-radius:16px;padding:15px 16px}
+.lessons .n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
+  border-radius:9px;background:linear-gradient(135deg,rgba(111,155,255,.95),rgba(110,231,183,.85));
+  color:#06101f;font-weight:800;font-size:15px;margin-inline-end:9px;vertical-align:middle}
+.lessons .tt{font-weight:800;color:#fff;font-size:17.5px}
+.lessons .dd{display:block;font-size:15.5px;color:var(--muted);margin-top:5px}
+@media (max-width:480px){
+  body{font-size:17px}
+  pre{font-size:14.5px;line-height:1.9}
+  .plan .row{grid-template-columns:66px 1fr;font-size:15.5px}
+  .lines .ex{font-size:16px}
+}
+
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>الحصة ٨ من ٩</span><a href="index.html">كل الحصص</a></div></div>
+<header class="hero"><div class="wrap">
+<span class="kicker">الحصة ٨ من ٩</span>
+<h1>الشكل على الموبايل</h1>
+<p class="goal">النهاردة صفحتك هتتظبط على الموبايل: الخط مش صغير، مفيش حاجة طالعة بره الشاشة، والزرار سهل يتدوس.</p>
+</div></header>
+<main class="wrap">
+<h2>النهاردة هنعمل إيه</h2>
+
+<div class="browserbar">index.html — على الموبايل</div>
+<div class="mock" style="background:#fdf6e3;padding:12px 10px;max-width:280px;margin:0 auto">
+<div class="box" style="padding:12px"><h4 style="color:#1c3f94;font-size:19px;margin:0 0 5px">أنا يوسف</h4><p style="color:#22252b;margin:0;font-size:14px">عندي ١١ سنة، وبحب الكورة والرسم.</p></div>
+<div class="box" style="padding:10px"><div class="ph" style="width:100%;height:96px;margin:0"></div></div>
+<div class="box" style="padding:10px"><span style="display:block;background:#1c3f94;color:#fff;padding:10px;border-radius:999px;font-weight:800;font-size:14px">هواياتي بالتفصيل</span></div>
+</div>
+<p class="small" style="margin-top:8px">الصورة واخدة عرض الشاشة، والزرار بقى بعرض الصفحة، والخط مناسب للإيد.</p>
+
+<ul class="clean"><li>سطر <code class="inl">viewport</code> في الـ head، عشان الموبايل يفتح الصفحة بمقاسها الصح.</li><li>قاعدة <code class="inl">@media</code> بتشتغل بس لما الشاشة تبقى صغيرة.</li></ul>
+<h2>٤٥ دقيقة بالترتيب</h2>
+<div class="plan"><div class="row"><div class="t">٥ دقايق</div><div>بنفتح صفحتنا على موبايل حقيقي، ونشوف إيه اللي مش مظبوط.</div></div><div class="row"><div class="t">٨ دقايق</div><div>عرض: بنشيل سطر الـ viewport ونشوف الفرق، وبعدين نرجّعه.</div></div><div class="row"><div class="t">١٩ دقيقة</div><div>إنت بتشتغل: viewport، وقاعدة الموبايل، والصورة والزرار.</div></div><div class="row"><div class="t">٥ دقايق</div><div>بريك.</div></div><div class="row"><div class="t">٥ دقايق</div><div>كل واحد يوري صفحته على موبايل اللي جنبه.</div></div><div class="row"><div class="t">٣ دقايق</div><div>تجميع وواجب.</div></div></div>
+<h2>الكود</h2>
+<p class="small">الجديد: سطر <code class="inl">viewport</code> فوق، وبلوك <code class="inl">@media</code> تحت في الآخر.</p>
+<div class="codewrap"><button class="copy" type="button">انسخ الكود</button><pre class="">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport"
+        content="width=device-width,
+                 initial-scale=1"&gt;
+  &lt;title&gt;صفحة يوسف&lt;/title&gt;
+  &lt;style&gt;
+    body {
+      background-color: #fdf6e3;
+      color: #22252b;
+      font-size: 18px;
+      text-align: center;
+    }
+    .page {
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 18px;
+    }
+    .box {
+      background-color: #ffffff;
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      color: #1c3f94;
+      font-size: 34px;
+      margin: 0 0 8px;
+    }
+    img {
+      width: 200px;
+      border-radius: 16px;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #1c3f94;
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    /* الشاشات الصغيرة: الموبايل */
+    @media (max-width: 500px) {
+      h1 { font-size: 28px; }
+      .page { padding: 12px; }
+      .box { padding: 14px; }
+      img { width: 100%; }
+      .btn { display: block; }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="page"&gt;
+    &lt;div class="box"&gt;
+      &lt;h1&gt;أنا يوسف&lt;/h1&gt;
+      &lt;p&gt;عندي ١١ سنة،
+         وبحب الكورة والرسم.&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="box"&gt;
+      &lt;img src="https://placehold.co/300x200.png"
+           alt="صورة عن الكورة"&gt;
+    &lt;/div&gt;
+    &lt;div class="box"&gt;
+      &lt;a class="btn"
+         href="hobbies.html"&gt;هواياتي بالتفصيل&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre></div>
+<h3>كل سطر معناه إيه</h3>
+<ul class="lines"><li><span class="pc"><code>&lt;meta name="viewport" ...&gt;</code></span><span class="ex">بيقول للموبايل: اعرض الصفحة بعرض الشاشة الحقيقي، مش بعرض لابتوب مصغّر.</span></li><li><span class="pc"><code>width=device-width</code></span><span class="ex">خد عرض الجهاز نفسه.</span></li><li><span class="pc"><code>initial-scale=1</code></span><span class="ex">ابدأ من غير تصغير ولا تكبير.</span></li><li><span class="pc"><code>@media (max-width: 500px)</code></span><span class="ex">القواعد اللي جواه بتشتغل بس لو الشاشة أصغر من 500 بكسل.</span></li><li><span class="pc"><code>h1 { font-size: 28px; } جوه الـ media</code></span><span class="ex">نفس العنوان، بس أصغر على الموبايل. الـ 34px كبير على شاشة صغيرة.</span></li><li><span class="pc"><code>img { width: 100%; }</code></span><span class="ex">الصورة تاخد عرض الصندوق اللي هي جواه، فمش هتطلع بره الشاشة.</span></li><li><span class="pc"><code>.btn { display: block; }</code></span><span class="ex">الزرار ياخد سطر كامل، فيبقى سهل يتدوس بالإيد.</span></li><li><span class="pc"><code>ترتيب القواعد</code></span><span class="ex">قواعد الموبايل تتحط في الآخر، عشان هي اللي تغلب.</span></li></ul>
+<div class="callout tip"><span class="lbl">إزاي تشوف صفحتك زي الموبايل وإنت على لابتوب؟</span><p>دوس كليك يمين، واختار Inspect، وبعدين دوس على أيقونة الموبايل (شكل مستطيل صغير). كده تشوف صفحتك بعرض موبايل من غير ما تفتح موبايل.</p></div>
+<h2>خطوة بخطوة على الشاشة</h2>
+<p class="small">خطوة واحدة في كل مرة. خلصت خطوة، قول «تم».</p>
+<ol class="steps"><li>افتح صفحتك، واتأكد إن سطر <code class="inl">&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code> موجود جوه الـ head.</li><li>افتح الصفحة على موبايل. لو الكلام صغير جدًا، الـ viewport هو السبب.</li><li>انزل لآخر الـ style، وتحت آخر قاعدة، سيب سطر فاضي.</li><li>اكتب <code class="inl">@media (max-width: 500px) { }</code> وسيب سطر فاضي جوه الأقواس.</li><li>جوه الأقواس اكتب <code class="inl">h1 { font-size: 28px; }</code>.</li><li>تحتها <code class="inl">.page { padding: 12px; }</code> و <code class="inl">.box { padding: 14px; }</code>.</li><li>تحتها <code class="inl">img { width: 100%; }</code>.</li><li>تحتها <code class="inl">.btn { display: block; }</code>.</li><li>اعمل Refresh على الموبايل، وشوف الفرق.</li><li>ارفع الملف المحدّث، وقول «تم».</li></ol>
+<h2>لو ظهرلك كذا</h2>
+<div class="mist"><p class="what">الصفحة على الموبايل صغيرة جدًا وكأنها صفحة لابتوب مصغّرة</p><p class="why">مفيش سطر <code class="inl">viewport</code>.</p><p class="how"><b>الحل:</b> حطه في الـ head بالظبط زي ما هو في الكود.</p></div>
+<div class="mist"><p class="what">قواعد الموبايل مش شغالة خالص</p><p class="why">الـ <code class="inl">@media</code> مكتوب قبل القواعد العادية، أو الأقواس مش مقفولة.</p><p class="how"><b>الحل:</b> الـ media في الآخر، وكل <code class="inl">{</code> ليها <code class="inl">}</code>.</p></div>
+<div class="mist"><p class="what">الصورة طالعة بره الشاشة</p><p class="why">عرضها ثابت بالبكسل، زي 300px.</p><p class="how"><b>الحل:</b> جوه الـ media حط <code class="inl">img { width: 100%; }</code>.</p></div>
+<div class="mist"><p class="what">الزرار صغير وصعب يتدوس بالإيد</p><p class="why">الزرار بحجم الكلام بس.</p><p class="how"><b>الحل:</b> جوه الـ media حط <code class="inl">.btn { display: block; }</code> و <code class="inl">padding</code> أكبر.</p></div>
+<div class="mist"><p class="what">الشاشة بتتحرك يمين وشمال وإنت بتقرا</p><p class="why">فيه حاجة أعرض من الشاشة، غالبًا صورة أو لينك طويل.</p><p class="how"><b>الحل:</b> حط <code class="inl">img { width: 100%; }</code> و <code class="inl">body { margin: 0; }</code>.</p></div>
+<h2>واجبك</h2>
+<div class="callout fix"><span class="lbl">حاجة صغيرة، ٥ دقايق</span><p>غيّر <code class="inl">max-width</code> في الـ media لـ <code class="inl">600px</code>، وزوّد قاعدة بتكبّر المسافة بين الصناديق على الموبايل.</p></div>
+<nav class="nav">
+<a class="btn" href="../7/index.html">→ الحصة ٧: صفحة تانية ولينك بينهم</a>
+<a class="btn" href="index.html">صفحة الحصص</a>
+<a class="btn primary" href="../9/index.html">الحصة ٩: صفحتك الكاملة ←</a>
+</nav>
+</main>
+<footer><div class="wrap">
+دي صفحة شرح للتلميذ في كورس «أول صفحة ويب». <a href="index.html">كل الحصص</a> · <a href="https://alamatak.github.io/first-web-page/">صفحة الكورس</a>
+</div></footer>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.copy');
+  for(var i=0;i<btns.length;i++){
+    btns[i].addEventListener('click',function(){
+      var pre=this.parentNode.querySelector('pre');
+      var txt=pre.innerText;
+      var done=this;
+      function ok(){done.textContent='اتنسخ ✓';setTimeout(function(){done.textContent='انسخ الكود';},1800);}
+      function fallback(){
+        var ta=document.createElement('textarea');
+        ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.focus();ta.select();
+        try{document.execCommand('copy');ok();}catch(e){done.textContent='علّم وانسخ بإيدك';}
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(ok,fallback);
+      }else{fallback();}
+    });
+  }
+})();
+</script>
+</body>
+</html>
