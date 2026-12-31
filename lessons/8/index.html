@@ -133,10 +133,20 @@ footer a{color:#cfe0ff}
   .lines .ex{font-size:16px}
 }
 
+
+.playground{margin:28px 0;padding:18px;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:rgba(255,255,255,.045);max-width:100%;overflow:hidden}
+.playground textarea{display:block;width:100%;max-width:100%;min-height:260px;box-sizing:border-box;resize:vertical;padding:12px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:#050812;color:#e9eefb;font:16px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;overflow-x:hidden;user-select:text;-webkit-user-select:text}
+.playground-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.playground button{min-height:44px;padding:9px 14px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:#162441;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+.playground button:first-child{background:#1c3f94}
+.playground .editor-status{min-height:1.5em;color:#a8f0cf;font-size:15px}
+.playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
+@media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
+
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><span>الحصة ٨ من ٩</span><a href="index.html">كل الحصص</a></div></div>
+<div class="top"><div class="wrap"><span>الحصة ٨ من ٩</span></div></div>
 <header class="hero"><div class="wrap">
 <span class="kicker">الحصة ٨ من ٩</span>
 <h1>الشكل على الموبايل</h1>
@@ -231,13 +241,86 @@ footer a{color:#cfe0ff}
     &lt;/div&gt;
   &lt;/div&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div>
+&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport"
+        content="width=device-width,
+                 initial-scale=1"&gt;
+  &lt;title&gt;صفحة يوسف&lt;/title&gt;
+  &lt;style&gt;
+    body {
+      background-color: #fdf6e3;
+      color: #22252b;
+      font-size: 18px;
+      text-align: center;
+    }
+    .page {
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 18px;
+    }
+    .box {
+      background-color: #ffffff;
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      color: #1c3f94;
+      font-size: 34px;
+      margin: 0 0 8px;
+    }
+    img {
+      width: 200px;
+      border-radius: 16px;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #1c3f94;
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    /* الشاشات الصغيرة: الموبايل */
+    @media (max-width: 500px) {
+      h1 { font-size: 28px; }
+      .page { padding: 12px; }
+      .box { padding: 14px; }
+      img { width: 100%; }
+      .btn { display: block; }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="page"&gt;
+    &lt;div class="box"&gt;
+      &lt;h1&gt;أنا يوسف&lt;/h1&gt;
+      &lt;p&gt;عندي ١١ سنة،
+         وبحب الكورة والرسم.&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="box"&gt;
+      &lt;img src="https://placehold.co/300x200.png"
+           alt="صورة عن الكورة"&gt;
+    &lt;/div&gt;
+    &lt;div class="box"&gt;
+      &lt;a class="btn"
+         href="hobbies.html"&gt;هواياتي بالتفصيل&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea><div class="playground-buttons"><button type="button" id="run-code">شغّل</button><button type="button" id="copy-code">نسخ الكل</button><button type="button" id="clear-code">مسح الكل</button><button type="button" id="reset-code">رجّع الكود الأصلي</button></div><p class="editor-status" id="editor-status" aria-live="polite"></p><h3>المعاينة</h3><iframe id="student-preview" sandbox="allow-popups" title="معاينة صفحتك بمقاس الموبايل"></iframe></section>
 <h3>كل سطر بيقول إيه</h3>
-<ul class="lines"><li><span class="pc"><code>&lt;meta name="viewport"&gt;</code></span><span class="ex">بيقول للموبايل: اعرض الصفحة بعرض الشاشة الحقيقي، مش بعرض لابتوب مصغّر.</span></li><li><span class="pc"><code>width=device-width</code></span><span class="ex">خد عرض الجهاز نفسه.</span></li><li><span class="pc"><code>initial-scale=1</code></span><span class="ex">ابدأ من غير تصغير ولا تكبير.</span></li><li><span class="pc"><code>@media (max-width: 500px)</code></span><span class="ex">القواعد اللي جواه بتشتغل بس لو الشاشة أصغر من 500 بكسل.</span></li><li><span class="pc"><code>h1 { font-size: 28px; }</code></span><span class="ex">نفس العنوان، بس أصغر على الموبايل. 34 كبير على شاشة صغيرة.</span></li><li><span class="pc"><code>img { width: 100%; }</code></span><span class="ex">الصورة تاخد عرض الصندوق اللي هي جواه، فمش هتطلع بره الشاشة.</span></li><li><span class="pc"><code>.btn { display: block; }</code></span><span class="ex">الزرار ياخد سطر كامل، فيبقى سهل يتدوس بالإيد.</span></li><li><span class="pc"><code>ترتيب القواعد</code></span><span class="ex">قواعد الموبايل في الآخر، عشان هي اللي تغلب.</span></li></ul>
+<ul class="lines"><li><span class="pc"><code>&lt;meta name="viewport"&gt;</code></span><span class="ex">بيقول للموبايل: اعرض الصفحة بعرض الشاشة الحقيقي، مش بعرض لابتوب مصغّر.</span></li><li><span class="pc"><code>width=device-width</code></span><span class="ex">خد عرض الجهاز نفسه.</span></li><li><span class="pc"><code>initial-scale=1</code></span><span class="ex">ابدأ من غير تصغير ولا تكبير.</span></li><li><span class="pc"><code>@media (max-width: 500px)</code></span><span class="ex">القواعد اللي جواه بتشتغل بس لو الشاشة أصغر من 500 بكسل.</span></li><li><span class="pc"><code>h1 { font-size: 28px; }</code></span><span class="ex">نفس العنوان، بس أصغر على الموبايل. 34 كبير على شاشة صغيرة.</span></li><li><span class="pc"><code>img { width: 100%; }</code></span><span class="ex">الصورة تاخد عرض الصندوق اللي هي جواه، فمش هتطلع بره الشاشة.</span></li><li><span class="pc"><code>.btn { display: block; }</code></span><span class="ex">الزرار ياخد سطر كامل، فيبقى سهل يتدوس بالإيد.</span></li><li><span class="pc"><code>ترتيب القواعد</code></span><span class="ex">قواعد الموبايل في الآخر، عشان هي اللي تغلب.</span></li></ul><div class="callout tip"><span class="lbl">إزاي الموبايل يختار شكل الصفحة؟</span><p>سطر viewport بيقول للمتصفح يستخدم عرض شاشة الموبايل الحقيقي، بدل ما يصغّر صفحة كمبيوتر.</p><p>@media قاعدة بشرط: المتصفح يطبق اللي جواها بس لما الشاشة أصغر من الرقم. والقواعد اللي تيجي بعدين ممكن تغيّر نفس الخاصية.</p></div>
 <div class="callout tip"><span class="lbl">إزاي تشوف صفحتك زي الموبايل وإنت على لابتوب؟</span><p>كليك يمين، واختار Inspect، وبعدين دوس على أيقونة الموبايل (شكل مستطيل صغير). كده تشوف صفحتك بعرض موبايل من غير ما تفتح موبايل.</p></div>
 <h2>امشي معايا خطوة خطوة</h2>
 <p class="small">خطوة واحدة في كل مرة. خلصت خطوة، قول «تم».</p>
-<ol class="steps"><li>افتح صفحتك، واتأكد إن سطر <code class="inl">&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code> موجود في الـ head.</li><li>افتح الصفحة على موبايل. لو الكلام صغير جدًا، الـ viewport هو السبب.</li><li>انزل لآخر الـ style، وتحت آخر قاعدة، سيب سطر فاضي.</li><li>اكتب <code class="inl">@media (max-width: 500px) { }</code>، وسيب سطر فاضي جوه الأقواس.</li><li>جوه الأقواس اكتب <code class="inl">h1 { font-size: 28px; }</code>.</li><li>تحتها <code class="inl">.page { padding: 12px; }</code> و <code class="inl">.box { padding: 14px; }</code>.</li><li>تحتها <code class="inl">img { width: 100%; }</code>.</li><li>تحتها <code class="inl">.btn { display: block; }</code>.</li><li>اعمل Refresh على الموبايل، وشوف الفرق.</li><li>ارفع الملف المحدّث، وقول «تم».</li></ol>
+<div class="callout tip"><span class="lbl">معلومة مهمة</span><p>لو عمرك أقل من 13 سنة، ما تعملش حساب GitHub وما تدخلش على حساب حد تاني. جهّز الملف، وخلي المعلم أو ولي أمرك ينشره من حسابه.</p><p>قبل ما تنشر: الصفحة هتبقى متاحة لأي حد على الإنترنت. ما تكتبش رقمك أو عنوان بيتك، واستأذن ولي أمرك قبل النشر.</p></div>
+<ol class="steps"><li>افتح صفحتك، واتأكد إن سطر <code class="inl">&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code> موجود في الـ head.</li><li>افتح الصفحة على موبايل. لو الكلام صغير جدًا، الـ viewport هو السبب.</li><li>انزل لآخر الـ style، وتحت آخر قاعدة، سيب سطر فاضي.</li><li>اكتب <code class="inl">@media (max-width: 500px) { }</code>، وسيب سطر فاضي جوه الأقواس.</li><li>جوه الأقواس اكتب <code class="inl">h1 { font-size: 28px; }</code>.</li><li>تحتها <code class="inl">.page { padding: 12px; }</code> و <code class="inl">.box { padding: 14px; }</code>.</li><li>تحتها <code class="inl">img { width: 100%; }</code>.</li><li>تحتها <code class="inl">.btn { display: block; }</code>.</li><li>اعمل Refresh على الموبايل، وشوف الفرق.</li><li>خلي المعلم أو ولي أمرك يرفع الملف المحدّث. وبعدها افتحوا الصفحة تاني وقولوا «تم».</li></ol>
 <h2>لو ظهرلك كذا</h2>
 <div class="mist"><p class="what">الصفحة على الموبايل صغيرة جدًا، كأنها صفحة لابتوب مصغّرة</p><p class="why">مفيش سطر <code class="inl">viewport</code>.</p><p class="how"><b>الحل:</b> حطه في الـ head بالظبط زي ما هو في الكود.</p></div>
 <div class="mist"><p class="what">قواعد الموبايل مش شغالة خالص</p><p class="why">الـ <code class="inl">@media</code> مكتوب قبل القواعد العادية، أو الأقواس مش مقفولة.</p><p class="how"><b>الحل:</b> الـ media في الآخر، وكل <code class="inl">{</code> ليها <code class="inl">}</code>.</p></div>
@@ -247,15 +330,9 @@ footer a{color:#cfe0ff}
 <h2>واجبك</h2>
 <div class="callout fix"><span class="lbl">حاجة صغيرة، ٥ دقايق</span><p>غيّر <code class="inl">max-width</code> في الـ media لـ <code class="inl">600px</code>، وزوّد قاعدة بتكبّر المسافة بين الصناديق على الموبايل.</p></div>
 <p class="outro">صفحتك بقت مظبوطة على أي شاشة. الحصة الجاية بنجمع كل حاجة.</p>
-<nav class="nav">
-<a class="btn" href="../7/index.html">→ الحصة ٧: صفحة تانية ولينك بينهم</a>
-<a class="btn" href="index.html">صفحة الحصص</a>
-<a class="btn primary" href="../9/index.html">الحصة ٩: صفحتك الكاملة ←</a>
-</nav>
+
 </main>
-<footer><div class="wrap">
-دي صفحة شرح للتلميذ في كورس «أول صفحة ويب». <a href="index.html">كل الحصص</a> · <a href="https://alamatak.github.io/first-web-page/">صفحة الكورس</a>
-</div></footer>
+
 <script>
 (function(){
   var btns=document.querySelectorAll('.copy');
@@ -279,5 +356,23 @@ footer a{color:#cfe0ff}
   }
 })();
 </script>
+<script>
+(function(){
+  var editor=document.getElementById('student-code');
+  var preview=document.getElementById('student-preview');
+  var original=editor.value;
+  var status=document.getElementById('editor-status');
+  function showPreview(){preview.srcdoc=editor.value;}
+  document.getElementById('run-code').addEventListener('click',showPreview);
+  document.getElementById('reset-code').addEventListener('click',function(){editor.value=original;showPreview();status.textContent='رجّعنا الكود الأصلي.';});
+  document.getElementById('clear-code').addEventListener('click',function(){editor.value='';preview.srcdoc='';status.textContent='المحرر فاضي. اكتب كودك أو رجّع النسخة الأصلية.';});
+  document.getElementById('copy-code').addEventListener('click',function(){
+    function fallback(){editor.focus();editor.select();try{document.execCommand('copy');status.textContent='اتنسخ الكود كله.';}catch(e){status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.';}}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(editor.value).then(function(){status.textContent='اتنسخ الكود كله.';},fallback);}else{fallback();}
+  });
+  showPreview();
+})();
+</script>
+
 </body>
 </html>
