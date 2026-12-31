@@ -133,10 +133,20 @@ footer a{color:#cfe0ff}
   .lines .ex{font-size:16px}
 }
 
+
+.playground{margin:28px 0;padding:18px;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:rgba(255,255,255,.045);max-width:100%;overflow:hidden}
+.playground textarea{display:block;width:100%;max-width:100%;min-height:260px;box-sizing:border-box;resize:vertical;padding:12px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:#050812;color:#e9eefb;font:16px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;overflow-x:hidden;user-select:text;-webkit-user-select:text}
+.playground-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.playground button{min-height:44px;padding:9px 14px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:#162441;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+.playground button:first-child{background:#1c3f94}
+.playground .editor-status{min-height:1.5em;color:#a8f0cf;font-size:15px}
+.playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
+@media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
+
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><span>الحصة ٥ من ٩</span><a href="index.html">كل الحصص</a></div></div>
+<div class="top"><div class="wrap"><span>الحصة ٥ من ٩</span></div></div>
 <header class="hero"><div class="wrap">
 <span class="kicker">الحصة ٥ من ٩</span>
 <h1>اللينكات والأزرار</h1>
@@ -234,9 +244,85 @@ footer a{color:#cfe0ff}
 
   &lt;/div&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div>
+&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport"
+        content="width=device-width,
+                 initial-scale=1"&gt;
+  &lt;title&gt;صفحتي&lt;/title&gt;
+  &lt;style&gt;
+    body {
+      background-color: #fdf6e3;
+      color: #22252b;
+      font-size: 18px;
+      text-align: center;
+    }
+    .page {
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 18px;
+    }
+    .box {
+      background-color: #ffffff;
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      color: #1c3f94;
+      font-size: 34px;
+      margin: 0 0 8px;
+    }
+    img {
+      width: 200px;
+      border-radius: 16px;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #1c3f94;
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="page"&gt;
+
+    &lt;div class="box"&gt;
+      &lt;h1&gt;أنا يوسف&lt;/h1&gt;
+      &lt;p&gt;عندي ١١ سنة،
+         وبحب الكورة والرسم.&lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;div class="box"&gt;
+      &lt;img src="https://placehold.co/300x200.png"
+           alt="صورة عن الكورة"&gt;
+    &lt;/div&gt;
+
+    &lt;div class="box"&gt;
+      &lt;ul&gt;
+        &lt;li&gt;الكورة&lt;/li&gt;
+        &lt;li&gt;الرسم&lt;/li&gt;
+        &lt;li&gt;أفلام الكرتون&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/div&gt;
+
+    &lt;div class="box"&gt;
+      &lt;a class="btn"
+         href="https://ar.wikipedia.org"
+         target="_blank"&gt;موقع بحبه&lt;/a&gt;
+    &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea><div class="playground-buttons"><button type="button" id="run-code">شغّل</button><button type="button" id="copy-code">نسخ الكل</button><button type="button" id="clear-code">مسح الكل</button><button type="button" id="reset-code">رجّع الكود الأصلي</button></div><p class="editor-status" id="editor-status" aria-live="polite"></p><h3>المعاينة</h3><iframe id="student-preview" sandbox="allow-popups" title="معاينة صفحتك بمقاس الموبايل"></iframe></section>
 <h3>كل سطر بيقول إيه</h3>
-<ul class="lines"><li><span class="pc"><code>&lt;a&gt;</code></span><span class="ex">تاج اللينك. a يعني anchor. اللي بين الفتحة والقفلة هو الكلام اللي بتدوس عليه.</span></li><li><span class="pc"><code>href="https://..."</code></span><span class="ex">العنوان اللي اللينك بيودّي له. href يعني reference.</span></li><li><span class="pc"><code>target="_blank"</code></span><span class="ex">بيخلي الصفحة تفتح في تاب جديد، وصفحتك تفضل مفتوحة.</span></li><li><span class="pc"><code>class="btn"</code></span><span class="ex">بيدّي اللينك شكل الزرار اللي في الـ CSS.</span></li><li><span class="pc"><code>display: inline-block</code></span><span class="ex">بيخلي اللينك يتصرف زي الصندوق، فالحشو يشتغل عليه.</span></li><li><span class="pc"><code>text-decoration: none</code></span><span class="ex">بيشيل الخط اللي تحت اللينك. من غيره الزرار هيبقى فيه خط.</span></li><li><span class="pc"><code>color: #ffffff</code></span><span class="ex">لون الكلام جوه الزرار، لازم يبان على الغامق.</span></li><li><span class="pc"><code>padding: 12px 24px</code></span><span class="ex">فوق وتحت 12، يمين وشمال 24. ده اللي بيعمل شكل الزرار.</span></li><li><span class="pc"><code>border-radius: 999px</code></span><span class="ex">رقم كبير = أركان مدوّرة خالص، فبيطلع شكل كبسولة.</span></li></ul>
+<ul class="lines"><li><span class="pc"><code>&lt;a&gt;</code></span><span class="ex">تاج اللينك. a يعني anchor. اللي بين الفتحة والقفلة هو الكلام اللي بتدوس عليه.</span></li><li><span class="pc"><code>href="https://..."</code></span><span class="ex">هنا بتحط عنوان المكان اللي اللينك هيفتحه.</span></li><li><span class="pc"><code>target="_blank"</code></span><span class="ex">بيخلي الصفحة تفتح في تاب جديد، وصفحتك تفضل مفتوحة.</span></li><li><span class="pc"><code>class="btn"</code></span><span class="ex">بيدّي اللينك شكل الزرار اللي في الـ CSS.</span></li><li><span class="pc"><code>display: inline-block</code></span><span class="ex">بيخلي اللينك يتصرف زي الصندوق، فالحشو يشتغل عليه.</span></li><li><span class="pc"><code>text-decoration: none</code></span><span class="ex">بيشيل الخط اللي تحت اللينك. من غيره الزرار هيبقى فيه خط.</span></li><li><span class="pc"><code>color: #ffffff</code></span><span class="ex">لون الكلام جوه الزرار، لازم يبان على الغامق.</span></li><li><span class="pc"><code>padding: 12px 24px</code></span><span class="ex">فوق وتحت 12، يمين وشمال 24. ده اللي بيعمل شكل الزرار.</span></li><li><span class="pc"><code>border-radius: 999px</code></span><span class="ex">رقم كبير = أركان مدوّرة خالص، فبيطلع شكل كبسولة.</span></li></ul><div class="callout tip"><span class="lbl">إيه اللي بيخلّي اللينك يودّي لمكان؟</span><p>التاج a بيقول للمتصفح إن الجزء ده لينك. العنوان في href هو المكان اللي هيفتحه لما حد يدوس.</p><p>class="btn" بيغيّر شكل اللينك بس. لو العنوان غلط، هيبان زرار حلو لكن مش هيوصل للمكان الصح.</p></div>
 <div class="callout tip"><span class="lbl">جرّب اللينك قبل ما تحطه</span><p>افتح اللينك لوحده الأول. لو مش شغال عندك، مش هيشتغل عند اللي بيفتح صفحتك.</p></div>
 <h2>امشي معايا خطوة خطوة</h2>
 <p class="small">خطوة واحدة في كل مرة. خلصت خطوة، قول «تم».</p>
@@ -250,15 +336,9 @@ footer a{color:#cfe0ff}
 <h2>واجبك</h2>
 <div class="callout fix"><span class="lbl">حاجة صغيرة، ٥ دقايق</span><p>غيّر اللينك لحاجة بتحبها فعلًا: لعبة، أو فيديو، أو موقع كورة. وغيّر لون الزرار.</p></div>
 <p class="outro">بقى في صفحتك زرار بيودّي مكان تاني. الحصة الجاية هنطلع الصفحة دي على النت.</p>
-<nav class="nav">
-<a class="btn" href="../4/index.html">→ الحصة ٤: الترتيب والمسافات</a>
-<a class="btn" href="index.html">صفحة الحصص</a>
-<a class="btn primary" href="../6/index.html">الحصة ٦: الرفع على النت ←</a>
-</nav>
+
 </main>
-<footer><div class="wrap">
-دي صفحة شرح للتلميذ في كورس «أول صفحة ويب». <a href="index.html">كل الحصص</a> · <a href="https://alamatak.github.io/first-web-page/">صفحة الكورس</a>
-</div></footer>
+
 <script>
 (function(){
   var btns=document.querySelectorAll('.copy');
@@ -282,5 +362,23 @@ footer a{color:#cfe0ff}
   }
 })();
 </script>
+<script>
+(function(){
+  var editor=document.getElementById('student-code');
+  var preview=document.getElementById('student-preview');
+  var original=editor.value;
+  var status=document.getElementById('editor-status');
+  function showPreview(){preview.srcdoc=editor.value;}
+  document.getElementById('run-code').addEventListener('click',showPreview);
+  document.getElementById('reset-code').addEventListener('click',function(){editor.value=original;showPreview();status.textContent='رجّعنا الكود الأصلي.';});
+  document.getElementById('clear-code').addEventListener('click',function(){editor.value='';preview.srcdoc='';status.textContent='المحرر فاضي. اكتب كودك أو رجّع النسخة الأصلية.';});
+  document.getElementById('copy-code').addEventListener('click',function(){
+    function fallback(){editor.focus();editor.select();try{document.execCommand('copy');status.textContent='اتنسخ الكود كله.';}catch(e){status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.';}}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(editor.value).then(function(){status.textContent='اتنسخ الكود كله.';},fallback);}else{fallback();}
+  });
+  showPreview();
+})();
+</script>
+
 </body>
 </html>
