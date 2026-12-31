@@ -133,10 +133,20 @@ footer a{color:#cfe0ff}
   .lines .ex{font-size:16px}
 }
 
+
+.playground{margin:28px 0;padding:18px;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:rgba(255,255,255,.045);max-width:100%;overflow:hidden}
+.playground textarea{display:block;width:100%;max-width:100%;min-height:260px;box-sizing:border-box;resize:vertical;padding:12px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:#050812;color:#e9eefb;font:16px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;overflow-x:hidden;user-select:text;-webkit-user-select:text}
+.playground-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.playground button{min-height:44px;padding:9px 14px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:#162441;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+.playground button:first-child{background:#1c3f94}
+.playground .editor-status{min-height:1.5em;color:#a8f0cf;font-size:15px}
+.playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
+@media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
+
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><span>الحصة ٦ من ٩</span><a href="index.html">كل الحصص</a></div></div>
+<div class="top"><div class="wrap"><span>الحصة ٦ من ٩</span></div></div>
 <header class="hero"><div class="wrap">
 <span class="kicker">الحصة ٦ من ٩</span>
 <h1>الرفع على النت</h1>
@@ -146,7 +156,7 @@ footer a{color:#cfe0ff}
 <p class="intro">الحصة دي هي اللي بتغيّر كل حاجة. الصفحة هتسيب جهازك، وتبقى لينك يفتح عند أي حد في الدنيا.</p>
 <h2>النهاردة هنعمل إيه</h2>
 
-<div class="browserbar">https://youssef.github.io/my-page/</div>
+<div class="browserbar">رابط صفحتك هيظهر بعد النشر</div>
 <div class="mock" style="background:#fdf6e3;padding:20px 14px">
 <h4 style="color:#1c3f94;font-size:22px;margin:0 0 6px">أنا يوسف</h4>
 <p style="color:#22252b;margin:0 0 10px;font-size:15px">عندي ١١ سنة، وبحب الكورة والرسم.</p>
@@ -156,36 +166,40 @@ footer a{color:#cfe0ff}
 
 <ul class="clean"><li>لينك بيبدأ بـ <code class="inl">https://</code>، بيفتح على موبايل باباك أو مامتك.</li><li>الملف اللي بنرفعه اسمه <code class="inl">index.html</code> بالظبط. الاسم ده هو شرط إن اللينك يفتح لوحده.</li></ul>
 <h2>٤٥ دقيقة هنمشي كده</h2>
-<div class="plan"><div class="row"><div class="t">٥ دقايق</div><div>بنفتح صفحة حد فينا على موبايل، ونشوف اللينك. ده الهدف النهاردة.</div></div><div class="row"><div class="t">١٠ دقايق</div><div>عرض: بعمل حساب وأرفع الملف قدامكم. إنت بتتفرج، وبعدين نعملها مع بعض.</div></div><div class="row"><div class="t">١٥ دقيقة</div><div>إنت بتعمل حسابك وترفع ملفك. أنا بعدّي على شاشة كل واحد.</div></div><div class="row"><div class="t">٥ دقايق</div><div>بريك.</div></div><div class="row"><div class="t">٧ دقايق</div><div>كل واحد يبعت اللينك في الشات، وندوس عليه من موبايل تاني.</div></div><div class="row"><div class="t">٣ دقايق</div><div>تجميع وواجب.</div></div></div>
+<div class="plan"><div class="row"><div class="t">٥ دقايق</div><div>بنفتح صفحة حد فينا على موبايل، ونشوف اللينك. ده الهدف النهاردة.</div></div><div class="row"><div class="t">١٠ دقايق</div><div>المعلم بيشرح رفع الملف قدامكم، وبعدها يوريكم صفحة Pages.</div></div><div class="row"><div class="t">١٥ دقيقة</div><div>إنت بتجهّز ملفك. المعلم أو ولي أمرك ينشره من حسابه، وإنت ما تدخلش على حسابه.</div></div><div class="row"><div class="t">٥ دقايق</div><div>بريك.</div></div><div class="row"><div class="t">٧ دقايق</div><div>كل واحد يبعت اللينك في الشات، وندوس عليه من موبايل تاني.</div></div><div class="row"><div class="t">٣ دقايق</div><div>تجميع وواجب.</div></div></div>
 <h2>الكود اللي هنكتبه</h2>
 <p class="small">مفيش كود جديد النهاردة. المهم اسم الملف، وشكل اللينك.</p>
-<div class="codewrap"><button class="copy" type="button">انسخ الكود</button><pre class="">index.html
+<div class="codewrap"><button class="copy" type="button">انسخ الكود</button><pre class="">اسم الملف: index.html
 
-https://اسم-حسابك.github.io/اسم-الريبو/</pre></div>
+بعد النشر، انسخ رابط الصفحة من Pages.</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;صفحتي على النت&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;صفحتي على النت&lt;/h1&gt;
+  &lt;p&gt;هنا هتشوف صفحتك بعد ما تنشرها.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea><div class="playground-buttons"><button type="button" id="run-code">شغّل</button><button type="button" id="copy-code">نسخ الكل</button><button type="button" id="clear-code">مسح الكل</button><button type="button" id="reset-code">رجّع الكود الأصلي</button></div><p class="editor-status" id="editor-status" aria-live="polite"></p><h3>المعاينة</h3><iframe id="student-preview" sandbox="allow-popups" title="معاينة صفحتك بمقاس الموبايل"></iframe></section>
 <h3>كل سطر بيقول إيه</h3>
-<ul class="lines"><li><span class="pc"><code>index.html</code></span><span class="ex">لازم الاسم ده بالظبط. index معناه «ابدأ من هنا»، والمتصفح بيدوّر عليه أول حاجة.</span></li><li><span class="pc"><code>index.html.txt</code></span><span class="ex">أشهر غلطة في الكورس. لو في .txt في الآخر، المتصفح مش هيعرفها صفحة.</span></li><li><span class="pc"><code>github.com</code></span><span class="ex">الموقع اللي هنرفع عليه. مجاني، وبيخلي أي حد يفتح صفحتك.</span></li><li><span class="pc"><code>Repository</code></span><span class="ex">فولدر على النت، فيه ملفات مشروعك. بنسميه ريبو بالاختصار.</span></li><li><span class="pc"><code>Settings ثم Pages</code></span><span class="ex">المكان اللي بنقول فيه للموقع: خلّي الملفات دي تبقى صفحة على النت.</span></li><li><span class="pc"><code>main</code></span><span class="ex">اسم الفرع الأساسي. بنختاره في إعدادات Pages.</span></li><li><span class="pc"><code>https://اسمك.github.io/my-page/</code></span><span class="ex">ده لينكك. غيّر «اسمك» باسم حسابك إنت.</span></li><li><span class="pc"><code>دقيقتين انتظار</code></span><span class="ex">أول مرة الصفحة بتاخد دقيقة أو دقيقتين لحد ما تشتغل. مش عطل، استنى.</span></li></ul>
-<div class="callout tip"><span class="lbl">اعمل كده معايا في الحصة</span><p>خطوة الحساب هي اللي بتوقف الولاد. بنعملها مع بعض، وأنا بعدّي على شاشة كل واحد. لو حسابك مش راضي يتعمل، برفعه من حسابي مؤقتًا وتكمل عادي.</p></div>
+<ul class="lines"><li><span class="pc"><code>index.html</code></span><span class="ex">لازم الاسم ده بالظبط. index معناه «ابدأ من هنا»، والمتصفح بيدوّر عليه أول حاجة.</span></li><li><span class="pc"><code>index.html.txt</code></span><span class="ex">أشهر غلطة في الكورس. لو في .txt في الآخر، المتصفح مش هيعرفها صفحة.</span></li><li><span class="pc"><code>github.com</code></span><span class="ex">الموقع اللي هنرفع عليه. مجاني، وبيخلي أي حد يفتح صفحتك.</span></li><li><span class="pc"><code>Repository</code></span><span class="ex">فولدر على النت، فيه ملفات مشروعك. بنسميه ريبو بالاختصار.</span></li><li><span class="pc"><code>Settings ثم Pages</code></span><span class="ex">المكان اللي بنقول فيه للموقع: خلّي الملفات دي تبقى صفحة على النت.</span></li><li><span class="pc"><code>main</code></span><span class="ex">اسم الفرع الأساسي. بنختاره في إعدادات Pages.</span></li><li><span class="pc"><code>رابط الصفحة</code></span><span class="ex">بعد النشر، انسخ الرابط اللي يظهر في صفحة Pages. شكله بيختلف حسب الحساب واسم المستودع.</span></li><li><span class="pc"><code>وقت النشر</code></span><span class="ex">ممكن ياخد النشر لحد ١٠ دقايق. لو الصفحة ما ظهرتش، استنى شوية وجرب الرابط تاني.</span></li></ul><div class="callout tip"><span class="lbl">إزاي الصفحة بتظهر على النت؟</span><p>GitHub Pages بياخد الملفات من الفرع والمجلد اللي اختارهم المسؤول عن النشر. وبيدوّر على index.html عشان يعرف أنهي صفحة يفتحها أول واحدة.</p><p>الرابط يفتح للناس على الإنترنت، والنشر ممكن ياخد لحد ١٠ دقايق. عشان كده ما نحطش معلومات خاصة في الصفحة.</p></div>
+<div class="callout tip"><span class="lbl">معلومة مهمة</span><p>GitHub بيشترط إن مستخدمه يكون عمره 13 سنة على الأقل. لو عمرك أقل من 13، ما تعملش حساب وما تدخلش على حساب حد تاني.</p><p>جهّز الملف، وخلي المعلم أو ولي أمرك ينشره من حسابه. الصفحة هتبقى متاحة على الإنترنت، فما تكتبش فيها رقمك أو عنوان بيتك، واستأذن ولي أمرك قبل النشر.</p></div>
 <h2>امشي معايا خطوة خطوة</h2>
 <p class="small">خطوة واحدة في كل مرة. خلصت خطوة، قول «تم».</p>
-<ol class="steps"><li>افتح <code class="inl">github.com</code>، ودوس Sign up.</li><li>اكتب إيميلك، وباسورد قوية، واسم مستخدم بالإنجليزي من غير مسافات. الاسم ده هيبقى في لينكك.</li><li>أكّد الإيميل من الرسالة اللي هتجيلك.</li><li>دوس على + فوق، واختار New repository.</li><li>اسم الريبو <code class="inl">my-page</code>، واختار Public، ودوس Create repository.</li><li>في صفحة الريبو دوس Add file، وبعدها Upload files.</li><li>اختار ملف <code class="inl">index.html</code> من جهازك، ودوس Commit changes.</li><li>دوس Settings، وبعدها Pages من القايمة اللي على الشمال.</li><li>تحت Build and deployment: اختار Deploy from a branch، والفرع main، والفولدر / (root)، ودوس Save.</li><li>استنى دقيقتين، واعمل Refresh. هتلاقي لينك شكله <code class="inl">https://اسمك.github.io/my-page/</code>.</li><li>افتح اللينك من موبايل تاني، وابعت اللينك في الشات.</li></ol>
+<ol class="steps"><li>جهّز ملف صفحتك وسمّيه <code class="inl">index.html</code> بالظبط.</li><li>لو عمرك أقل من 13 سنة، ما تعملش حساب GitHub. المعلم أو ولي أمرك هو اللي يكمل النشر من حسابه، وإنت ما تدخلش عليه.</li><li>المعلم أو ولي أمرك ينشئ مستودع جديد باسم <code class="inl">my-page</code>، ويخليه Public عشان الصفحة تفتح بالرابط.</li><li>يرفع ملف <code class="inl">index.html</code> في أول المستودع ويختار Commit changes.</li><li>يفتح Settings، وبعدها Pages. تحت Build and deployment يختار Deploy from a branch.</li><li>يختار الفرع <code class="inl">main</code> والمجلد <code class="inl">/ (root)</code>، وبعدين يضغط Save.</li><li>بعد ما يحفظ الإعدادات، ممكن النشر ياخد لحد ١٠ دقايق. لو الصفحة ما ظهرتش، استنى شوية وجرب تاني.</li><li>افتحوا الرابط على موبايل تاني. لو الصفحة ظهرت، كده بقت على النت.</li></ol>
 <h2>لو ظهرلك كذا</h2>
-<div class="mist"><p class="what">الصفحة بتقول 404</p><p class="why">لسه مفعّلتش Pages، أو اخترت فرع غلط، أو اسم الريبو مش زي اللي في اللينك.</p><p class="how"><b>الحل:</b> ارجع Settings ثم Pages، اتأكد إن main و / (root) متسجلين، واستنى دقيقتين.</p></div>
+<div class="mist"><p class="what">صفحتك لسه ما ظهرتش</p><p class="why">النشر بياخد وقت أول مرة.</p><p class="how"><b>الحل:</b> ولي أمرك يتأكد من إعدادات Pages، وبعدها يستنى لحد ١٠ دقايق ويجرب تاني.</p></div>
 <div class="mist"><p class="what">اللينك بيفتح صفحة فيها اسم الملف مكتوب</p><p class="why">الملف اسمه مش <code class="inl">index.html</code> بالظبط، غالبًا بقى <code class="inl">index.html.txt</code>.</p><p class="how"><b>الحل:</b> غيّر الاسم، وارفعه تاني.</p></div>
 <div class="mist"><p class="what">اللينك بيقول Not Found والملف موجود</p><p class="why">الملف اترفع جوه فولدر، مش في أول الريبو.</p><p class="how"><b>الحل:</b> الملف لازم يكون في أول الريبو، جنب README لو موجود.</p></div>
-<div class="mist"><p class="what">اللينك شغال عندك ومش شغال عند بابا</p><p class="why">الصفحة لسه بتترفع، أو الريبو Private.</p><p class="how"><b>الحل:</b> استنى دقيقتين كمان، واتأكد إن الريبو Public.</p></div>
-<div class="mist"><p class="what">نسيت الباسورد ومش عارف تدخل</p><p class="why">حصلت لكل واحد فينا.</p><p class="how"><b>الحل:</b> دوس Forgot password، والإيميل هيفتح تاني. واكتب الباسورد في مكان تعرفه.</p></div>
+<div class="mist"><p class="what">الرابط شغال عندك ومش ظاهر على موبايل تاني</p><p class="why">الموقع ممكن لسه بيجهّز الصفحة.</p><p class="how"><b>الحل:</b> المعلم أو ولي أمرك يتأكد إن النشر متاح بالرابط، ويستنى لحد ١٠ دقايق قبل ما يجرب تاني.</p></div>
+<div class="mist"><p class="what">المسؤول عن النشر نسي كلمة المرور</p><p class="why">ده يحصل عادي.</p><p class="how"><b>الحل:</b> ولي الأمر أو المعلم يستخدم استعادة الحساب بنفسه. ما تبعتش كلمة المرور لأي حد.</p></div>
 <h2>واجبك</h2>
 <div class="callout fix"><span class="lbl">حاجة صغيرة، ٥ دقايق</span><p>ابعت اللينك لواحد من أهلك، وخلّيه يفتحه من موبايله، واسأله: الصفحة ظهرت؟ ده أهم واجب في الكورس.</p></div>
 <p class="outro">صفحتك بقت على النت. من هنا ورايح، أي حد تقوله «شوف دي» يقدر يشوفها.</p>
-<nav class="nav">
-<a class="btn" href="../5/index.html">→ الحصة ٥: اللينكات والأزرار</a>
-<a class="btn" href="index.html">صفحة الحصص</a>
-<a class="btn primary" href="../7/index.html">الحصة ٧: صفحة تانية ولينك بينهم ←</a>
-</nav>
+
 </main>
-<footer><div class="wrap">
-دي صفحة شرح للتلميذ في كورس «أول صفحة ويب». <a href="index.html">كل الحصص</a> · <a href="https://alamatak.github.io/first-web-page/">صفحة الكورس</a>
-</div></footer>
+
 <script>
 (function(){
   var btns=document.querySelectorAll('.copy');
@@ -209,5 +223,23 @@ https://اسم-حسابك.github.io/اسم-الريبو/</pre></div>
   }
 })();
 </script>
+<script>
+(function(){
+  var editor=document.getElementById('student-code');
+  var preview=document.getElementById('student-preview');
+  var original=editor.value;
+  var status=document.getElementById('editor-status');
+  function showPreview(){preview.srcdoc=editor.value;}
+  document.getElementById('run-code').addEventListener('click',showPreview);
+  document.getElementById('reset-code').addEventListener('click',function(){editor.value=original;showPreview();status.textContent='رجّعنا الكود الأصلي.';});
+  document.getElementById('clear-code').addEventListener('click',function(){editor.value='';preview.srcdoc='';status.textContent='المحرر فاضي. اكتب كودك أو رجّع النسخة الأصلية.';});
+  document.getElementById('copy-code').addEventListener('click',function(){
+    function fallback(){editor.focus();editor.select();try{document.execCommand('copy');status.textContent='اتنسخ الكود كله.';}catch(e){status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.';}}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(editor.value).then(function(){status.textContent='اتنسخ الكود كله.';},fallback);}else{fallback();}
+  });
+  showPreview();
+})();
+</script>
+
 </body>
 </html>
