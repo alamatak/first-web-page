@@ -133,10 +133,20 @@ footer a{color:#cfe0ff}
   .lines .ex{font-size:16px}
 }
 
+
+.playground{margin:28px 0;padding:18px;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:rgba(255,255,255,.045);max-width:100%;overflow:hidden}
+.playground textarea{display:block;width:100%;max-width:100%;min-height:260px;box-sizing:border-box;resize:vertical;padding:12px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:#050812;color:#e9eefb;font:16px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;overflow-x:hidden;user-select:text;-webkit-user-select:text}
+.playground-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.playground button{min-height:44px;padding:9px 14px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:#162441;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+.playground button:first-child{background:#1c3f94}
+.playground .editor-status{min-height:1.5em;color:#a8f0cf;font-size:15px}
+.playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
+@media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
+
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><span>الحصة ٢ من ٩</span><a href="index.html">كل الحصص</a></div></div>
+<div class="top"><div class="wrap"><span>الحصة ٢ من ٩</span></div></div>
 <header class="hero"><div class="wrap">
 <span class="kicker">الحصة ٢ من ٩</span>
 <h1>الألوان والخطوط</h1>
@@ -184,9 +194,35 @@ footer a{color:#cfe0ff}
   &lt;p&gt;عندي ١١ سنة،
      وبحب الكورة والرسم.&lt;/p&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div>
+&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport"
+        content="width=device-width,
+                 initial-scale=1"&gt;
+  &lt;title&gt;صفحتي&lt;/title&gt;
+  &lt;style&gt;
+    body {
+      background-color: #fdf6e3;
+      color: #22252b;
+      font-size: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #1c3f94;
+      font-size: 40px;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;أنا يوسف&lt;/h1&gt;
+  &lt;p&gt;عندي ١١ سنة،
+     وبحب الكورة والرسم.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea><div class="playground-buttons"><button type="button" id="run-code">شغّل</button><button type="button" id="copy-code">نسخ الكل</button><button type="button" id="clear-code">مسح الكل</button><button type="button" id="reset-code">رجّع الكود الأصلي</button></div><p class="editor-status" id="editor-status" aria-live="polite"></p><h3>المعاينة</h3><iframe id="student-preview" sandbox="allow-popups" title="معاينة صفحتك بمقاس الموبايل"></iframe></section>
 <h3>كل سطر بيقول إيه</h3>
-<ul class="lines"><li><span class="pc"><code>&lt;style&gt;</code></span><span class="ex">مكان الألوان والخطوط. بيتكتب في الـ head، عشان الصفحة تتظبط قبل ما تظهر.</span></li><li><span class="pc"><code>body { }</code></span><span class="ex">الحتة دي بتظبط الصفحة كلها. كل اللي جواها بياخد نفس اللون.</span></li><li><span class="pc"><code>background-color</code></span><span class="ex">لون الخلفية، اللي ورا الكلام.</span></li><li><span class="pc"><code>color</code></span><span class="ex">لون الكلام نفسه. خد بالك: دي لوحدها لون الكلام، مش الخلفية.</span></li><li><span class="pc"><code>#fdf6e3</code></span><span class="ex">لون مكتوب بشكل كود. أول حرفين أحمر، وبعدهم أخضر، وبعدهم أزرق.</span></li><li><span class="pc"><code>font-size: 20px</code></span><span class="ex">حجم الخط. px يعني بكسل. 20 أكبر من 16، فالخط بيكبر.</span></li><li><span class="pc"><code>text-align: center</code></span><span class="ex">بيخلي الكلام في نص الصفحة.</span></li><li><span class="pc"><code>h1 { }</code></span><span class="ex">دي بتظبط العنوان بس، وبتغلب لون الـ body.</span></li><li><span class="pc"><code>; في آخر السطر</code></span><span class="ex">كل خاصية بتتقفل بفاصلة منقوطة. من غيرها اللي بعدها بيتلغي.</span></li></ul>
+<ul class="lines"><li><span class="pc"><code>&lt;style&gt;</code></span><span class="ex">مكان الألوان والخطوط. بيتكتب في الـ head، عشان الصفحة تتظبط قبل ما تظهر.</span></li><li><span class="pc"><code>body { }</code></span><span class="ex">الحتة دي بتظبط الصفحة كلها. كل اللي جواها بياخد نفس اللون.</span></li><li><span class="pc"><code>background-color</code></span><span class="ex">لون الخلفية، اللي ورا الكلام.</span></li><li><span class="pc"><code>color</code></span><span class="ex">لون الكلام نفسه. خد بالك: دي لوحدها لون الكلام، مش الخلفية.</span></li><li><span class="pc"><code>#fdf6e3</code></span><span class="ex">لون مكتوب بشكل كود. أول حرفين أحمر، وبعدهم أخضر، وبعدهم أزرق.</span></li><li><span class="pc"><code>font-size: 20px</code></span><span class="ex">حجم الخط. px يعني بكسل. 20 أكبر من 16، فالخط بيكبر.</span></li><li><span class="pc"><code>text-align: center</code></span><span class="ex">بيخلي الكلام في نص الصفحة.</span></li><li><span class="pc"><code>h1 { }</code></span><span class="ex">دي بتظبط العنوان بس، وبتغلب لون الـ body.</span></li><li><span class="pc"><code>; في آخر السطر</code></span><span class="ex">كل خاصية بتتقفل بفاصلة منقوطة. من غيرها اللي بعدها بيتلغي.</span></li></ul><div class="callout tip"><span class="lbl">ليه بنفصل الشكل عن الكلام؟</span><p>HTML فيه الكلام والعناوين، وCSS بتقول للمتصفح شكلهم إيه. كده تقدر تغيّر اللون أو الحجم من غير ما تعيد كتابة الصفحة.</p><p>المتصفح يلاقي اسم العنصر في أول القاعدة، ويطبق عليه اللي جوه الأقواس. الفاصلة المنقوطة بتفصل كل اختيار عن اللي بعده.</p></div>
 <div class="callout tip"><span class="lbl">منين تجيب لون؟</span><p>افتح أي حاجة اسمها color picker، اختار اللون، وخد الكود اللي شكله <code class="inl">#1c3f94</code>. جرّب دول: <code class="inl">#1c3f94</code> أزرق، <code class="inl">#d94f4f</code> أحمر، <code class="inl">#1f7a5c</code> أخضر، <code class="inl">#22252b</code> أسود مريح للعين.</p></div>
 <h2>امشي معايا خطوة خطوة</h2>
 <p class="small">خطوة واحدة في كل مرة. خلصت خطوة، قول «تم».</p>
@@ -200,15 +236,9 @@ footer a{color:#cfe0ff}
 <h2>واجبك</h2>
 <div class="callout fix"><span class="lbl">حاجة صغيرة، ٥ دقايق</span><p>غيّر لون الخلفية للون بتحبه، وخلّي لون العنوان لون تاني، وكبّر عنوانك لـ <code class="inl">48px</code>.</p></div>
 <p class="outro">دلوقتي صفحتك ليها شخصية. الحصة الجاية هنحط فيها صورة وقايمة.</p>
-<nav class="nav">
-<a class="btn" href="../1/index.html">→ الحصة ١: أول صفحة ليك</a>
-<a class="btn" href="index.html">صفحة الحصص</a>
-<a class="btn primary" href="../3/index.html">الحصة ٣: الصور والقوائم ←</a>
-</nav>
+
 </main>
-<footer><div class="wrap">
-دي صفحة شرح للتلميذ في كورس «أول صفحة ويب». <a href="index.html">كل الحصص</a> · <a href="https://alamatak.github.io/first-web-page/">صفحة الكورس</a>
-</div></footer>
+
 <script>
 (function(){
   var btns=document.querySelectorAll('.copy');
@@ -232,5 +262,23 @@ footer a{color:#cfe0ff}
   }
 })();
 </script>
+<script>
+(function(){
+  var editor=document.getElementById('student-code');
+  var preview=document.getElementById('student-preview');
+  var original=editor.value;
+  var status=document.getElementById('editor-status');
+  function showPreview(){preview.srcdoc=editor.value;}
+  document.getElementById('run-code').addEventListener('click',showPreview);
+  document.getElementById('reset-code').addEventListener('click',function(){editor.value=original;showPreview();status.textContent='رجّعنا الكود الأصلي.';});
+  document.getElementById('clear-code').addEventListener('click',function(){editor.value='';preview.srcdoc='';status.textContent='المحرر فاضي. اكتب كودك أو رجّع النسخة الأصلية.';});
+  document.getElementById('copy-code').addEventListener('click',function(){
+    function fallback(){editor.focus();editor.select();try{document.execCommand('copy');status.textContent='اتنسخ الكود كله.';}catch(e){status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.';}}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(editor.value).then(function(){status.textContent='اتنسخ الكود كله.';},fallback);}else{fallback();}
+  });
+  showPreview();
+})();
+</script>
+
 </body>
 </html>
