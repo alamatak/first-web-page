@@ -133,10 +133,20 @@ footer a{color:#cfe0ff}
   .lines .ex{font-size:16px}
 }
 
+
+.playground{margin:28px 0;padding:18px;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:rgba(255,255,255,.045);max-width:100%;overflow:hidden}
+.playground textarea{display:block;width:100%;max-width:100%;min-height:260px;box-sizing:border-box;resize:vertical;padding:12px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:#050812;color:#e9eefb;font:16px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;overflow-x:hidden;user-select:text;-webkit-user-select:text}
+.playground-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.playground button{min-height:44px;padding:9px 14px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:#162441;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+.playground button:first-child{background:#1c3f94}
+.playground .editor-status{min-height:1.5em;color:#a8f0cf;font-size:15px}
+.playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
+@media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
+
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><span>الحصة ٩ من ٩</span><a href="index.html">كل الحصص</a></div></div>
+<div class="top"><div class="wrap"><span>الحصة ٩ من ٩</span></div></div>
 <header class="hero"><div class="wrap">
 <span class="kicker">الحصة ٩ من ٩</span>
 <h1>صفحتك الكاملة</h1>
@@ -157,7 +167,7 @@ footer a{color:#cfe0ff}
 
 <ul class="clean"><li>صفحتك النهائية، فيها كل حاجة اتعلمتها في ٨ حصص.</li><li>وصفحة تانية اسمها صفحة الفصل، فيها اسم كل واحد في المجموعة ولينكه.</li></ul>
 <h2>٤٥ دقيقة هنمشي كده</h2>
-<div class="plan"><div class="row"><div class="t">٥ دقايق</div><div>بنشوف صفحة كاملة، وبنعدّ فيها الحاجات اللي اتعلمناها.</div></div><div class="row"><div class="t">٨ دقايق</div><div>عرض: بجمّع الصفحة الكاملة قدامكم من الملفات القديمة.</div></div><div class="row"><div class="t">٢٠ دقيقة</div><div>إنت بتكمّل صفحتك: ناقص إيه؟ صورة؟ قايمة؟ زرار؟ مسافات؟</div></div><div class="row"><div class="t">٥ دقايق</div><div>بريك.</div></div><div class="row"><div class="t">٤ دقايق</div><div>صفحة الفصل: كل واحد يبعت لينكه، وأنا بجمعهم في صفحة واحدة.</div></div><div class="row"><div class="t">٣ دقايق</div><div>الحصة الجاية المشروع الكبير، وكل واحد هيعرض صفحته.</div></div></div>
+<div class="plan"><div class="row"><div class="t">٥ دقايق</div><div>بنشوف صفحة كاملة، وبنعدّ فيها الحاجات اللي اتعلمناها.</div></div><div class="row"><div class="t">٨ دقايق</div><div>عرض: بجمّع الصفحة الكاملة قدامكم من الملفات القديمة.</div></div><div class="row"><div class="t">٢٠ دقيقة</div><div>إنت بتكمّل صفحتك: ناقص إيه؟ صورة؟ قايمة؟ زرار؟ مسافات؟</div></div><div class="row"><div class="t">٥ دقايق</div><div>بريك.</div></div><div class="row"><div class="t">٤ دقايق</div><div>صفحة الفصل: كل واحد يبعت لينكه، وأنا بجمعهم في صفحة واحدة.</div></div><div class="row"><div class="t">٣ دقايق</div><div>مراجعة سريعة، وبعدين كل واحد يورّي صفحته.</div></div></div>
 <h2>الكود اللي هنكتبه</h2>
 <p class="small">الكود الأول هو صفحتك إنت. الكود التاني بيتعمل مرة واحدة للمجموعة كلها.</p>
 <p class="small" style="margin:0 0 6px">صفحتك الكاملة</p><div class="codewrap"><button class="copy" type="button">انسخ الكود</button><pre class="">&lt;!DOCTYPE html&gt;
@@ -261,7 +271,108 @@ footer a{color:#cfe0ff}
 
   &lt;/div&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div>
+&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport"
+        content="width=device-width,
+                 initial-scale=1"&gt;
+  &lt;title&gt;صفحة يوسف&lt;/title&gt;
+  &lt;style&gt;
+    body {
+      background-color: #fdf6e3;
+      color: #22252b;
+      font-size: 18px;
+      text-align: center;
+    }
+    .page {
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 18px;
+    }
+    .box {
+      background-color: #ffffff;
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      color: #1c3f94;
+      font-size: 34px;
+      margin: 0 0 8px;
+    }
+    h2 {
+      color: #1c3f94;
+      font-size: 21px;
+      margin: 0 0 10px;
+    }
+    img {
+      width: 200px;
+      border-radius: 16px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      text-align: start;
+    }
+    li {
+      padding: 7px 0;
+      border-bottom: 1px solid #eeeeee;
+    }
+    li:last-child {
+      border-bottom: 0;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #1c3f94;
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    @media (max-width: 500px) {
+      h1 { font-size: 28px; }
+      .page { padding: 12px; }
+      img { width: 100%; }
+      .btn { display: block; }
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="page"&gt;
+
+    &lt;div class="box"&gt;
+      &lt;h1&gt;أنا يوسف&lt;/h1&gt;
+      &lt;p&gt;عندي ١١ سنة،
+         وبحب الكورة والرسم.&lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;div class="box"&gt;
+      &lt;img src="https://placehold.co/300x200.png"
+           alt="صورة عن الكورة"&gt;
+    &lt;/div&gt;
+
+    &lt;div class="box"&gt;
+      &lt;h2&gt;هواياتي&lt;/h2&gt;
+      &lt;ul&gt;
+        &lt;li&gt;الكورة&lt;/li&gt;
+        &lt;li&gt;الرسم&lt;/li&gt;
+        &lt;li&gt;أفلام الكرتون&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/div&gt;
+
+    &lt;div class="box"&gt;
+      &lt;a class="btn"
+         href="hobbies.html"&gt;هواياتي بالتفصيل&lt;/a&gt;
+    &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea><div class="playground-buttons"><button type="button" id="run-code">شغّل</button><button type="button" id="copy-code">نسخ الكل</button><button type="button" id="clear-code">مسح الكل</button><button type="button" id="reset-code">رجّع الكود الأصلي</button></div><p class="editor-status" id="editor-status" aria-live="polite"></p><h3>المعاينة</h3><iframe id="student-preview" sandbox="allow-popups" title="معاينة صفحتك بمقاس الموبايل"></iframe></section>
 <p class="small" style="margin:0 0 6px">صفحة الفصل</p><div class="codewrap"><button class="copy" type="button">انسخ الكود</button><pre class="">&lt;!DOCTYPE html&gt;
 &lt;html lang="ar" dir="rtl"&gt;
 &lt;head&gt;
@@ -331,11 +442,12 @@ footer a{color:#cfe0ff}
 &lt;/body&gt;
 &lt;/html&gt;</pre></div>
 <h3>كل سطر بيقول إيه</h3>
-<ul class="lines"><li><span class="pc"><code>كل حاجة في مكانها</code></span><span class="ex">العنوان في صندوق، الصورة في صندوق، الحاجات اللي بتحبها في صندوق، والزرار في صندوق.</span></li><li><span class="pc"><code>h2</code></span><span class="ex">عنوان أصغر من h1، للجزء اللي جوه الصندوق زي «هواياتي».</span></li><li><span class="pc"><code>li:last-child</code></span><span class="ex">آخر عنصر في القايمة بس. بنشيل منه الخط اللي تحته.</span></li><li><span class="pc"><code>border-bottom</code></span><span class="ex">خط رفيع بين كل حاجة والتانية، بيفصلهم من غير زحمة.</span></li><li><span class="pc"><code>@media</code></span><span class="ex">نفس القاعدة اللي في الحصة ٨، بتظبط الصفحة على الموبايل.</span></li><li><span class="pc"><code>href="https://اسمه.github.io/my-page/"</code></span><span class="ex">في صفحة الفصل، كل اسم جنبه لينك صفحته كامل.</span></li><li><span class="pc"><code>&lt;a&gt; في صفحة الفصل</code></span><span class="ex">اللينك هو اللي بيتدوس عليه، والكلام اللي جواه هو اسم الطفل.</span></li></ul>
+<ul class="lines"><li><span class="pc"><code>كل حاجة في مكانها</code></span><span class="ex">العنوان في صندوق، الصورة في صندوق، الحاجات اللي بتحبها في صندوق، والزرار في صندوق.</span></li><li><span class="pc"><code>h2</code></span><span class="ex">عنوان أصغر من h1، للجزء اللي جوه الصندوق زي «هواياتي».</span></li><li><span class="pc"><code>li:last-child</code></span><span class="ex">آخر عنصر في القايمة بس. بنشيل منه الخط اللي تحته.</span></li><li><span class="pc"><code>border-bottom</code></span><span class="ex">خط رفيع بين كل حاجة والتانية، بيفصلهم من غير زحمة.</span></li><li><span class="pc"><code>@media</code></span><span class="ex">نفس القاعدة اللي في الحصة ٨، بتظبط الصفحة على الموبايل.</span></li><li><span class="pc"><code>رابط صفحة الطالب</code></span><span class="ex">في صفحة الفصل، كل اسم يودّي لصفحة صاحبه بعد ما المعلم يضيف الرابط الحقيقي.</span></li><li><span class="pc"><code>&lt;a&gt; في صفحة الفصل</code></span><span class="ex">اللينك هو اللي بيتدوس عليه، والكلام اللي جواه هو اسم الطفل.</span></li></ul><div class="callout tip"><span class="lbl">إزاي تجمع كل حاجة في صفحة واحدة؟</span><p>كل صندوق بيجمع أجزاء قريبة من بعض. العنوان يوضح بداية كل جزء، والمسافات بتخلي الصفحة سهلة القراءة.</p><p>في صفحة الفصل، كل لينك لازم يكون رابط صفحة حقيقي. لو صفحة حد ما اتنشرتش، اللينك بتاعه مش هيشتغل لسه.</p></div>
 <div class="callout tip"><span class="lbl">قبل ما ترفع، بص على الحاجات دي</span><p>اسمك مكتوب صح؟ الصورة ظاهرة؟ القايمة فيها ٣ حاجات؟ الزرار بيفتح؟ على الموبايل مفيش حاجة طالعة بره الشاشة؟ لو كل ده تمام، ارفع.</p></div>
 <h2>امشي معايا خطوة خطوة</h2>
 <p class="small">خطوة واحدة في كل مرة. خلصت خطوة، قول «تم».</p>
-<ol class="steps"><li>افتح صفحتك، وبص على الكود بتاعك جنب الكود الكامل فوق.</li><li>كمّل اللي ناقص: صندوق لكل جزء، وعنوان <code class="inl">h2</code> للحاجات اللي بتحبها.</li><li>اتأكد إن <code class="inl">@media</code> في الآخر، وإن الصورة <code class="inl">width: 100%</code> على الموبايل.</li><li>افتح صفحتك على الموبايل، وامشي من فوق لتحت. فيه حاجة طالعة بره الشاشة؟ صلّحها.</li><li>ارفع الصفحة، وافتح اللينك على موبايل تاني.</li><li>ابعت لينك صفحتك في الشات.</li><li>في صفحة الفصل، كل لينك بيتحط جنب اسم صاحبه.</li><li>افتح صفحة الفصل، ودوس على كل اسم. كلهم لازم يفتحوا.</li><li>ابعت لينك صفحة الفصل للي جنبك، وخلّيه يدوس على اسمك.</li></ol>
+<div class="callout tip"><span class="lbl">معلومة مهمة</span><p>لو عمرك أقل من 13 سنة، ما تعملش حساب GitHub وما تدخلش على حساب حد تاني. جهّز الملف، وخلي المعلم أو ولي أمرك ينشره من حسابه.</p><p>قبل ما تنشر: الصفحة هتبقى متاحة لأي حد على الإنترنت. ما تكتبش رقمك أو عنوان بيتك، واستأذن ولي أمرك قبل النشر.</p></div>
+<ol class="steps"><li>افتح صفحتك، وبص على الكود بتاعك جنب الكود الكامل فوق.</li><li>كمّل اللي ناقص: صندوق لكل جزء، وعنوان <code class="inl">h2</code> للحاجات اللي بتحبها.</li><li>اتأكد إن <code class="inl">@media</code> في الآخر، وإن الصورة <code class="inl">width: 100%</code> على الموبايل.</li><li>افتح صفحتك على الموبايل، وامشي من فوق لتحت. فيه حاجة طالعة بره الشاشة؟ صلّحها.</li><li>خلي المعلم أو ولي أمرك ينشر الصفحة من حسابه. افتحوا الرابط على موبايل تاني للتأكد.</li><li>ابعت لينك صفحتك في الشات.</li><li>في صفحة الفصل، كل لينك بيتحط جنب اسم صاحبه.</li><li>افتح صفحة الفصل، ودوس على كل اسم. كلهم لازم يفتحوا.</li><li>ابعت لينك صفحة الفصل للي جنبك، وخلّيه يدوس على اسمك.</li></ol>
 <h2>لو ظهرلك كذا</h2>
 <div class="mist"><p class="what">صفحتي فيها حاجات أكتر من صفحة صاحبي</p><p class="why">كل واحد زوّد حاجة بحبها. ده عادي، مش غلط.</p><p class="how"><b>الحل:</b> المهم إن كل جزء في صندوقه، والمسافات مظبوطة.</p></div>
 <div class="mist"><p class="what">لينك في صفحة الفصل بيفتح 404</p><p class="why">اسم الحساب أو الريبو مكتوب غلط، أو الصفحة لسه مش مرفوعة.</p><p class="how"><b>الحل:</b> افتح لينك كل واحد الأول، وبعدين حطه في صفحة الفصل.</p></div>
@@ -343,17 +455,11 @@ footer a{color:#cfe0ff}
 <div class="mist"><p class="what">الألوان بقت مش متناسقة</p><p class="why">كل مرة بتحط لون جديد من غير ما تشيل القديم.</p><p class="how"><b>الحل:</b> اختار لونين أو تلاتة بس، واستخدمهم في كل الصفحة.</p></div>
 <div class="mist"><p class="what">نسيت ترفع آخر تعديل</p><p class="why">شغال على الملف عندك بس، مش على النت.</p><p class="how"><b>الحل:</b> كل تعديل بتحبه: ارفع الملف تاني، واستنى دقيقة، واعمل Refresh.</p></div>
 <h2>واجبك</h2>
-<div class="callout fix"><span class="lbl">حاجة صغيرة، ٥ دقايق</span><p>جهّز صفحتك للحصة الجاية: كل حاجة مظبوطة، وكل اللينكات شغالة، وإنت عارف تشرح كل سطر في صفحتك.</p></div>
-<p class="outro">خلصت الكورس. الحصة الجاية المشروع الكبير، وهتعرض صفحتك على المجموعة كلها.</p>
-<nav class="nav">
-<a class="btn" href="../8/index.html">→ الحصة ٨: الشكل على الموبايل</a>
-<a class="btn" href="index.html">صفحة الحصص</a>
-<span class="btn off">دي آخر حصة</span>
-</nav>
+<div class="callout fix"><span class="lbl">حاجة صغيرة، ٥ دقايق</span><p>جهّز صفحتك للعرض، واتأكد إن كل حاجة شغالة وإنك عارف تشرحها.</p></div>
+<p class="outro">خلصت الكورس. خليك فخور بصفحتك، وورّيها للي بتحبهم.</p>
+
 </main>
-<footer><div class="wrap">
-دي صفحة شرح للتلميذ في كورس «أول صفحة ويب». <a href="index.html">كل الحصص</a> · <a href="https://alamatak.github.io/first-web-page/">صفحة الكورس</a>
-</div></footer>
+
 <script>
 (function(){
   var btns=document.querySelectorAll('.copy');
@@ -377,5 +483,23 @@ footer a{color:#cfe0ff}
   }
 })();
 </script>
+<script>
+(function(){
+  var editor=document.getElementById('student-code');
+  var preview=document.getElementById('student-preview');
+  var original=editor.value;
+  var status=document.getElementById('editor-status');
+  function showPreview(){preview.srcdoc=editor.value;}
+  document.getElementById('run-code').addEventListener('click',showPreview);
+  document.getElementById('reset-code').addEventListener('click',function(){editor.value=original;showPreview();status.textContent='رجّعنا الكود الأصلي.';});
+  document.getElementById('clear-code').addEventListener('click',function(){editor.value='';preview.srcdoc='';status.textContent='المحرر فاضي. اكتب كودك أو رجّع النسخة الأصلية.';});
+  document.getElementById('copy-code').addEventListener('click',function(){
+    function fallback(){editor.focus();editor.select();try{document.execCommand('copy');status.textContent='اتنسخ الكود كله.';}catch(e){status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.';}}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(editor.value).then(function(){status.textContent='اتنسخ الكود كله.';},fallback);}else{fallback();}
+  });
+  showPreview();
+})();
+</script>
+
 </body>
 </html>
