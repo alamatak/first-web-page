@@ -133,10 +133,20 @@ footer a{color:#cfe0ff}
   .lines .ex{font-size:16px}
 }
 
+
+.playground{margin:28px 0;padding:18px;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:rgba(255,255,255,.045);max-width:100%;overflow:hidden}
+.playground textarea{display:block;width:100%;max-width:100%;min-height:260px;box-sizing:border-box;resize:vertical;padding:12px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:#050812;color:#e9eefb;font:16px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;overflow-x:hidden;user-select:text;-webkit-user-select:text}
+.playground-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.playground button{min-height:44px;padding:9px 14px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:#162441;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+.playground button:first-child{background:#1c3f94}
+.playground .editor-status{min-height:1.5em;color:#a8f0cf;font-size:15px}
+.playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
+@media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
+
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><span>الحصة ١ من ٩</span><a href="index.html">كل الحصص</a></div></div>
+<div class="top"><div class="wrap"><span>الحصة ١ من ٩</span></div></div>
 <header class="hero"><div class="wrap">
 <span class="kicker">الحصة ١ من ٩</span>
 <h1>أول صفحة ليك</h1>
@@ -155,7 +165,7 @@ footer a{color:#cfe0ff}
 
 <ul class="clean"><li>صفحة فيها اسمك في عنوان كبير، وتحته جملة واحدة عنك.</li><li>الصفحة اسمها <code class="inl">index.html</code>. بتفتح في أي متصفح، على أي موبايل.</li><li>آخر الحصة هتورّيها للي جنبك، ويقرا اسمك منها.</li></ul>
 <h2>٤٥ دقيقة هنمشي كده</h2>
-<div class="plan"><div class="row"><div class="t">٥ دقايق</div><div>بنتكلم شوية: هنطلع إيه في الآخر. بشوفكم الصفحة النهائية قبل ما نكتب حرف.</div></div><div class="row"><div class="t">٧ دقايق</div><div>أنا بعرض على الشاشة. بكتب اسمي، وبضغط تشغيل. إنت بتتفرج بس.</div></div><div class="row"><div class="t">٢٠ دقيقة</div><div>دورك إنت. كل خطوة بعرضها نص دقيقة، وإنت بتنفّذها في دقيقة، وبعدها «تم».</div></div><div class="row"><div class="t">٥ دقايق</div><div>بريك. تقوم من قدام الشاشة، وترجع بنشاط.</div></div><div class="row"><div class="t">٥ دقايق</div><div>كل واحد يقرا صفحته بصوته، ونشوف مين كتب حاجة تضحّك.</div></div><div class="row"><div class="t">٣ دقايق</div><div>نحفظ الصفحة، والواجب صغير جدًا.</div></div></div>
+<div class="plan"><div class="row"><div class="t">٥ دقايق</div><div>بنتكلم شوية: هنطلع إيه في الآخر. بشوفكم الصفحة النهائية قبل ما نكتب حرف.</div></div><div class="row"><div class="t">٧ دقايق</div><div>أنا بعرض على الشاشة، وبضغط «شغّل» عشان تشوف النتيجة. إنت بتتفرج بس.</div></div><div class="row"><div class="t">٢٠ دقيقة</div><div>دورك إنت. كل خطوة بعرضها نص دقيقة، وإنت بتنفّذها في دقيقة، وبعدها «تم».</div></div><div class="row"><div class="t">٥ دقايق</div><div>بريك. تقوم من قدام الشاشة، وترجع بنشاط.</div></div><div class="row"><div class="t">٥ دقايق</div><div>كل واحد يقرا صفحته بصوته، ونشوف مين كتب حاجة تضحّك.</div></div><div class="row"><div class="t">٣ دقايق</div><div>نحفظ الصفحة، والواجب صغير جدًا.</div></div></div>
 <h2>الكود اللي هنكتبه</h2>
 <p class="small">ده الملف كله. اكتبه، أو انسخه بالزرار. مش مهم تحفظه.</p>
 <div class="codewrap"><button class="copy" type="button">انسخ الكود</button><pre class="">&lt;!DOCTYPE html&gt;
@@ -169,13 +179,24 @@ footer a{color:#cfe0ff}
   &lt;p&gt;عندي ١١ سنة،
      وبحب الكورة والرسم.&lt;/p&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div>
+&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;صفحتي&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;أنا يوسف&lt;/h1&gt;
+  &lt;p&gt;عندي ١١ سنة،
+     وبحب الكورة والرسم.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea><div class="playground-buttons"><button type="button" id="run-code">شغّل</button><button type="button" id="copy-code">نسخ الكل</button><button type="button" id="clear-code">مسح الكل</button><button type="button" id="reset-code">رجّع الكود الأصلي</button></div><p class="editor-status" id="editor-status" aria-live="polite"></p><h3>المعاينة</h3><iframe id="student-preview" sandbox="allow-popups" title="معاينة صفحتك بمقاس الموبايل"></iframe></section>
 <h3>كل سطر بيقول إيه</h3>
-<ul class="lines"><li><span class="pc"><code>&lt;!DOCTYPE html&gt;</code></span><span class="ex">أول سطر في أي صفحة. بيقول للمتصفح: أنا صفحة ويب، اتعامل معايا كده.</span></li><li><span class="pc"><code>&lt;html&gt;</code></span><span class="ex">الغلاف الكبير. كل حاجة في الصفحة بتتكتب جواه.</span></li><li><span class="pc"><code>lang="ar"</code></span><span class="ex">بيقول: الكلام اللي هنا عربي.</span></li><li><span class="pc"><code>dir="rtl"</code></span><span class="ex">بيخلي الصفحة تبدأ من اليمين، زي العربي بالظبط.</span></li><li><span class="pc"><code>&lt;head&gt;</code></span><span class="ex">بطاقة الصفحة. فيها معلومات عنها، والزائر مش شايفها.</span></li><li><span class="pc"><code>&lt;meta charset="utf-8"&gt;</code></span><span class="ex">من غيره الحروف العربية بتطلع رموز غريبة زي Ø£.</span></li><li><span class="pc"><code>&lt;title&gt;</code></span><span class="ex">الاسم اللي بيظهر فوق في التاب، جنب علامة المتصفح.</span></li><li><span class="pc"><code>&lt;body&gt;</code></span><span class="ex">كل حاجة الزائر بيشوفها على الشاشة.</span></li><li><span class="pc"><code>&lt;h1&gt;</code></span><span class="ex">أكبر عنوان في الصفحة. h يعني heading، يعني عنوان.</span></li><li><span class="pc"><code>&lt;p&gt;</code></span><span class="ex">باراجراف. جملة أو جملتين، بيقفوا مع بعض.</span></li><li><span class="pc"><code>&lt;/h1&gt; و &lt;/p&gt;</code></span><span class="ex">كل تاج بيتقفل بنفس اسمه وقبله /. زي ما فتحت، اقفل.</span></li></ul>
+<ul class="lines"><li><span class="pc"><code>&lt;!DOCTYPE html&gt;</code></span><span class="ex">أول سطر في أي صفحة. بيقول للمتصفح: أنا صفحة ويب، اتعامل معايا كده.</span></li><li><span class="pc"><code>&lt;html&gt;</code></span><span class="ex">الغلاف الكبير. كل حاجة في الصفحة بتتكتب جواه.</span></li><li><span class="pc"><code>lang="ar"</code></span><span class="ex">بيقول: الكلام اللي هنا عربي.</span></li><li><span class="pc"><code>dir="rtl"</code></span><span class="ex">بيخلي الصفحة تبدأ من اليمين، زي العربي بالظبط.</span></li><li><span class="pc"><code>&lt;head&gt;</code></span><span class="ex">بطاقة الصفحة. فيها معلومات عنها، والزائر مش شايفها.</span></li><li><span class="pc"><code>&lt;meta charset="utf-8"&gt;</code></span><span class="ex">من غيره الحروف العربية بتطلع رموز غريبة زي Ø£.</span></li><li><span class="pc"><code>&lt;title&gt;</code></span><span class="ex">الاسم اللي بيظهر فوق في التاب، جنب علامة المتصفح.</span></li><li><span class="pc"><code>&lt;body&gt;</code></span><span class="ex">كل حاجة الزائر بيشوفها على الشاشة.</span></li><li><span class="pc"><code>&lt;h1&gt;</code></span><span class="ex">أكبر عنوان في الصفحة. h يعني heading، يعني عنوان.</span></li><li><span class="pc"><code>&lt;p&gt;</code></span><span class="ex">فقرة فيها جملة أو أكتر من الكلام.</span></li><li><span class="pc"><code>&lt;/h1&gt; و &lt;/p&gt;</code></span><span class="ex">كل تاج بيتقفل بنفس اسمه وقبله /. زي ما فتحت، اقفل.</span></li></ul><div class="callout tip"><span class="lbl">إزاي المتصفح يقرأ الصفحة؟</span><p>المتصفح بيقرأ الكود من فوق لتحت. كل تاج بيوضح له الجزء ده عنوان، ولا فقرة، ولا معلومات عن الصفحة.</p><p>لو نسيت تقفل تاج، المتصفح ممكن يضم له الكلام اللي بعده. عشان كده بنفتح ونقفل كل جزء في مكانه.</p></div>
 <div class="callout tip"><span class="lbl">لو نسيت حاجة واحدة بس، تبقى دي</span><p>أي حاجة بتفتحها لازم تقفلها. <code class="inl">&lt;h1&gt;</code> بتتقفل بـ <code class="inl">&lt;/h1&gt;</code>. التاج اللي مش مقفول بيبلع اللي بعده كله.</p></div>
 <h2>امشي معايا خطوة خطوة</h2>
 <p class="small">خطوة واحدة في كل مرة. خلصت خطوة، قول «تم».</p>
-<ol class="steps"><li>افتح المحرر اللي بنشتغل عليه في الحصة. لو مش عارف، أي محرر بيشغّل HTML في المتصفح ينفع، زي <code class="inl">codepen.io/pen</code>.</li><li>امسح أي كود موجود. خلي الشاشة فاضية، هنبدأ من الصفر.</li><li>اكتب أول سطر: <code class="inl">&lt;!DOCTYPE html&gt;</code></li><li>تحته اكتب <code class="inl">&lt;html lang="ar" dir="rtl"&gt;</code>، وسيب سطرين، وفي الآخر اكتب <code class="inl">&lt;/html&gt;</code>.</li><li>بين الاتنين اكتب <code class="inl">&lt;head&gt;&lt;/head&gt;</code>، وجوّاها <code class="inl">&lt;meta charset="utf-8"&gt;</code> و <code class="inl">&lt;title&gt;صفحتي&lt;/title&gt;</code>.</li><li>تحت الـ head اكتب <code class="inl">&lt;body&gt;&lt;/body&gt;</code>.</li><li>جوه الـ body اكتب <code class="inl">&lt;h1&gt;أنا ...&lt;/h1&gt;</code>، وحط اسمك مكان النقط.</li><li>تحت العنوان اكتب <code class="inl">&lt;p&gt;...&lt;/p&gt;</code>، وجوّاه جملة واحدة عنك.</li><li>دوس تشغيل (Run). بص على اسمك. دي أول صفحة ويب بإيدك.</li><li>غيّر الجملة، ودوس تشغيل تاني. شفت؟ التغيير بيظهر على طول.</li><li>قول «تم» في الشات، وبص على شاشة اللي جنبك لو خلص قبلك.</li></ol>
+<ol class="steps"><li>انزل لمربع المحرر تحت الكود. هتلاقي صفحة البداية جاهزة.</li><li>غيّر الاسم اللي جوه العنوان وخليه اسم تحبه أو لقب، من غير اسم المدرسة.</li><li>غيّر الجملة اللي تحت العنوان لحاجة بتحبها.</li><li>اضغط «شغّل». بص على المعاينة تحت وشوف اسمك.</li><li>جرّب جملة تانية، واضغط «شغّل» مرة كمان.</li><li>لو لخبطت، اضغط «رجّع الكود الأصلي» وابدأ من جديد.</li></ol>
 <h2>لو ظهرلك كذا</h2>
 <div class="mist"><p class="what">اسمك ظهر، وبعده كل الكلام بقى عنوان كبير</p><p class="why">نسيت تقفل العنوان.</p><p class="how"><b>الحل:</b> اقفله: <code class="inl">&lt;h1&gt;أنا يوسف&lt;/h1&gt;</code>. التاج اللي مش مقفول بيبلع اللي بعده.</p></div>
 <div class="mist"><p class="what">الحروف العربية طلعت رموز غريبة زي Ø£</p><p class="why">مفيش <code class="inl">charset</code> في الـ head.</p><p class="how"><b>الحل:</b> حط <code class="inl">&lt;meta charset="utf-8"&gt;</code> أول حاجة جوه <code class="inl">&lt;head&gt;</code>.</p></div>
@@ -183,17 +204,11 @@ footer a{color:#cfe0ff}
 <div class="mist"><p class="what">الصفحة كلها بتبدأ من الشمال</p><p class="why">ناقص <code class="inl">dir="rtl"</code>، أو علامات التنصيص مش مظبوطة.</p><p class="how"><b>الحل:</b> خليها بالظبط: <code class="inl">&lt;html lang="ar" dir="rtl"&gt;</code>.</p></div>
 <div class="mist"><p class="what">المحرر بيلوّن الكلام كله أحمر ومش راضي يشغّل</p><p class="why">تاج ناقص أو زيادة.</p><p class="how"><b>الحل:</b> قارن آخر تاج كتبته بالكود فوق حرف بحرف. غالبًا <code class="inl">&gt;</code> مكتوبة <code class="inl">&lt;</code>.</p></div>
 <h2>واجبك</h2>
-<div class="callout fix"><span class="lbl">حاجة صغيرة، ٥ دقايق</span><p>غيّر الجملة لحاجة إنت بتحبها فعلًا: كورة، لعبة، أو أكلة. وزوّد سطر تاني <code class="inl">&lt;p&gt;...&lt;/p&gt;</code> فيه اسم مدرستك.</p></div>
+<div class="callout fix"><span class="lbl">حاجة صغيرة، ٥ دقايق</span><p>غيّر الجملة في صفحتك، وزوّد سطر عن لعبة أو أكلة بتحبها.</p></div>
 <p class="outro">خلصت أول صفحة في حياتك. مش كبيرة؟ الحصة الجاية هنلوّنها.</p>
-<nav class="nav">
-<span class="btn off">→ مفيش حصة قبل دي</span>
-<a class="btn" href="index.html">صفحة الحصص</a>
-<a class="btn primary" href="../2/index.html">الحصة ٢: الألوان والخطوط ←</a>
-</nav>
+
 </main>
-<footer><div class="wrap">
-دي صفحة شرح للتلميذ في كورس «أول صفحة ويب». <a href="index.html">كل الحصص</a> · <a href="https://alamatak.github.io/first-web-page/">صفحة الكورس</a>
-</div></footer>
+
 <script>
 (function(){
   var btns=document.querySelectorAll('.copy');
@@ -217,5 +232,23 @@ footer a{color:#cfe0ff}
   }
 })();
 </script>
+<script>
+(function(){
+  var editor=document.getElementById('student-code');
+  var preview=document.getElementById('student-preview');
+  var original=editor.value;
+  var status=document.getElementById('editor-status');
+  function showPreview(){preview.srcdoc=editor.value;}
+  document.getElementById('run-code').addEventListener('click',showPreview);
+  document.getElementById('reset-code').addEventListener('click',function(){editor.value=original;showPreview();status.textContent='رجّعنا الكود الأصلي.';});
+  document.getElementById('clear-code').addEventListener('click',function(){editor.value='';preview.srcdoc='';status.textContent='المحرر فاضي. اكتب كودك أو رجّع النسخة الأصلية.';});
+  document.getElementById('copy-code').addEventListener('click',function(){
+    function fallback(){editor.focus();editor.select();try{document.execCommand('copy');status.textContent='اتنسخ الكود كله.';}catch(e){status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.';}}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(editor.value).then(function(){status.textContent='اتنسخ الكود كله.';},fallback);}else{fallback();}
+  });
+  showPreview();
+})();
+</script>
+
 </body>
 </html>
