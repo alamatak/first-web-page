@@ -143,6 +143,32 @@ footer a{color:#cfe0ff}
 .playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
 @media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
 
+
+/* --- نقاط الشرح وشاشة الطالب واللي لازم يتحفظ --- */
+.teach{background:rgba(255,207,107,.07);border:1px solid rgba(255,207,107,.30);border-radius:16px;padding:16px 18px;margin:22px 0}
+.teach h2{margin:0 0 8px;font-size:20px;color:var(--gold)}
+.tpoints{margin:0;padding-inline-start:20px}
+.tpoints li{margin:8px 0;font-size:16.5px}
+.studentview{margin-top:14px;min-height:46px;padding:10px 20px;border-radius:12px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.memo2{background:rgba(110,231,183,.07);border:1px solid rgba(110,231,183,.30);border-radius:16px;padding:14px 18px;margin:18px 0}
+.memo2 h2{margin:0 0 6px;font-size:19px;color:var(--mint)}
+.memo2 ul{margin:8px 0 0;padding-inline-start:20px}
+.memo2 li{margin:6px 0;font-size:16.5px}
+.psec h2{margin-top:34px}
+.pcard{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:12px 14px;margin:10px 0}
+.ptag{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#cfe0ff;
+  background:rgba(111,155,255,.14);border:1px solid rgba(111,155,255,.28);border-radius:8px;padding:2px 9px;margin-bottom:8px;direction:ltr}
+.pwhat{margin:0;font-size:16.5px}
+.pwhy{margin:6px 0 0;font-size:15.5px;color:var(--muted)}
+html.student .teach{display:none}
+html.student .sbar{display:flex}
+html.student body{padding-bottom:66px}
+.sbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;align-items:center;justify-content:space-between;
+  gap:10px;padding:10px 14px;background:rgba(11,20,40,.97);border-top:1px solid rgba(255,255,255,.14);color:#cfe0ff;font-size:14px}
+.sbar button{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:14px;cursor:pointer}
+
 </style>
 </head>
 <body>
@@ -152,6 +178,9 @@ footer a{color:#cfe0ff}
 <h1>صفحتك الكاملة</h1>
 <p class="goal">النهاردة صفحتك بتبقى كاملة، وبعدها نعمل صفحة الفصل اللي فيها كل الولاد.</p>
 </div></header>
+<section class="teach" id="teach"><h2>نقاط الشرح — اقرا منها وإنت بتشرح</h2><ul class="tpoints"><li>الحصة دي تجميع. خليهم يبنوا صفحتهم الكاملة لوحدهم، وإنت بتمشي بينهم وتسأل «ليه عملت كده؟»</li><li>الصندوق لكل جزء: الاسم، الصورة، الهوايات. اسألهم: لو شيلنا الصناديق، إيه اللي هيتلخبط؟</li><li>h1 مرة واحدة، وh2 للعناوين الصغيرة. ده اللي بيعمل هيكل الصفحة.</li><li>القايمة بلينكات للفصل: li جواها a. ورّيهم إن ده نفس شكل أي قايمة روابط في أي موقع.</li><li>اختبار الحصة، وبعده صفحة الفصل: كل واحد يبعت لينكه ويتحط في القايمة.</li></ul><button type="button" class="studentview" id="to-student">شاشة الطالب ←</button></section>
+<section class="memo2" id="memo"><h2>اللي لازم تتحفظه</h2><p style="margin:0;color:#9aa6c2;font-size:15.5px">حاجات قليلة، بس دي اللي بتتكتب زي ما هي. الباقي كله فهم مش حفظ.</p><ul><li>كل جزء في صندوق &lt;div class="box"&gt;</li><li>h1 مرة واحدة، وh2 للعناوين الصغيرة</li><li>القايمة بلينكات: &lt;li&gt;&lt;a href="..."&gt;الاسم&lt;/a&gt;&lt;/li&gt;</li><li>li:last-child بتختار آخر عنصر بس</li></ul></section>
+<div class="sbar" id="sbar"><span>شاشة الطالب</span><button type="button" id="to-teacher">رجوع لشاشة المدرس</button></div>
 <main class="wrap">
 <p class="intro">النهاردة مش هتتعلم حاجة جديدة. هتجمع اللي اتعلمته كله في صفحة واحدة تحبها.</p>
 <h2>النهاردة هنعمل إيه</h2>
@@ -271,7 +300,8 @@ footer a{color:#cfe0ff}
 
   &lt;/div&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;/html&gt;</pre></div><section class="psec" id="parts"><h2>أجزاء الصفحة، وكل جزء بيعمل إيه</h2><p class="small">الكود مش سحر: كل جزء ليه شغلانة، ولو شلته الصفحة بتتغير. دي الأجزاء اللي في صفحتك دلوقتي.</p><div class="pcard"><div class="ptag">&lt;div class="box"&gt; لكل جزء</div><p class="pwhat">الاسم في صندوق، الصورة في صندوق، الهوايات في صندوق.</p><p class="pwhy">لما كل جزء يبقى صندوق لوحده، ترتّبه وتلوّنه وتحرّكه لوحده من غير ما تلخبط الباقي.</p></div><div class="pcard"><div class="ptag">&lt;h1&gt; مرة واحدة، &lt;h2&gt; للعناوين الصغيرة</div><p class="pwhat">h1 عنوان الصفحة، h2 عنوان جزء جواها.</p><p class="pwhy">ده بيعمل هيكل للصفحة: المتصفح وجوجل بيفهموا إيه المهم وإيه التفاصيل.</p></div><div class="pcard"><div class="ptag">&lt;ul&gt; فيها &lt;li&gt; فيها &lt;a&gt;</div><p class="pwhat">قايمة، وكل عنصر فيها فيه لينك.</p><p class="pwhy">ده الشكل اللي بتشوفه في أي قايمة روابط: عنصر، وجواه الكلام اللي بيتداس.</p></div><div class="pcard"><div class="ptag">list-style: none</div><p class="pwhat">بتشيل النقط من القايمة.</p><p class="pwhy">لما كل عنصر يبقى فيه لينك، النقطة بتبقى شكل زيادة مش ليها لازمة.</p></div><div class="pcard"><div class="ptag">border-bottom</div><p class="pwhat">خط رفيع تحت العنصر.</p><p class="pwhy">بيفصل بين عناصر القايمة من غير ما تحط صناديق زيادة.</p></div><div class="pcard"><div class="ptag">li:last-child</div><p class="pwhat">آخر عنصر في القايمة بس.</p><p class="pwhy">عشان تشيل الخط من آخر عنصر: الخط تحت آخر عنصر بيبان كأنه زيادة.</p></div></section>
+<section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
 &lt;html lang="ar" dir="rtl"&gt;
 &lt;head&gt;
   &lt;meta charset="utf-8"&gt;
@@ -521,5 +551,21 @@ footer a{color:#cfe0ff}
 })();
 </script>
 
+
+<script>
+(function(){
+  var toS = document.getElementById('to-student');
+  var toT = document.getElementById('to-teacher');
+  if(!toS || !toT) return;
+  toS.addEventListener('click', function(){
+    document.documentElement.classList.add('student');
+    window.scrollTo(0,0);
+  });
+  toT.addEventListener('click', function(){
+    document.documentElement.classList.remove('student');
+    window.scrollTo(0,0);
+  });
+})();
+</script>
 </body>
 </html>
