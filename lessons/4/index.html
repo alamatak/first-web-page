@@ -143,6 +143,32 @@ footer a{color:#cfe0ff}
 .playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
 @media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
 
+
+/* --- نقاط الشرح وشاشة الطالب واللي لازم يتحفظ --- */
+.teach{background:rgba(255,207,107,.07);border:1px solid rgba(255,207,107,.30);border-radius:16px;padding:16px 18px;margin:22px 0}
+.teach h2{margin:0 0 8px;font-size:20px;color:var(--gold)}
+.tpoints{margin:0;padding-inline-start:20px}
+.tpoints li{margin:8px 0;font-size:16.5px}
+.studentview{margin-top:14px;min-height:46px;padding:10px 20px;border-radius:12px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.memo2{background:rgba(110,231,183,.07);border:1px solid rgba(110,231,183,.30);border-radius:16px;padding:14px 18px;margin:18px 0}
+.memo2 h2{margin:0 0 6px;font-size:19px;color:var(--mint)}
+.memo2 ul{margin:8px 0 0;padding-inline-start:20px}
+.memo2 li{margin:6px 0;font-size:16.5px}
+.psec h2{margin-top:34px}
+.pcard{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:12px 14px;margin:10px 0}
+.ptag{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#cfe0ff;
+  background:rgba(111,155,255,.14);border:1px solid rgba(111,155,255,.28);border-radius:8px;padding:2px 9px;margin-bottom:8px;direction:ltr}
+.pwhat{margin:0;font-size:16.5px}
+.pwhy{margin:6px 0 0;font-size:15.5px;color:var(--muted)}
+html.student .teach{display:none}
+html.student .sbar{display:flex}
+html.student body{padding-bottom:66px}
+.sbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;align-items:center;justify-content:space-between;
+  gap:10px;padding:10px 14px;background:rgba(11,20,40,.97);border-top:1px solid rgba(255,255,255,.14);color:#cfe0ff;font-size:14px}
+.sbar button{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:14px;cursor:pointer}
+
 </style>
 </head>
 <body>
@@ -152,6 +178,9 @@ footer a{color:#cfe0ff}
 <h1>الترتيب والمسافات</h1>
 <p class="goal">النهاردة صفحتك هتبقى صناديق ورا بعض، في النص، وبينهم مسافات.</p>
 </div></header>
+<section class="teach" id="teach"><h2>نقاط الشرح — اقرا منها وإنت بتشرح</h2><ul class="tpoints"><li>ارسم ٣ صناديق جوه بعض على السبورة: صفحة > صندوق > كلام. الفكرة دي هي أساس الحصة.</li><li>div مش بيظهر، بس بيلف حاجات. كرّر الجملة دي، لأن الطلبة بيدوّروا على «شكل» للـ div ومش بيلاقوا.</li><li>class = اسم، والنقطة في CSS معناها «أي حاجة اسمها كده». من غير النقطة القاعدة كلها متتلغي.</li><li>padding جوه، وmargin بره: خليهم يحطوا ٤٠ بكسل في كل واحد ويشوفوا الفرق بعينهم. الشرح بالعين أسرع من الشرح بالكلام.</li><li>margin: 0 auto = التوسيط. اسألهم: لو شيلنا auto، الصندوق هيروح فين؟</li><li>اختبار الحصة، وبعده خليهم يرتّبوا صفحتهم زي ما بيحبوا.</li></ul><button type="button" class="studentview" id="to-student">شاشة الطالب ←</button></section>
+<section class="memo2" id="memo"><h2>اللي لازم تتحفظه</h2><p style="margin:0;color:#9aa6c2;font-size:15.5px">حاجات قليلة، بس دي اللي بتتكتب زي ما هي. الباقي كله فهم مش حفظ.</p><ul><li>&lt;div&gt; صندوق بيلف حاجات مع بعض</li><li>class في HTML، والنقطة . في CSS: .box</li><li>padding جوه الصندوق، و margin بره</li><li>margin: 0 auto بتوسّط</li></ul></section>
+<div class="sbar" id="sbar"><span>شاشة الطالب</span><button type="button" id="to-teacher">رجوع لشاشة المدرس</button></div>
 <main class="wrap">
 <p class="intro">الفرق بين صفحة شكلها معمول بحساب، وصفحة شكلها ملخبطة، هو المسافات. حاجة صغيرة، بتفرق كتير.</p>
 <h2>النهاردة هنعمل إيه</h2>
@@ -230,7 +259,8 @@ footer a{color:#cfe0ff}
 
   &lt;/div&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;/html&gt;</pre></div><section class="psec" id="parts"><h2>أجزاء الصفحة، وكل جزء بيعمل إيه</h2><p class="small">الكود مش سحر: كل جزء ليه شغلانة، ولو شلته الصفحة بتتغير. دي الأجزاء اللي في صفحتك دلوقتي.</p><div class="pcard"><div class="ptag">&lt;div&gt;</div><p class="pwhat">صندوق بيلم حاجات مع بعض.</p><p class="pwhy">الصندوق نفسه مش بيظهر، بس بيلف اللي جواه عشان ترتّبه وتلوّنه كوحدة واحدة. أي صفحة منظمة عبارة عن صناديق جوه بعضها.</p></div><div class="pcard"><div class="ptag">class="box"</div><p class="pwhat">اسم بتديه للصندوق عشان تختاره في الـ CSS.</p><p class="pwhy">من غير الاسم، إزاي هتقول للـ CSS يلوّن الصندوق ده بالذات؟ الاسم هو العنوان اللي بتكلّم بيه العنصر.</p></div><div class="pcard"><div class="ptag">.box في الـ CSS</div><p class="pwhat">النقطة قبل الاسم معناها: أي عنصر عليه class اسمه box.</p><p class="pwhy">من غير النقطة، المتصفح بيدوّر على تاج اسمه box ومش هيلاقيه، فالقاعدة كلها متتلغي.</p></div><div class="pcard"><div class="ptag">max-width</div><p class="pwhat">أقصى عرض للصندوق.</p><p class="pwhy">عشان السطر ما يطولش على الشاشة الكبيرة، والكلام يفضل مقروء. على الموبايل بياخد عرض الشاشة.</p></div><div class="pcard"><div class="ptag">margin: 0 auto</div><p class="pwhat">صفر مسافة فوق وتحت، والباقي على الجنبين بالتساوي.</p><p class="pwhy">ده اللي بيوسّط الصندوق في نص الصفحة. auto بتقسم المسافة الباقية على الشمال واليمين.</p></div><div class="pcard"><div class="ptag">padding</div><p class="pwhat">مسافة جوه الصندوق بين الحدود والكلام.</p><p class="pwhy">من غيرها الكلام بيلزق في الحرف، والصفحة تبقى خانقة. دي المسافة اللي بتخلي الشكل يبان مرتاح.</p></div><div class="pcard"><div class="ptag">border-radius</div><p class="pwhat">بيستدير أركان الصندوق.</p><p class="pwhy">القيمة 18px بتدير الأركان، و999px بتخلي الشكل كبسولة كاملة. شكل بس، مش بيغيّر المكان.</p></div></section>
+<section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
 &lt;html lang="ar" dir="rtl"&gt;
 &lt;head&gt;
   &lt;meta charset="utf-8"&gt;
@@ -371,5 +401,21 @@ footer a{color:#cfe0ff}
 })();
 </script>
 
+
+<script>
+(function(){
+  var toS = document.getElementById('to-student');
+  var toT = document.getElementById('to-teacher');
+  if(!toS || !toT) return;
+  toS.addEventListener('click', function(){
+    document.documentElement.classList.add('student');
+    window.scrollTo(0,0);
+  });
+  toT.addEventListener('click', function(){
+    document.documentElement.classList.remove('student');
+    window.scrollTo(0,0);
+  });
+})();
+</script>
 </body>
 </html>
