@@ -169,6 +169,13 @@ html.student body{padding-bottom:66px}
 .sbar button{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);
   background:#162441;color:#fff;font:inherit;font-size:14px;cursor:pointer}
 
+
+.pg-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.pg-tab{min-height:40px;padding:7px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:14.5px;cursor:pointer;opacity:.75}
+.pg-tab.on{opacity:1;border-color:rgba(111,155,255,.7);background:rgba(111,155,255,.18)}
+html.student .playground{display:none}
+
 </style>
 </head>
 <body>
@@ -178,7 +185,7 @@ html.student body{padding-bottom:66px}
 <h1>الرفع على النت</h1>
 <p class="goal">النهاردة صفحتك هتطلع من جهازك للنت، وتاخد لينك تبعته لأي حد.</p>
 </div></header>
-<section class="teach" id="teach"><h2>نقاط الشرح — اقرا منها وإنت بتشرح</h2><ul class="tpoints"><li>الحصة دي مش كود، دي «إزاي الصفحة تطلع من جهازك للنت». ابدأ بالصورة الكبيرة قبل أي خطوة.</li><li>الريبو = فولدر على النت. ورّيهم الفولدر اللي على جهازهم وقول: ده نفسه بس على النت.</li><li>index.html: ده اتفاق بين المتصفح والسيرفر. السيرفر بيدوّر على الاسم ده أول حاجة.</li><li>Settings ثم Pages: من غيرها الملفات مرفوعة بس مش موقع. دي النقطة اللي بيتوهوا فيها.</li><li>الاستنى دقيقة أو دقيقتين. أهم حاجة في الحصة: متخلّيهمش يرفعوا تاني بسرعة ويحبطوا.</li><li>لينك الصفحة هو النتيجة النهائية. خلي كل واحد يبعته لنفسه على واتساب ويجربه على موبايله.</li></ul><button type="button" class="studentview" id="to-student">شاشة الطالب ←</button></section>
+<section class="teach" id="teach"><h2>نقاط الشرح — اقرا منها وإنت بتشرح</h2><ul class="tpoints"><li>الحصة دي مش كود، دي «إزاي الصفحة تطلع من جهازك للنت». ابدأ بالصورة الكبيرة قبل أي خطوة.</li><li>الريبو = فولدر على النت. ورّيهم الفولدر اللي على جهازهم وقول: ده نفسه بس على النت. الرفع من التطبيق بيحط صفحة الطفل في الفولدر ده باسمه.</li><li>index.html: ده اتفاق بين المتصفح والسيرفر. السيرفر بيدوّر على الاسم ده أول حاجة.</li><li>الرفع بقى من التطبيق: الطفل يكتب اسمه في المحرر، يدوس «ارفع الصفحة»، واللينك يطلع على طول. إنت مش هتفتح حساب ولا هترفع حاجة من عندك.</li><li>خلي كل طفل يكتب اسمه صح في خانة الاسم، ده اللي بيتعمل بيه فولدر صفحته. وبعد الرفع اللينك بيظهر في نفس الشاشة.</li><li>لينك الصفحة هو النتيجة النهائية: خلي كل واحد يبعته لنفسه على واتساب، ويفتحه من موبايل تاني. ده الاختبار الحقيقي إن الصفحة بقت على النت.</li></ul><button type="button" class="studentview" id="to-student">شاشة الطالب ←</button></section>
 <section class="memo2" id="memo"><h2>اللي لازم تتحفظه</h2><p style="margin:0;color:#9aa6c2;font-size:15.5px">حاجات قليلة، بس دي اللي بتتكتب زي ما هي. الباقي كله فهم مش حفظ.</p><ul><li>اسم الملف الأول لازم index.html</li><li>من غير .html المتصفح مش هيعرفها صفحة</li><li>أول نشر بياخد دقيقة أو دقيقتين</li><li>الأسماء إنجليزي ومن غير مسافات</li></ul></section>
 <div class="sbar" id="sbar"><span>شاشة الطالب</span><button type="button" id="to-teacher">رجوع لشاشة المدرس</button></div>
 <main class="wrap">
@@ -195,13 +202,13 @@ html.student body{padding-bottom:66px}
 
 <ul class="clean"><li>لينك بيبدأ بـ <code class="inl">https://</code>، بيفتح على موبايل باباك أو مامتك.</li><li>الملف اللي بنرفعه اسمه <code class="inl">index.html</code> بالظبط. الاسم ده هو شرط إن اللينك يفتح لوحده.</li></ul>
 <h2>٤٥ دقيقة هنمشي كده</h2>
-<div class="plan"><div class="row"><div class="t">٥ دقايق</div><div>بنفتح صفحة حد فينا على موبايل، ونشوف اللينك. ده الهدف النهاردة.</div></div><div class="row"><div class="t">١٠ دقايق</div><div>المعلم بيشرح رفع الملف قدامكم، وبعدها يوريكم صفحة Pages.</div></div><div class="row"><div class="t">١٥ دقيقة</div><div>إنت بتجهّز ملفك. المعلم أو ولي أمرك ينشره من حسابه، وإنت ما تدخلش على حسابه.</div></div><div class="row"><div class="t">٥ دقايق</div><div>بريك.</div></div><div class="row"><div class="t">٧ دقايق</div><div>كل واحد يبعت اللينك في الشات، وندوس عليه من موبايل تاني.</div></div><div class="row"><div class="t">٣ دقايق</div><div>تجميع وواجب.</div></div></div>
+<div class="plan"><div class="row"><div class="t">٥ دقايق</div><div>بنفتح صفحة حد فينا على موبايل، ونشوف اللينك. ده الهدف النهاردة.</div></div><div class="row"><div class="t">١٠ دقايق</div><div>المعلم بيوريكم زرار «ارفع الصفحة» في المحرر جوه التطبيق، وإن اللينك بيطلع على طول.</div></div><div class="row"><div class="t">١٥ دقيقة</div><div>إنت بتجهّز صفحتك في المحرر، وتكتب اسمك، وتدوس «ارفع الصفحة». مفيش حساب تفتحه ولا باسورد.</div></div><div class="row"><div class="t">٥ دقايق</div><div>بريك.</div></div><div class="row"><div class="t">٧ دقايق</div><div>كل واحد يبعت اللينك في الشات، وندوس عليه من موبايل تاني.</div></div><div class="row"><div class="t">٣ دقايق</div><div>تجميع وواجب.</div></div></div>
 <h2>الكود اللي هنكتبه</h2>
 <p class="small">مفيش كود جديد النهاردة. المهم اسم الملف، وشكل اللينك.</p>
 <div class="codewrap"><button class="copy" type="button">انسخ الكود</button><pre class="">اسم الملف: index.html
 
-بعد النشر، انسخ رابط الصفحة من Pages.</pre></div><section class="psec" id="parts"><h2>أجزاء الصفحة، وكل جزء بيعمل إيه</h2><p class="small">الكود مش سحر: كل جزء ليه شغلانة، ولو شلته الصفحة بتتغير. دي الأجزاء اللي في صفحتك دلوقتي.</p><div class="pcard"><div class="ptag">index.html</div><p class="pwhat">اسم الملف الأول في أي موقع.</p><p class="pwhy">السيرفر بيدوّر على الملف ده أول ما حد يفتح اللينك. لو اسمه غير كده، اللينك بيفتح صفحة فاضية أو قايمة ملفات.</p></div><div class="pcard"><div class="ptag">الريبو (Repository)</div><p class="pwhat">فولدر على النت فيه ملفات مشروعك.</p><p class="pwhy">كل تعديل بيتسجل فيه نسخة، فتقدر ترجع لأي نسخة قديمة وتعرف غيّرت إيه.</p></div><div class="pcard"><div class="ptag">Settings ← Pages</div><p class="pwhat">المكان اللي بتقول فيه للنت: الملفات دي هي موقعي.</p><p class="pwhy">من غيره الملفات مرفوعة بس مش معروضة كصفحة. ده المفتاح اللي بيحوّل فولدر لموقع.</p></div><div class="pcard"><div class="ptag">اللينك (username.github.io/repo)</div><p class="pwhat">عنوان صفحتك على النت.</p><p class="pwhy">ده اللي بتبعته لأي حد. لو غلط حرف، الصفحة مش هتفتح.</p></div><div class="pcard"><div class="ptag">الانتظار</div><p class="pwhat">أول مرة الصفحة بتاخد دقيقة أو دقيقتين لحد ما تفتح.</p><p class="pwhy">السيرفر بيجهّز الموقع. لو استعجلت ورفعت تاني، مش هيسرّعها، بس هتلخبط نفسك.</p></div><div class="pcard"><div class="ptag">أسماء إنجليزي بدون مسافات</div><p class="pwhat">اسم الملف والريبو.</p><p class="pwhy">المسافة والحروف العربية بتتكسر في اللينك، واللينك لازم يكون حروف بسيطة عشان يشتغل في أي مكان.</p></div></section>
-<section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+بعد الرفع، اللينك بيظهر في نفس الشاشة: دوس «انسخ اللينك» أو ابعته على واتساب.</pre></div><section class="psec" id="parts"><h2>أجزاء الصفحة، وكل جزء بيعمل إيه</h2><p class="small">الكود مش سحر: كل جزء ليه شغلانة، ولو شلته الصفحة بتتغير. دي الأجزاء اللي في صفحتك دلوقتي.</p><div class="pcard"><div class="ptag">index.html</div><p class="pwhat">اسم الملف الأول في أي موقع.</p><p class="pwhy">السيرفر بيدوّر على الملف ده أول ما حد يفتح اللينك. لو اسمه غير كده، اللينك بيفتح صفحة فاضية أو قايمة ملفات.</p></div><div class="pcard"><div class="ptag">الريبو (Repository)</div><p class="pwhat">فولدر على النت فيه ملفات مشروعك.</p><p class="pwhy">كل تعديل بيتسجل فيه نسخة، فتقدر ترجع لأي نسخة قديمة وتعرف غيّرت إيه.</p></div><div class="pcard"><div class="ptag">Settings ← Pages</div><p class="pwhat">المكان اللي بتقول فيه للنت: الملفات دي هي موقعي.</p><p class="pwhy">من غيره الملفات مرفوعة بس مش معروضة كصفحة. ده المفتاح اللي بيحوّل فولدر لموقع.</p></div><div class="pcard"><div class="ptag">اللينك (username.github.io/repo)</div><p class="pwhat">عنوان صفحتك على النت.</p><p class="pwhy">ده اللي بتبعته لأي حد. لو غلط حرف، الصفحة مش هتفتح.</p></div><div class="pcard"><div class="ptag">الانتظار</div><p class="pwhat">أول مرة الصفحة بتاخد دقيقة أو دقيقتين لحد ما تفتح.</p><p class="pwhy">السيرفر بيجهّز الموقع. لو استعجلت ورفعت تاني، مش هيسرّعها، بس هتلخبط نفسك.</p></div><div class="pcard"><div class="ptag">أسماء إنجليزي بدون مسافات</div><p class="pwhat">اسم الملف والريبو.</p><p class="pwhy">المسافة والحروف العربية بتتكسر في اللينك، واللينك لازم يكون حروف بسيطة عشان يشتغل في أي مكان.</p></div></section>
+<section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p class="small" style="margin:0 0 8px">في التطبيق، المحرر شاشة لوحده بره الحصص: من الشاشة الرئيسية ← «المحرر». هنا في الصفحة نفس المحرر عشان تجهّز قبل الحصة.</p><p>صفحتك بقت ملفين: index.html فيه الكلام، وstyle.css فيه الشكل. غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><div class="pg-tabs"><button type="button" class="pg-tab on" data-pg="html">index.html</button><button type="button" class="pg-tab" data-pg="css">style.css</button><button type="button" class="pg-tab" data-pg="single">ملف واحد</button></div><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
 &lt;html lang="ar" dir="rtl"&gt;
 &lt;head&gt;
   &lt;meta charset="utf-8"&gt;
@@ -257,37 +264,84 @@ html.student body{padding-bottom:66px}
 (function(){
   var editor=document.getElementById('student-code');
   var preview=document.getElementById('student-preview');
-  var original=editor.value;
   var status=document.getElementById('editor-status');
-  function showPreview(){preview.srcdoc=editor.value;}
-  document.getElementById('run-code').addEventListener('click',showPreview);
-  document.getElementById('reset-code').addEventListener('click',function(){editor.value=original;showPreview();status.textContent='رجّعنا الكود الأصلي.';});
-  document.getElementById('clear-code').addEventListener('click',function(){editor.value='';preview.srcdoc='';status.textContent='المحرر فاضي. اكتب كودك أو رجّع النسخة الأصلية.';});
+  var ORIG=editor.value;
+  function dedent(s){
+    var lines=String(s==null?'':s).replace(/^\s*\n/,'').replace(/\s+$/,'').split('\n');
+    var min=Infinity;
+    for(var i=0;i<lines.length;i++){ if(lines[i].trim()){ var m=lines[i].match(/^[ \t]*/)[0].length; if(m<min) min=m; } }
+    if(min===Infinity||min===0) return lines.join('\n');
+    for(var j=0;j<lines.length;j++){ lines[j]=lines[j].slice(Math.min(min,lines[j].length)); }
+    return lines.join('\n');
+  }
+  function split(code){
+    var html=String(code==null?'':code), css='';
+    var m=html.match(/[ \t]*<style[^>]*>([\s\S]*?)<\/style>/i);
+    if(m){ css=dedent(m[1]); html=html.replace(m[0],'  <link rel="stylesheet" href="style.css">'); }
+    return {html:html, css:css};
+  }
+  function combine(html, css){
+    var h=String(html==null?'':html);
+    var tag='<style>\n'+dedent(css)+'\n  </style>';
+    var link=/[ \t]*<link[^>]*href=["']style\.css["'][^>]*>/i;
+    if(link.test(h)) return h.replace(link,'  '+tag);
+    if(/<\/head>/i.test(h)) return h.replace(/<\/head>/i,'  '+tag+'\n</head>');
+    return h+'\n'+tag;
+  }
+  var p=split(ORIG);
+  var buf={html:p.html, css:p.css, single:combine(p.html,p.css), tab:'html'};
+  function val(){ return buf.tab==='css'?buf.css:(buf.tab==='single'?buf.single:buf.html); }
+  function setv(v){
+    if(buf.tab==='css'){ buf.css=v; buf.single=combine(buf.html,v); }
+    else if(buf.tab==='single'){ var q=split(v); buf.single=v; buf.html=q.html; buf.css=q.css; }
+    else { buf.html=v; buf.single=combine(v,buf.css); }
+  }
+  function show(){ preview.srcdoc=buf.single; }
+  editor.value=val();
+  var tabs=document.querySelectorAll('.pg-tab');
+  for(var i=0;i<tabs.length;i++){
+    tabs[i].addEventListener('click',function(){
+      setv(editor.value);
+      buf.tab=this.getAttribute('data-pg');
+      for(var j=0;j<tabs.length;j++){ tabs[j].classList.toggle('on', tabs[j]===this); }
+      editor.value=val();
+      show();
+    });
+  }
+  document.getElementById('run-code').addEventListener('click',function(){ setv(editor.value); show(); status.textContent='شوف المعاينة تحت.'; });
+  document.getElementById('reset-code').addEventListener('click',function(){
+    var q=split(ORIG);
+    buf={html:q.html, css:q.css, single:combine(q.html,q.css), tab:buf.tab};
+    editor.value=val(); show(); status.textContent='رجّعنا الكود الأصلي.';
+  });
+  document.getElementById('clear-code').addEventListener('click',function(){ editor.value=''; setv(''); preview.srcdoc=''; status.textContent='المحرر فاضي. اكتب كودك أو رجّع النسخة الأصلية.'; });
   document.getElementById('copy-code').addEventListener('click',function(){
-    function fallback(){editor.focus();editor.select();try{document.execCommand('copy');status.textContent='اتنسخ الكود كله.';}catch(e){status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.';}}
-    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(editor.value).then(function(){status.textContent='اتنسخ الكود كله.';},fallback);}else{fallback();}
+    function fallback(){ editor.focus(); editor.select(); try{ document.execCommand('copy'); status.textContent='اتنسخ الكود كله.'; }catch(e){ status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.'; } }
+    if(navigator.clipboard&&window.isSecureContext){ navigator.clipboard.writeText(editor.value).then(function(){ status.textContent='اتنسخ الكود كله.'; },fallback); } else { fallback(); }
   });
   document.getElementById('save-code').addEventListener('click',function(){
-    var name='index.html';
-    var blob=new Blob([editor.value],{type:'text/html;charset=utf-8'});
+    setv(editor.value);
+    var name = buf.tab==='css' ? 'style.css' : 'index.html';
+    var content = buf.tab==='css' ? buf.css : (buf.tab==='single' ? buf.single : buf.html);
+    var blob=new Blob([content],{type:(name==='style.css'?'text/css':'text/html')+';charset=utf-8'});
     var url=URL.createObjectURL(blob);
     var a=document.createElement('a');
     a.href=url;a.download=name;a.rel='noopener';
     document.body.appendChild(a);a.click();document.body.removeChild(a);
     setTimeout(function(){try{URL.revokeObjectURL(url);}catch(e){}},60000);
     var file=null;
-    try{file=new File([blob],name,{type:'text/html'});}catch(e){file=null;}
+    try{ file=new File([blob],name,{type:name==='style.css'?'text/css':'text/html'}); }catch(e){ file=null; }
     if(file&&navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
       navigator.share({files:[file],title:name}).then(function(){
         status.textContent='الملف اتحمّل في التنزيلات، واتفتح الشير.';
       }).catch(function(err){
-        status.textContent=(err&&err.name==='AbortError')?'الملف اتحمّل في التنزيلات باسم index.html.':'الملف اتحمّل في التنزيلات باسم index.html. الشير مش متاح هنا.';
+        status.textContent=(err&&err.name==='AbortError')?'الملف اتحمّل في التنزيلات باسم '+name+'.':'الملف اتحمّل في التنزيلات باسم '+name+'. الشير مش متاح هنا.';
       });
-    }else{
-      status.textContent='الملف اتحمّل في التنزيلات باسم index.html.';
+    } else {
+      status.textContent='الملف اتحمّل في التنزيلات باسم '+name+'.';
     }
   });
-  showPreview();
+  show();
 })();
 </script>
 
