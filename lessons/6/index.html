@@ -143,6 +143,32 @@ footer a{color:#cfe0ff}
 .playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
 @media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
 
+
+/* --- نقاط الشرح وشاشة الطالب واللي لازم يتحفظ --- */
+.teach{background:rgba(255,207,107,.07);border:1px solid rgba(255,207,107,.30);border-radius:16px;padding:16px 18px;margin:22px 0}
+.teach h2{margin:0 0 8px;font-size:20px;color:var(--gold)}
+.tpoints{margin:0;padding-inline-start:20px}
+.tpoints li{margin:8px 0;font-size:16.5px}
+.studentview{margin-top:14px;min-height:46px;padding:10px 20px;border-radius:12px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.memo2{background:rgba(110,231,183,.07);border:1px solid rgba(110,231,183,.30);border-radius:16px;padding:14px 18px;margin:18px 0}
+.memo2 h2{margin:0 0 6px;font-size:19px;color:var(--mint)}
+.memo2 ul{margin:8px 0 0;padding-inline-start:20px}
+.memo2 li{margin:6px 0;font-size:16.5px}
+.psec h2{margin-top:34px}
+.pcard{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:12px 14px;margin:10px 0}
+.ptag{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#cfe0ff;
+  background:rgba(111,155,255,.14);border:1px solid rgba(111,155,255,.28);border-radius:8px;padding:2px 9px;margin-bottom:8px;direction:ltr}
+.pwhat{margin:0;font-size:16.5px}
+.pwhy{margin:6px 0 0;font-size:15.5px;color:var(--muted)}
+html.student .teach{display:none}
+html.student .sbar{display:flex}
+html.student body{padding-bottom:66px}
+.sbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;align-items:center;justify-content:space-between;
+  gap:10px;padding:10px 14px;background:rgba(11,20,40,.97);border-top:1px solid rgba(255,255,255,.14);color:#cfe0ff;font-size:14px}
+.sbar button{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:14px;cursor:pointer}
+
 </style>
 </head>
 <body>
@@ -152,6 +178,9 @@ footer a{color:#cfe0ff}
 <h1>الرفع على النت</h1>
 <p class="goal">النهاردة صفحتك هتطلع من جهازك للنت، وتاخد لينك تبعته لأي حد.</p>
 </div></header>
+<section class="teach" id="teach"><h2>نقاط الشرح — اقرا منها وإنت بتشرح</h2><ul class="tpoints"><li>الحصة دي مش كود، دي «إزاي الصفحة تطلع من جهازك للنت». ابدأ بالصورة الكبيرة قبل أي خطوة.</li><li>الريبو = فولدر على النت. ورّيهم الفولدر اللي على جهازهم وقول: ده نفسه بس على النت.</li><li>index.html: ده اتفاق بين المتصفح والسيرفر. السيرفر بيدوّر على الاسم ده أول حاجة.</li><li>Settings ثم Pages: من غيرها الملفات مرفوعة بس مش موقع. دي النقطة اللي بيتوهوا فيها.</li><li>الاستنى دقيقة أو دقيقتين. أهم حاجة في الحصة: متخلّيهمش يرفعوا تاني بسرعة ويحبطوا.</li><li>لينك الصفحة هو النتيجة النهائية. خلي كل واحد يبعته لنفسه على واتساب ويجربه على موبايله.</li></ul><button type="button" class="studentview" id="to-student">شاشة الطالب ←</button></section>
+<section class="memo2" id="memo"><h2>اللي لازم تتحفظه</h2><p style="margin:0;color:#9aa6c2;font-size:15.5px">حاجات قليلة، بس دي اللي بتتكتب زي ما هي. الباقي كله فهم مش حفظ.</p><ul><li>اسم الملف الأول لازم index.html</li><li>من غير .html المتصفح مش هيعرفها صفحة</li><li>أول نشر بياخد دقيقة أو دقيقتين</li><li>الأسماء إنجليزي ومن غير مسافات</li></ul></section>
+<div class="sbar" id="sbar"><span>شاشة الطالب</span><button type="button" id="to-teacher">رجوع لشاشة المدرس</button></div>
 <main class="wrap">
 <p class="intro">الحصة دي هي اللي بتغيّر كل حاجة. الصفحة هتسيب جهازك، وتبقى لينك يفتح عند أي حد في الدنيا.</p>
 <h2>النهاردة هنعمل إيه</h2>
@@ -171,7 +200,8 @@ footer a{color:#cfe0ff}
 <p class="small">مفيش كود جديد النهاردة. المهم اسم الملف، وشكل اللينك.</p>
 <div class="codewrap"><button class="copy" type="button">انسخ الكود</button><pre class="">اسم الملف: index.html
 
-بعد النشر، انسخ رابط الصفحة من Pages.</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+بعد النشر، انسخ رابط الصفحة من Pages.</pre></div><section class="psec" id="parts"><h2>أجزاء الصفحة، وكل جزء بيعمل إيه</h2><p class="small">الكود مش سحر: كل جزء ليه شغلانة، ولو شلته الصفحة بتتغير. دي الأجزاء اللي في صفحتك دلوقتي.</p><div class="pcard"><div class="ptag">index.html</div><p class="pwhat">اسم الملف الأول في أي موقع.</p><p class="pwhy">السيرفر بيدوّر على الملف ده أول ما حد يفتح اللينك. لو اسمه غير كده، اللينك بيفتح صفحة فاضية أو قايمة ملفات.</p></div><div class="pcard"><div class="ptag">الريبو (Repository)</div><p class="pwhat">فولدر على النت فيه ملفات مشروعك.</p><p class="pwhy">كل تعديل بيتسجل فيه نسخة، فتقدر ترجع لأي نسخة قديمة وتعرف غيّرت إيه.</p></div><div class="pcard"><div class="ptag">Settings ← Pages</div><p class="pwhat">المكان اللي بتقول فيه للنت: الملفات دي هي موقعي.</p><p class="pwhy">من غيره الملفات مرفوعة بس مش معروضة كصفحة. ده المفتاح اللي بيحوّل فولدر لموقع.</p></div><div class="pcard"><div class="ptag">اللينك (username.github.io/repo)</div><p class="pwhat">عنوان صفحتك على النت.</p><p class="pwhy">ده اللي بتبعته لأي حد. لو غلط حرف، الصفحة مش هتفتح.</p></div><div class="pcard"><div class="ptag">الانتظار</div><p class="pwhat">أول مرة الصفحة بتاخد دقيقة أو دقيقتين لحد ما تفتح.</p><p class="pwhy">السيرفر بيجهّز الموقع. لو استعجلت ورفعت تاني، مش هيسرّعها، بس هتلخبط نفسك.</p></div><div class="pcard"><div class="ptag">أسماء إنجليزي بدون مسافات</div><p class="pwhat">اسم الملف والريبو.</p><p class="pwhy">المسافة والحروف العربية بتتكسر في اللينك، واللينك لازم يكون حروف بسيطة عشان يشتغل في أي مكان.</p></div></section>
+<section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
 &lt;html lang="ar" dir="rtl"&gt;
 &lt;head&gt;
   &lt;meta charset="utf-8"&gt;
@@ -261,5 +291,21 @@ footer a{color:#cfe0ff}
 })();
 </script>
 
+
+<script>
+(function(){
+  var toS = document.getElementById('to-student');
+  var toT = document.getElementById('to-teacher');
+  if(!toS || !toT) return;
+  toS.addEventListener('click', function(){
+    document.documentElement.classList.add('student');
+    window.scrollTo(0,0);
+  });
+  toT.addEventListener('click', function(){
+    document.documentElement.classList.remove('student');
+    window.scrollTo(0,0);
+  });
+})();
+</script>
 </body>
 </html>
