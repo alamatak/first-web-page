@@ -244,7 +244,7 @@ footer a{color:#cfe0ff}
 
   &lt;/div&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
 &lt;html lang="ar" dir="rtl"&gt;
 &lt;head&gt;
   &lt;meta charset="utf-8"&gt;
@@ -320,7 +320,7 @@ footer a{color:#cfe0ff}
 
   &lt;/div&gt;
 &lt;/body&gt;
-&lt;/html&gt;</textarea><div class="playground-buttons"><button type="button" id="run-code">شغّل</button><button type="button" id="copy-code">نسخ الكل</button><button type="button" id="clear-code">مسح الكل</button><button type="button" id="reset-code">رجّع الكود الأصلي</button></div><p class="editor-status" id="editor-status" aria-live="polite"></p><h3>المعاينة</h3><iframe id="student-preview" sandbox="allow-popups" title="معاينة صفحتك بمقاس الموبايل"></iframe></section>
+&lt;/html&gt;</textarea><div class="playground-buttons"><button type="button" id="run-code">شغّل</button><button type="button" id="copy-code">نسخ الكل</button><button type="button" id="clear-code">مسح الكل</button><button type="button" id="reset-code">رجّع الكود الأصلي</button><button type="button" id="save-code">حفظ وشارك ⤴</button></div><p class="editor-status" id="editor-status" aria-live="polite"></p><h3>المعاينة</h3><iframe id="student-preview" sandbox="allow-popups" title="معاينة صفحتك بمقاس الموبايل"></iframe></section>
 <h3>كل سطر بيقول إيه</h3>
 <ul class="lines"><li><span class="pc"><code>&lt;a&gt;</code></span><span class="ex">تاج اللينك. a يعني anchor. اللي بين الفتحة والقفلة هو الكلام اللي بتدوس عليه.</span></li><li><span class="pc"><code>href="https://..."</code></span><span class="ex">هنا بتحط عنوان المكان اللي اللينك هيفتحه.</span></li><li><span class="pc"><code>target="_blank"</code></span><span class="ex">بيخلي الصفحة تفتح في تاب جديد، وصفحتك تفضل مفتوحة.</span></li><li><span class="pc"><code>class="btn"</code></span><span class="ex">بيدّي اللينك شكل الزرار اللي في الـ CSS.</span></li><li><span class="pc"><code>display: inline-block</code></span><span class="ex">بيخلي اللينك يتصرف زي الصندوق، فالحشو يشتغل عليه.</span></li><li><span class="pc"><code>text-decoration: none</code></span><span class="ex">بيشيل الخط اللي تحت اللينك. من غيره الزرار هيبقى فيه خط.</span></li><li><span class="pc"><code>color: #ffffff</code></span><span class="ex">لون الكلام جوه الزرار، لازم يبان على الغامق.</span></li><li><span class="pc"><code>padding: 12px 24px</code></span><span class="ex">فوق وتحت 12، يمين وشمال 24. ده اللي بيعمل شكل الزرار.</span></li><li><span class="pc"><code>border-radius: 999px</code></span><span class="ex">رقم كبير = أركان مدوّرة خالص، فبيطلع شكل كبسولة.</span></li></ul><div class="callout tip"><span class="lbl">إيه اللي بيخلّي اللينك يودّي لمكان؟</span><p>التاج a بيقول للمتصفح إن الجزء ده لينك. العنوان في href هو المكان اللي هيفتحه لما حد يدوس.</p><p>class="btn" بيغيّر شكل اللينك بس. لو العنوان غلط، هيبان زرار حلو لكن مش هيوصل للمكان الصح.</p></div>
 <div class="callout tip"><span class="lbl">جرّب اللينك قبل ما تحطه</span><p>افتح اللينك لوحده الأول. لو مش شغال عندك، مش هيشتغل عند اللي بيفتح صفحتك.</p></div>
@@ -375,6 +375,26 @@ footer a{color:#cfe0ff}
   document.getElementById('copy-code').addEventListener('click',function(){
     function fallback(){editor.focus();editor.select();try{document.execCommand('copy');status.textContent='اتنسخ الكود كله.';}catch(e){status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.';}}
     if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(editor.value).then(function(){status.textContent='اتنسخ الكود كله.';},fallback);}else{fallback();}
+  });
+  document.getElementById('save-code').addEventListener('click',function(){
+    var name='index.html';
+    var blob=new Blob([editor.value],{type:'text/html;charset=utf-8'});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement('a');
+    a.href=url;a.download=name;a.rel='noopener';
+    document.body.appendChild(a);a.click();document.body.removeChild(a);
+    setTimeout(function(){try{URL.revokeObjectURL(url);}catch(e){}},60000);
+    var file=null;
+    try{file=new File([blob],name,{type:'text/html'});}catch(e){file=null;}
+    if(file&&navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
+      navigator.share({files:[file],title:name}).then(function(){
+        status.textContent='الملف اتحمّل في التنزيلات، واتفتح الشير.';
+      }).catch(function(err){
+        status.textContent=(err&&err.name==='AbortError')?'الملف اتحمّل في التنزيلات باسم index.html.':'الملف اتحمّل في التنزيلات باسم index.html. الشير مش متاح هنا.';
+      });
+    }else{
+      status.textContent='الملف اتحمّل في التنزيلات باسم index.html.';
+    }
   });
   showPreview();
 })();
