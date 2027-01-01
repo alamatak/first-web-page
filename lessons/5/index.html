@@ -169,6 +169,13 @@ html.student body{padding-bottom:66px}
 .sbar button{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);
   background:#162441;color:#fff;font:inherit;font-size:14px;cursor:pointer}
 
+
+.pg-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.pg-tab{min-height:40px;padding:7px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:14.5px;cursor:pointer;opacity:.75}
+.pg-tab.on{opacity:1;border-color:rgba(111,155,255,.7);background:rgba(111,155,255,.18)}
+html.student .playground{display:none}
+
 </style>
 </head>
 <body>
@@ -274,7 +281,7 @@ html.student body{padding-bottom:66px}
   &lt;/div&gt;
 &lt;/body&gt;
 &lt;/html&gt;</pre></div><section class="psec" id="parts"><h2>أجزاء الصفحة، وكل جزء بيعمل إيه</h2><p class="small">الكود مش سحر: كل جزء ليه شغلانة، ولو شلته الصفحة بتتغير. دي الأجزاء اللي في صفحتك دلوقتي.</p><div class="pcard"><div class="ptag">&lt;a&gt;</div><p class="pwhat">اللينك. الكلمة اللي جواه هي اللي بتتدوس عليها.</p><p class="pwhy">ده الفرق بين صفحة وصفحة بتودّي لمكان. من غير &lt;a&gt; الصفحة نسخة واقفة مش بتوصل لحاجة.</p></div><div class="pcard"><div class="ptag">href</div><p class="pwhat">العنوان اللي اللينك بيودّي له.</p><p class="pwhy">ممكن يكون صفحة على النت تبدأ بـ https://، أو ملف جنبك زي hobbies.html. من غير href اللينك مش بيودّي لحاجة.</p></div><div class="pcard"><div class="ptag">target="_blank"</div><p class="pwhat">بيفتح اللينك في تاب جديد.</p><p class="pwhy">عشان الزائر ما يسيبش صفحتك. لو مش عايزه، شيله وهيفتح في نفس التاب.</p></div><div class="pcard"><div class="ptag">class="btn"</div><p class="pwhat">اسم بنستخدمه عشان نخلي اللينك شكله زرار.</p><p class="pwhy">اللينك في الأصل نص أزرق بخط تحته. الـ class بيخليه كبسولة ملوّنة بتتنقر.</p></div><div class="pcard"><div class="ptag">display: inline-block</div><p class="pwhat">بيخلي اللينك ياخد مساحة ويقبل padding من كل ناحية.</p><p class="pwhy">اللينك العادي نص، مش بياخد مسافات فوق وتحت. القيمة دي بتخليه يتصرف زي الصندوق.</p></div><div class="pcard"><div class="ptag">text-decoration: none</div><p class="pwhat">بيشيل الخط اللي تحت اللينك.</p><p class="pwhy">شكل بس. مفيد لما اللينك يبقى زرار، لأن الخط تحت الزرار بيبوّظ الشكل.</p></div></section>
-<section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+<section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p class="small" style="margin:0 0 8px">في التطبيق، المحرر شاشة لوحده بره الحصص: من الشاشة الرئيسية ← «المحرر». هنا في الصفحة نفس المحرر عشان تجهّز قبل الحصة.</p><p>صفحتك بقت ملفين: index.html فيه الكلام، وstyle.css فيه الشكل. غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><div class="pg-tabs"><button type="button" class="pg-tab on" data-pg="html">index.html</button><button type="button" class="pg-tab" data-pg="css">style.css</button><button type="button" class="pg-tab" data-pg="single">ملف واحد</button></div><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
 &lt;html lang="ar" dir="rtl"&gt;
 &lt;head&gt;
   &lt;meta charset="utf-8"&gt;
@@ -396,37 +403,84 @@ html.student body{padding-bottom:66px}
 (function(){
   var editor=document.getElementById('student-code');
   var preview=document.getElementById('student-preview');
-  var original=editor.value;
   var status=document.getElementById('editor-status');
-  function showPreview(){preview.srcdoc=editor.value;}
-  document.getElementById('run-code').addEventListener('click',showPreview);
-  document.getElementById('reset-code').addEventListener('click',function(){editor.value=original;showPreview();status.textContent='رجّعنا الكود الأصلي.';});
-  document.getElementById('clear-code').addEventListener('click',function(){editor.value='';preview.srcdoc='';status.textContent='المحرر فاضي. اكتب كودك أو رجّع النسخة الأصلية.';});
+  var ORIG=editor.value;
+  function dedent(s){
+    var lines=String(s==null?'':s).replace(/^\s*\n/,'').replace(/\s+$/,'').split('\n');
+    var min=Infinity;
+    for(var i=0;i<lines.length;i++){ if(lines[i].trim()){ var m=lines[i].match(/^[ \t]*/)[0].length; if(m<min) min=m; } }
+    if(min===Infinity||min===0) return lines.join('\n');
+    for(var j=0;j<lines.length;j++){ lines[j]=lines[j].slice(Math.min(min,lines[j].length)); }
+    return lines.join('\n');
+  }
+  function split(code){
+    var html=String(code==null?'':code), css='';
+    var m=html.match(/[ \t]*<style[^>]*>([\s\S]*?)<\/style>/i);
+    if(m){ css=dedent(m[1]); html=html.replace(m[0],'  <link rel="stylesheet" href="style.css">'); }
+    return {html:html, css:css};
+  }
+  function combine(html, css){
+    var h=String(html==null?'':html);
+    var tag='<style>\n'+dedent(css)+'\n  </style>';
+    var link=/[ \t]*<link[^>]*href=["']style\.css["'][^>]*>/i;
+    if(link.test(h)) return h.replace(link,'  '+tag);
+    if(/<\/head>/i.test(h)) return h.replace(/<\/head>/i,'  '+tag+'\n</head>');
+    return h+'\n'+tag;
+  }
+  var p=split(ORIG);
+  var buf={html:p.html, css:p.css, single:combine(p.html,p.css), tab:'html'};
+  function val(){ return buf.tab==='css'?buf.css:(buf.tab==='single'?buf.single:buf.html); }
+  function setv(v){
+    if(buf.tab==='css'){ buf.css=v; buf.single=combine(buf.html,v); }
+    else if(buf.tab==='single'){ var q=split(v); buf.single=v; buf.html=q.html; buf.css=q.css; }
+    else { buf.html=v; buf.single=combine(v,buf.css); }
+  }
+  function show(){ preview.srcdoc=buf.single; }
+  editor.value=val();
+  var tabs=document.querySelectorAll('.pg-tab');
+  for(var i=0;i<tabs.length;i++){
+    tabs[i].addEventListener('click',function(){
+      setv(editor.value);
+      buf.tab=this.getAttribute('data-pg');
+      for(var j=0;j<tabs.length;j++){ tabs[j].classList.toggle('on', tabs[j]===this); }
+      editor.value=val();
+      show();
+    });
+  }
+  document.getElementById('run-code').addEventListener('click',function(){ setv(editor.value); show(); status.textContent='شوف المعاينة تحت.'; });
+  document.getElementById('reset-code').addEventListener('click',function(){
+    var q=split(ORIG);
+    buf={html:q.html, css:q.css, single:combine(q.html,q.css), tab:buf.tab};
+    editor.value=val(); show(); status.textContent='رجّعنا الكود الأصلي.';
+  });
+  document.getElementById('clear-code').addEventListener('click',function(){ editor.value=''; setv(''); preview.srcdoc=''; status.textContent='المحرر فاضي. اكتب كودك أو رجّع النسخة الأصلية.'; });
   document.getElementById('copy-code').addEventListener('click',function(){
-    function fallback(){editor.focus();editor.select();try{document.execCommand('copy');status.textContent='اتنسخ الكود كله.';}catch(e){status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.';}}
-    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(editor.value).then(function(){status.textContent='اتنسخ الكود كله.';},fallback);}else{fallback();}
+    function fallback(){ editor.focus(); editor.select(); try{ document.execCommand('copy'); status.textContent='اتنسخ الكود كله.'; }catch(e){ status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.'; } }
+    if(navigator.clipboard&&window.isSecureContext){ navigator.clipboard.writeText(editor.value).then(function(){ status.textContent='اتنسخ الكود كله.'; },fallback); } else { fallback(); }
   });
   document.getElementById('save-code').addEventListener('click',function(){
-    var name='index.html';
-    var blob=new Blob([editor.value],{type:'text/html;charset=utf-8'});
+    setv(editor.value);
+    var name = buf.tab==='css' ? 'style.css' : 'index.html';
+    var content = buf.tab==='css' ? buf.css : (buf.tab==='single' ? buf.single : buf.html);
+    var blob=new Blob([content],{type:(name==='style.css'?'text/css':'text/html')+';charset=utf-8'});
     var url=URL.createObjectURL(blob);
     var a=document.createElement('a');
     a.href=url;a.download=name;a.rel='noopener';
     document.body.appendChild(a);a.click();document.body.removeChild(a);
     setTimeout(function(){try{URL.revokeObjectURL(url);}catch(e){}},60000);
     var file=null;
-    try{file=new File([blob],name,{type:'text/html'});}catch(e){file=null;}
+    try{ file=new File([blob],name,{type:name==='style.css'?'text/css':'text/html'}); }catch(e){ file=null; }
     if(file&&navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
       navigator.share({files:[file],title:name}).then(function(){
         status.textContent='الملف اتحمّل في التنزيلات، واتفتح الشير.';
       }).catch(function(err){
-        status.textContent=(err&&err.name==='AbortError')?'الملف اتحمّل في التنزيلات باسم index.html.':'الملف اتحمّل في التنزيلات باسم index.html. الشير مش متاح هنا.';
+        status.textContent=(err&&err.name==='AbortError')?'الملف اتحمّل في التنزيلات باسم '+name+'.':'الملف اتحمّل في التنزيلات باسم '+name+'. الشير مش متاح هنا.';
       });
-    }else{
-      status.textContent='الملف اتحمّل في التنزيلات باسم index.html.';
+    } else {
+      status.textContent='الملف اتحمّل في التنزيلات باسم '+name+'.';
     }
   });
-  showPreview();
+  show();
 })();
 </script>
 
