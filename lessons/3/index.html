@@ -143,6 +143,32 @@ footer a{color:#cfe0ff}
 .playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
 @media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
 
+
+/* --- نقاط الشرح وشاشة الطالب واللي لازم يتحفظ --- */
+.teach{background:rgba(255,207,107,.07);border:1px solid rgba(255,207,107,.30);border-radius:16px;padding:16px 18px;margin:22px 0}
+.teach h2{margin:0 0 8px;font-size:20px;color:var(--gold)}
+.tpoints{margin:0;padding-inline-start:20px}
+.tpoints li{margin:8px 0;font-size:16.5px}
+.studentview{margin-top:14px;min-height:46px;padding:10px 20px;border-radius:12px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.memo2{background:rgba(110,231,183,.07);border:1px solid rgba(110,231,183,.30);border-radius:16px;padding:14px 18px;margin:18px 0}
+.memo2 h2{margin:0 0 6px;font-size:19px;color:var(--mint)}
+.memo2 ul{margin:8px 0 0;padding-inline-start:20px}
+.memo2 li{margin:6px 0;font-size:16.5px}
+.psec h2{margin-top:34px}
+.pcard{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:12px 14px;margin:10px 0}
+.ptag{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#cfe0ff;
+  background:rgba(111,155,255,.14);border:1px solid rgba(111,155,255,.28);border-radius:8px;padding:2px 9px;margin-bottom:8px;direction:ltr}
+.pwhat{margin:0;font-size:16.5px}
+.pwhy{margin:6px 0 0;font-size:15.5px;color:var(--muted)}
+html.student .teach{display:none}
+html.student .sbar{display:flex}
+html.student body{padding-bottom:66px}
+.sbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;align-items:center;justify-content:space-between;
+  gap:10px;padding:10px 14px;background:rgba(11,20,40,.97);border-top:1px solid rgba(255,255,255,.14);color:#cfe0ff;font-size:14px}
+.sbar button{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:14px;cursor:pointer}
+
 </style>
 </head>
 <body>
@@ -152,6 +178,9 @@ footer a{color:#cfe0ff}
 <h1>الصور والقوائم</h1>
 <p class="goal">النهاردة صفحتك هيبقى فيها صورة، وقايمة بالحاجات اللي بتحبها.</p>
 </div></header>
+<section class="teach" id="teach"><h2>نقاط الشرح — اقرا منها وإنت بتشرح</h2><ul class="tpoints"><li>اسأل: الصورة دي جاية منين؟ (ملف جنب الصفحة، مش سحر ولا نت).</li><li>خليهم يحطوا اسم صورة غلط الأول، يشوفوا أيقونة الصورة المكسورة، وبعدين يصلّحوا. الخطأ المدروس بيثبت.</li><li>alt: اشرحه على إنه «الكلام اللي بيتقال لو الصورة مش موجودة»، وللي مش شايف الشاشة.</li><li>القايمة: ul هي القايمة، وli هي العنصر. لو حطيت li بره ul المتصفح بيرسمه غلط.</li><li>width: الصورة بتيجي بحجمها الأصلي، وإحنا اللي بنظبطها. مش بنغيّر الصورة نفسها.</li><li>اختبار الحصة، وبعده اسأل كل واحد: إيه أكتر حاجة عجبتك في صفحتك؟</li></ul><button type="button" class="studentview" id="to-student">شاشة الطالب ←</button></section>
+<section class="memo2" id="memo"><h2>اللي لازم تتحفظه</h2><p style="margin:0;color:#9aa6c2;font-size:15.5px">حاجات قليلة، بس دي اللي بتتكتب زي ما هي. الباقي كله فهم مش حفظ.</p><ul><li>&lt;img&gt; مالوش قفلة، ومعلوماته في src و alt</li><li>كل صورة لازم يكون فيها alt</li><li>القايمة: &lt;ul&gt; جواها &lt;li&gt;</li><li>الصورة تبقى جنب الصفحة في نفس الفولدر</li></ul></section>
+<div class="sbar" id="sbar"><span>شاشة الطالب</span><button type="button" id="to-teacher">رجوع لشاشة المدرس</button></div>
 <main class="wrap">
 <p class="intro">الصفحة اللي فيها كلام بس مملة. صورة واحدة بتغيّر شكلها خالص.</p>
 <h2>النهاردة هنعمل إيه</h2>
@@ -219,7 +248,8 @@ footer a{color:#cfe0ff}
     &lt;li&gt;أفلام الكرتون&lt;/li&gt;
   &lt;/ul&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;/html&gt;</pre></div><section class="psec" id="parts"><h2>أجزاء الصفحة، وكل جزء بيعمل إيه</h2><p class="small">الكود مش سحر: كل جزء ليه شغلانة، ولو شلته الصفحة بتتغير. دي الأجزاء اللي في صفحتك دلوقتي.</p><div class="pcard"><div class="ptag">&lt;img&gt;</div><p class="pwhat">تاج بيحط صورة في الصفحة. تاج فاضي، بيتقفل لوحده.</p><p class="pwhy">مش بيتقفل بـ &lt;/img&gt;، ومش بيحتوي على كلام. كل معلوماته في خصائصه.</p></div><div class="pcard"><div class="ptag">src</div><p class="pwhat">مكان الصورة: اسمها لو جنب الصفحة، أو لينكها لو على النت.</p><p class="pwhy">من غيره المتصفح مش عارف يجيب إيه. ولو الاسم غلط أو الصورة مش في نفس الفولدر، بتطلع أيقونة صورة مكسورة.</p></div><div class="pcard"><div class="ptag">alt</div><p class="pwhat">كلام بديل بيظهر لو الصورة مش موجودة.</p><p class="pwhy">كمان القارئ الصوتي بيقراه للي مش شايف. عشان كده بتكتب وصف حقيقي، مش كلمة صورة.</p></div><div class="pcard"><div class="ptag">width (في CSS)</div><p class="pwhat">عرض الصورة.</p><p class="pwhy">الصورة بتيجي بحجمها الأصلي، وممكن تطلع أكبر من الشاشة. width بتظبطها من غير ما تغيّر الملف نفسه.</p></div><div class="pcard"><div class="ptag">&lt;ul&gt;</div><p class="pwhat">قايمة نقط، بتبدأ كل عنصر بنقطة.</p><p class="pwhy">بنستخدمها لما يكون فيه أكتر من عنصر من نفس النوع: هوايات، خطوات، أسماء.</p></div><div class="pcard"><div class="ptag">&lt;li&gt;</div><p class="pwhat">عنصر واحد جوه القايمة.</p><p class="pwhy">&lt;li&gt; بره &lt;ul&gt; ملوش معنى، والمتصفح بيرسمه غلط. كل عنصر جوه li لوحده.</p></div></section>
+<section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
 &lt;html lang="ar" dir="rtl"&gt;
 &lt;head&gt;
   &lt;meta charset="utf-8"&gt;
@@ -348,5 +378,21 @@ footer a{color:#cfe0ff}
 })();
 </script>
 
+
+<script>
+(function(){
+  var toS = document.getElementById('to-student');
+  var toT = document.getElementById('to-teacher');
+  if(!toS || !toT) return;
+  toS.addEventListener('click', function(){
+    document.documentElement.classList.add('student');
+    window.scrollTo(0,0);
+  });
+  toT.addEventListener('click', function(){
+    document.documentElement.classList.remove('student');
+    window.scrollTo(0,0);
+  });
+})();
+</script>
 </body>
 </html>
