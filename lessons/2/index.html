@@ -143,6 +143,32 @@ footer a{color:#cfe0ff}
 .playground iframe{display:block;width:100%;max-width:390px;height:520px;margin:12px auto 0;border:1px solid #bac4d4;border-radius:14px;background:#fff}
 @media(max-width:500px){.playground{padding:14px;margin:22px 0}.playground textarea{min-height:240px}.playground iframe{height:500px}}
 
+
+/* --- نقاط الشرح وشاشة الطالب واللي لازم يتحفظ --- */
+.teach{background:rgba(255,207,107,.07);border:1px solid rgba(255,207,107,.30);border-radius:16px;padding:16px 18px;margin:22px 0}
+.teach h2{margin:0 0 8px;font-size:20px;color:var(--gold)}
+.tpoints{margin:0;padding-inline-start:20px}
+.tpoints li{margin:8px 0;font-size:16.5px}
+.studentview{margin-top:14px;min-height:46px;padding:10px 20px;border-radius:12px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.memo2{background:rgba(110,231,183,.07);border:1px solid rgba(110,231,183,.30);border-radius:16px;padding:14px 18px;margin:18px 0}
+.memo2 h2{margin:0 0 6px;font-size:19px;color:var(--mint)}
+.memo2 ul{margin:8px 0 0;padding-inline-start:20px}
+.memo2 li{margin:6px 0;font-size:16.5px}
+.psec h2{margin-top:34px}
+.pcard{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:12px 14px;margin:10px 0}
+.ptag{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#cfe0ff;
+  background:rgba(111,155,255,.14);border:1px solid rgba(111,155,255,.28);border-radius:8px;padding:2px 9px;margin-bottom:8px;direction:ltr}
+.pwhat{margin:0;font-size:16.5px}
+.pwhy{margin:6px 0 0;font-size:15.5px;color:var(--muted)}
+html.student .teach{display:none}
+html.student .sbar{display:flex}
+html.student body{padding-bottom:66px}
+.sbar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;align-items:center;justify-content:space-between;
+  gap:10px;padding:10px 14px;background:rgba(11,20,40,.97);border-top:1px solid rgba(255,255,255,.14);color:#cfe0ff;font-size:14px}
+.sbar button{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);
+  background:#162441;color:#fff;font:inherit;font-size:14px;cursor:pointer}
+
 </style>
 </head>
 <body>
@@ -152,6 +178,9 @@ footer a{color:#cfe0ff}
 <h1>الألوان والخطوط</h1>
 <p class="goal">النهاردة صفحتك هتبقى ملوّنة، والخط كبير يتقرا من بعيد.</p>
 </div></header>
+<section class="teach" id="teach"><h2>نقاط الشرح — اقرا منها وإنت بتشرح</h2><ul class="tpoints"><li>ابدأ بسؤال: ليه الصفحة أبيض والكلام أسود؟ مين قرر كده؟ (المتصفح، لأن محدش قاله غير كده). ده بيفتح باب «إحنا اللي بنقول الشكل».</li><li>فرّق بين color و background-color بإيدهم: لوّن الكلام الأول، وبعدين لوّن اللي وراه. الفرق ده بيلخبط كتير، وبيتثبت بالعين مش بالكلام.</li><li>selector = «مين؟». خليهم يغيّروا h1 لـ body في نفس القاعدة ويشوفوا إن الصفحة كلها اتغيرت.</li><li>خلّي واحد يمسح الفاصلة المنقوطة بالغلط وشافوا اللي بعدها اتلغي. الغلطة دي بتحفظ الدرس أكتر من أي شرح.</li><li>meta viewport: قول إن ده السطر اللي بيخلي الموبايل يحترم الصفحة، وهنرجعلوا بالتفصيل في حصة الموبايل.</li><li>اختم باختبار الحصة: ٨ أسئلة + مهمتين كود، ولازم ٨ من ١٠.</li></ul><button type="button" class="studentview" id="to-student">شاشة الطالب ←</button></section>
+<section class="memo2" id="memo"><h2>اللي لازم تتحفظه</h2><p style="margin:0;color:#9aa6c2;font-size:15.5px">حاجات قليلة، بس دي اللي بتتكتب زي ما هي. الباقي كله فهم مش حفظ.</p><ul><li>الشكل بيتكتب جوه &lt;style&gt; في الـ head</li><li>كل خاصية بعدها ; وإلا اللي بعدها بيتلغي</li><li>حجم الخط بياخد px: font-size: 20px</li><li>body بتأثر على الصفحة كلها، وh1 على العناوين بس</li></ul></section>
+<div class="sbar" id="sbar"><span>شاشة الطالب</span><button type="button" id="to-teacher">رجوع لشاشة المدرس</button></div>
 <main class="wrap">
 <p class="intro">نفس الكلام، ونفس الصفحة. الفرق كله في الألوان. ده اللي بيخلي الواحد يقول «شكلها حلو».</p>
 <h2>النهاردة هنعمل إيه</h2>
@@ -194,7 +223,8 @@ footer a{color:#cfe0ff}
   &lt;p&gt;عندي ١١ سنة،
      وبحب الكورة والرسم.&lt;/p&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;/html&gt;</pre></div><section class="psec" id="parts"><h2>أجزاء الصفحة، وكل جزء بيعمل إيه</h2><p class="small">الكود مش سحر: كل جزء ليه شغلانة، ولو شلته الصفحة بتتغير. دي الأجزاء اللي في صفحتك دلوقتي.</p><div class="pcard"><div class="ptag">&lt;style&gt;</div><p class="pwhat">مكان قواعد الشكل، وبيتكتب جوه head.</p><p class="pwhy">الكتابة اللي جواه اسمها CSS، وهي لغة تانية غير HTML: هنا بتقول الشكل إزاي، مش الكلام إيه.</p></div><div class="pcard"><div class="ptag">selector زي body و h1</div><p class="pwhat">أول حاجة في أي قاعدة: مين اللي هياخد الشكل ده.</p><p class="pwhy">body معناها الصفحة كلها، وh1 معناها كل عناوين h1. القاعدة بتتطبق على كل حاجة اسمها كده، مش على عنصر واحد.</p></div><div class="pcard"><div class="ptag">color</div><p class="pwhat">لون الكلام نفسه.</p><p class="pwhy">بيتغيّر لون الحروف بس. لو عايز تغيّر لون اللي ورا الكلام، ده اسمه background-color.</p></div><div class="pcard"><div class="ptag">background-color</div><p class="pwhat">لون الخلفية اللي ورا الكلام.</p><p class="pwhy">بيتلوّن المكان كله مش الحروف. من غيره الصفحة أبيض، والكلام الغامق بيبقى تقيل على العين بالليل.</p></div><div class="pcard"><div class="ptag">font-size و px</div><p class="pwhat">حجم الخط، والوحدة بكسل.</p><p class="pwhy">الرقم لوحده المتصفح مش بيفهمه، لازم جنبه px. ٢٠ بكسل مقروء على الموبايل، وأقل من ١٦ بيتعب العين.</p></div><div class="pcard"><div class="ptag">text-align: center</div><p class="pwhat">بيوسّط الكلام في نص الشاشة.</p><p class="pwhy">بيتحط في قاعدة body عشان يسري على الصفحة كلها. القيمة التانية اللي هتحتاجها بعدين start عشان ترجّع الكلام لليمين.</p></div><div class="pcard"><div class="ptag">&lt;meta name="viewport"&gt;</div><p class="pwhat">سطر بيقول للموبايل يعرض الصفحة بعرض الشاشة الحقيقي.</p><p class="pwhy">من غيره الموبايل بيفتكر إن الصفحة كبيرة وب يصغّرها كلها، فالكلام يطلع صغير قوي. ده أهم سطر للموبايل.</p></div><div class="pcard"><div class="ptag">الفاصلة المنقوطة ;</div><p class="pwhat">بتفصل بين خاصية واللي بعدها.</p><p class="pwhy">نسيتها؟ المتصفح بيحاول يقرا الخاصية اللي بعدها على إنها تكملة لللي قبلها، فالخاصية دي بتتلغي.</p></div></section>
+<section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
 &lt;html lang="ar" dir="rtl"&gt;
 &lt;head&gt;
   &lt;meta charset="utf-8"&gt;
@@ -300,5 +330,21 @@ footer a{color:#cfe0ff}
 })();
 </script>
 
+
+<script>
+(function(){
+  var toS = document.getElementById('to-student');
+  var toT = document.getElementById('to-teacher');
+  if(!toS || !toT) return;
+  toS.addEventListener('click', function(){
+    document.documentElement.classList.add('student');
+    window.scrollTo(0,0);
+  });
+  toT.addEventListener('click', function(){
+    document.documentElement.classList.remove('student');
+    window.scrollTo(0,0);
+  });
+})();
+</script>
 </body>
 </html>
