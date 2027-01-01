@@ -219,7 +219,7 @@ footer a{color:#cfe0ff}
     &lt;li&gt;أفلام الكرتون&lt;/li&gt;
   &lt;/ul&gt;
 &lt;/body&gt;
-&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
+&lt;/html&gt;</pre></div><section class="playground" aria-label="محرر الأكواد والمعاينة"><h2>جرّب الكود بنفسك</h2><p>غيّر حاجة صغيرة في الكود، واضغط «شغّل». النتيجة هتظهر تحت. «نسخ الكل» ينسخ الكود، و«مسح الكل» يفضّي المحرر، و«رجّع الكود الأصلي» يرجّع البداية. «حفظ وشارك» ينزّل صفحتك ملف index.html على جهازك، وبعدها يفتح الشير عشان تبعتها لحد.</p><label for="student-code">الكود</label><textarea id="student-code" rows="12" dir="ltr" spellcheck="false" wrap="soft">&lt;!DOCTYPE html&gt;
 &lt;html lang="ar" dir="rtl"&gt;
 &lt;head&gt;
   &lt;meta charset="utf-8"&gt;
@@ -268,7 +268,7 @@ footer a{color:#cfe0ff}
     &lt;li&gt;أفلام الكرتون&lt;/li&gt;
   &lt;/ul&gt;
 &lt;/body&gt;
-&lt;/html&gt;</textarea><div class="playground-buttons"><button type="button" id="run-code">شغّل</button><button type="button" id="copy-code">نسخ الكل</button><button type="button" id="clear-code">مسح الكل</button><button type="button" id="reset-code">رجّع الكود الأصلي</button></div><p class="editor-status" id="editor-status" aria-live="polite"></p><h3>المعاينة</h3><iframe id="student-preview" sandbox="allow-popups" title="معاينة صفحتك بمقاس الموبايل"></iframe></section>
+&lt;/html&gt;</textarea><div class="playground-buttons"><button type="button" id="run-code">شغّل</button><button type="button" id="copy-code">نسخ الكل</button><button type="button" id="clear-code">مسح الكل</button><button type="button" id="reset-code">رجّع الكود الأصلي</button><button type="button" id="save-code">حفظ وشارك ⤴</button></div><p class="editor-status" id="editor-status" aria-live="polite"></p><h3>المعاينة</h3><iframe id="student-preview" sandbox="allow-popups" title="معاينة صفحتك بمقاس الموبايل"></iframe></section>
 <h3>كل سطر بيقول إيه</h3>
 <ul class="lines"><li><span class="pc"><code>&lt;img&gt;</code></span><span class="ex">تاج الصورة. ومش بيتقفل، مفيش <code class="inl">&lt;/img&gt;</code>.</span></li><li><span class="pc"><code>src="..."</code></span><span class="ex">مكان الصورة. src يعني المصدر.</span></li><li><span class="pc"><code>alt="..."</code></span><span class="ex">وصف قصير للصورة. بيظهر لو الصورة ما اتحمّلتش، وقارئ الشاشة يقراه للي بيستخدمه.</span></li><li><span class="pc"><code>width: 220px</code></span><span class="ex">عرض الصورة. من غيره الصورة بتطلع بمقاسها الأصلي، وممكن تبوّظ الصفحة.</span></li><li><span class="pc"><code>border-radius</code></span><span class="ex">بيدوّر أركان الصورة. جرّب <code class="inl">50%</code> لو عايزها دايرة.</span></li><li><span class="pc"><code>&lt;ul&gt;</code></span><span class="ex">قايمة من غير ترتيب. ul يعني unordered list.</span></li><li><span class="pc"><code>&lt;li&gt;الكورة&lt;/li&gt;</code></span><span class="ex">عنصر واحد في القايمة. li يعني list item.</span></li><li><span class="pc"><code>٣ &lt;li&gt; جوه &lt;ul&gt;</code></span><span class="ex">كل حاجة بتحبها في <code class="inl">&lt;li&gt;</code> لوحدها، وكلهم جوه <code class="inl">&lt;ul&gt;</code> واحدة.</span></li></ul><div class="callout tip"><span class="lbl">الصورة والقايمة: المتصفح يعمل إيه؟</span><p>المتصفح يفتح الصورة المكتوبة في src. لو ما لقاهاش، alt يشرح مكانها، وكمان قارئ الشاشة يقدر يقراه.</p><p>width بيحدد عرض الصورة عشان ما تطلعش بره شاشة الموبايل. وكل li بتبقى عنصر لوحده جوه القايمة.</p></div>
 <div class="callout tip"><span class="lbl">رابط الصورة منين؟</span><p>خد رابط ملف صورة نفسه، مش رابط صفحة كاملة. جرّبه لوحده: لو فتحت الصورة، يبقى الرابط شغال.</p></div>
@@ -323,6 +323,26 @@ footer a{color:#cfe0ff}
   document.getElementById('copy-code').addEventListener('click',function(){
     function fallback(){editor.focus();editor.select();try{document.execCommand('copy');status.textContent='اتنسخ الكود كله.';}catch(e){status.textContent='حدّد الكود وانسخه بالطريقة المعتادة.';}}
     if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(editor.value).then(function(){status.textContent='اتنسخ الكود كله.';},fallback);}else{fallback();}
+  });
+  document.getElementById('save-code').addEventListener('click',function(){
+    var name='index.html';
+    var blob=new Blob([editor.value],{type:'text/html;charset=utf-8'});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement('a');
+    a.href=url;a.download=name;a.rel='noopener';
+    document.body.appendChild(a);a.click();document.body.removeChild(a);
+    setTimeout(function(){try{URL.revokeObjectURL(url);}catch(e){}},60000);
+    var file=null;
+    try{file=new File([blob],name,{type:'text/html'});}catch(e){file=null;}
+    if(file&&navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
+      navigator.share({files:[file],title:name}).then(function(){
+        status.textContent='الملف اتحمّل في التنزيلات، واتفتح الشير.';
+      }).catch(function(err){
+        status.textContent=(err&&err.name==='AbortError')?'الملف اتحمّل في التنزيلات باسم index.html.':'الملف اتحمّل في التنزيلات باسم index.html. الشير مش متاح هنا.';
+      });
+    }else{
+      status.textContent='الملف اتحمّل في التنزيلات باسم index.html.';
+    }
   });
   showPreview();
 })();
